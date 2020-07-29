@@ -1,0 +1,1 @@
+The page you're looking for is [here](https://github.com/glottobank/Grambank/wiki/'Wordhood'-and-phonological-boundness-or-(in)dependence). The correct noun derived from "bound" is "boundness", not "boundedness".

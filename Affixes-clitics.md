@@ -1,0 +1,4 @@
+Many features are concerned with affixes and clitics. Both affixes and clitics are bound morphemes that  cannot occur on their own. In other words, they are phonologically dependent on a neighbouring element. Whereas affixes typically combine with hosts belonging to a particular grammatical category to form a word, clitics may occur on different types of host constituents and may be less fully integrated into the prosodic domain of their hosts than affixes. Affixes bind to words, clitics bind to larger constituents like phrases.
+
+
+For many features we have included specific instructions to code “yes” (1) if either an affix or a clitic is used to express a particular function.  For other features, prefixes and pro-clitics are treated the same as one another but differently than suffixes/enclitics (e.g. insert feature numbers).

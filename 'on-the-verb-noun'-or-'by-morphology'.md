@@ -1,0 +1,12 @@
+This phrasing occurs in many different features and it refers to affixes and clitics as well as suppletion, reduplication and tone, unless this is stated otherwise in the feature description. It does NOT include serial verb-constructions, verb compounding or clause-chaining, or marking by phonologically independent means (such as particles or auxiliaries).
+
+For more on the definition of boundness and wordhood, please see this [page](https://github.com/glottobank/Grambank/wiki/'Wordhood'-and-phonological-boundness-or-(in)dependence).
+
+This applies to, among many others, for example:
+
+* [GB047 Is there a productive morphological pattern for deriving an action/state noun from a verb?](https://github.com/glottobank/Grambank/wiki/GB047)
+* [GB070 Are there morphological cases for non-pronominal core arguments (i.e. S/A/P)?](https://github.com/glottobank/Grambank/wiki/GB070)
+* [GB082 Is there overt morphological marking of present tense on verbs?](https://github.com/glottobank/Grambank/wiki/GB082)
+* [GB103 Is there a benefactive applicative marker on the verb (including indexing)?](https://github.com/glottobank/Grambank/wiki/GB103)
+* [GB107 Can standard negation be marked by an affix, clitic or modification of the verb?](https://github.com/glottobank/Grambank/wiki/GB107)
+* [GB115 Is there morphology (include clitics) to mark a reciprocal action?](https://github.com/glottobank/Grambank/wiki/GB115)

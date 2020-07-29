@@ -1,0 +1,1 @@
+Please go [here](https://github.com/glottobank/Grambank/wiki/Obligatorily).

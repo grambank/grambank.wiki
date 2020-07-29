@@ -1,0 +1,1 @@
+The features of Grambank are concerned with productive phenomena. If there is a marker or a process but it only applies to a very small set of the lexicon and cannot be used productively anywhere else, it is not relevant for our purposes.
