@@ -1,1 +1,1 @@
-Please go [here](https://github.com/glottobank/Grambank/wiki/Obligatorily).
+Please go [here](https://github.com/grambank/Grambank/wiki/Obligatorily).

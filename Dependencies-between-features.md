@@ -4,7 +4,7 @@ When using an older version of the questionnaire where there are still logical d
 
 It is good to note that most of the dependencies in GramBank/NTS are not bidirectional, i.e. most often they only go one way (feature “a” triggers “b”, but b does not trigger “a”). It is also typically the case that not all values in a feature that trigger a dependency - exactly which value for which feature is always marked down (the value 2 in feature “a” triggers 2 in “b”, but the value 1 in “a” doesn’t effect “b” at all).
 
-During the review process, at the meeting in Waiheke 2015 and since then, we have strived to eliminate logical dependencies. There are now no logical dependencies left (if you find any: SOUND THE ALARM). There are however older features from the NTS, Pioneer and Sahul-surveys and we keep track of dependencies involving those as well. To learn more about the background of the GramBank questionnaire, go [here](https://github.com/glottobank/Grambank/wiki/Background-of-the-GramBank-questionnaire).
+During the review process, at the meeting in Waiheke 2015 and since then, we have strived to eliminate logical dependencies. There are now no logical dependencies left (if you find any: SOUND THE ALARM). There are however older features from the NTS, Pioneer and Sahul-surveys and we keep track of dependencies involving those as well. To learn more about the background of the GramBank questionnaire, go [here](https://github.com/grambank/Grambank/wiki/Background-of-the-GramBank-questionnaire).
 
 To note down the dependencies we have used a simple system of parenthesis and logical symbols. Each feature is represented by its feat-ID followed by colons and the value that triggers the dependency. Here are the other symbols used.
 

@@ -8,4 +8,4 @@ These are the possible values when coding:
 * "**0**" (references present)= the answer to the binary feature question is "no". This often, but not always, means that a phenomenon is NOT present in the language, there is enough information for you to conclude that this cannot exist in the language, either by explicit denial or by the fact that such a feature should be mentioned in a work of this kind if it did exist.
 * "**1, 2, 3, 4**" (references present) = there is enough information to select one of the positive values
 
-You can always add more information about the coding in the comment fields, either the free text field or by selecting from the [standardised comments](https://github.com/glottobank/Grambank/wiki/Standardised-comments). There is always the standardised comment "not mentioned" available.
+You can always add more information about the coding in the comment fields, either the free text field or by selecting from the [standardised comments](https://github.com/grambank/Grambank/wiki/Standardised-comments). There is always the standardised comment "not mentioned" available.

@@ -28,7 +28,7 @@ A coding sheet needs to pass these checks to be incorporated into the dataset:
 * for every row where there is something in the "Comment" column, there is something in the "Value" column
 * there are no columns that have missing headers
 * depending on the feature, the allowable characters in the Value column are either "0", "1" or "?" or "?", "1", "2", "3" or "4". Fields in the Value column that contain "1?" are **_not_** allowed.
-* citations are in line with [this format](https://github.com/glottobank/Grambank/wiki/Referencing-source-in-Grambank).
+* citations are in line with [this format](https://github.com/grambank/Grambank/wiki/Referencing-source-in-Grambank).
 
 ***
 
@@ -38,9 +38,9 @@ The filename should be as follows: first is the acronym for the primary coder, a
 
 "AWM_hoaa1235.tsv"
 
-You can find your acronym [here](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md).
+You can find your acronym [here](https://github.com/grambank/Grambank/blob/master/CONTRIBUTORS.md).
 
-Note that there is **an underscore** between your name and the glottocode (not a hyphen or a space). If there is more than one main coder of a language, separate the acronyms with dashes. I.e. "CB-PE_acha1250.tsv" is coded by CB and PE. If you are revising coding, please see [this page](https://github.com/glottobank/Grambank/wiki/Correcting-erroneous-coding).
+Note that there is **an underscore** between your name and the glottocode (not a hyphen or a space). If there is more than one main coder of a language, separate the acronyms with dashes. I.e. "CB-PE_acha1250.tsv" is coded by CB and PE. If you are revising coding, please see [this page](https://github.com/grambank/Grambank/wiki/Correcting-erroneous-coding).
 
 All files need to be **tsv** or **csv** file formats (not xlsx). If you're using Excel, here is [a guide](http://en.excel-excel-excel.com/1112/) on how to save as tsv or csv-files. You can use any spreadsheet editing software program that you would like (Numbers, Excel, Google Spreadsheets, OpenOffice, etc). We recommend using the Open Source program [Libreoffice](http://www.libreoffice.org), it is similar in layout to Excel (Autofilter works the same for example), but it is lighter and more explicit when it comes to saving and reading in files. 
 
@@ -53,7 +53,7 @@ If you are using a source that is not indexed by glottolog, please provide as fu
 
 **Using the GitHub web browser interface**
 
-2) In a web browser, log into GitHub and navigate to our reposes folder called [original_sheets](https://github.com/glottobank/Grambank/tree/master/original_sheets)
+2) In a web browser, log into GitHub and navigate to our reposes folder called [original_sheets](https://github.com/grambank/Grambank/tree/master/original_sheets)
 
 3) at the top right, click "upload file"
 
@@ -118,7 +118,7 @@ git push origin BRANCH_NAME
 GitHub will accept the push sending back some info, including how to create a PR now, similar to
 ```
 remote: Create a pull request for 'BRANCH_NAME' on GitHub by visiting:
-remote:      https://github.com/glottobank/Grambank/pull/new/BRANCH_NAME
+remote:      https://github.com/grambank/Grambank/pull/new/BRANCH_NAME
 ```
 8) Do create the PR, selecting @xrotwang and @HedvigS and @SimonGreenhill as reviewers.
 
@@ -128,4 +128,4 @@ remote:      https://github.com/glottobank/Grambank/pull/new/BRANCH_NAME
 
 **Revision needed**
 
-Once you have filed the PR, in any of these three ways, a conversation will be started. [Here is an example.](https://github.com/glottobank/Grambank/pull/291) If the sheets submitted fail any of the checks, we will alert you there. You can then make changes in your branch through either of the 3 above listed methods. 
+Once you have filed the PR, in any of these three ways, a conversation will be started. [Here is an example.](https://github.com/grambank/Grambank/pull/291) If the sheets submitted fail any of the checks, we will alert you there. You can then make changes in your branch through either of the 3 above listed methods. 

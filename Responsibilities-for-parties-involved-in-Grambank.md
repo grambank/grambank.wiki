@@ -3,7 +3,7 @@ This is document outlining the responsibilities of the different parties involve
 **Coders**
 * Report in on progress to the project leaders. This includes stating when asked at what stage of coding different languages are and make clear what languages one has called “dibs” on.
 * Consult the major descriptive works for the languages selected
-* If possible and appropriate, consult with language experts. [Read more about this here.](https://github.com/glottobank/Grambank/wiki/Interacting-with-experts)
+* If possible and appropriate, consult with language experts. [Read more about this here.](https://github.com/grambank/Grambank/wiki/Interacting-with-experts)
 * turn in coding sheets for languages
 * keep up to date with the changes and discussions that are going on with the feature set and update the coding of languages accordingly. I.e. if new information arises for a datapoint, go in to the submitted sheet and make changes.
 

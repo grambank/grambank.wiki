@@ -8,12 +8,12 @@ For most features, assume that these three elements are present:
 
 Please have a look at these articles for recurrent phrasings and concepts:
 
-* [Affixes/clitics](https://github.com/glottobank/Grambank/wiki/Affixes-clitics)
-* [Agreement](https://github.com/glottobank/Grambank/wiki/Agreement)
-* [Dedicatory](https://github.com/glottobank/Grambank/wiki/Dedicatory)
-* [Indexing](https://github.com/glottobank/Grambank/wiki/indexing)
-* [Obligatorily](https://github.com/glottobank/Grambank/wiki/Obligatorily)
-* [Particle](https://github.com/glottobank/Grambank/wiki/Particle)
-* [Productively](https://github.com/glottobank/Grambank/wiki/Productively)
-* [Wordhood](https://github.com/glottobank/Grambank/wiki/Wordhood)
-* ["On the verb/noun" or "by morphology"](https://github.com/glottobank/Grambank/wiki/%E2%80%9Con-the-verb-noun%E2%80%9D-or-%22by-morphology%22)
+* [Affixes/clitics](https://github.com/grambank/Grambank/wiki/Affixes-clitics)
+* [Agreement](https://github.com/grambank/Grambank/wiki/Agreement)
+* [Dedicatory](https://github.com/grambank/Grambank/wiki/Dedicatory)
+* [Indexing](https://github.com/grambank/Grambank/wiki/indexing)
+* [Obligatorily](https://github.com/grambank/Grambank/wiki/Obligatorily)
+* [Particle](https://github.com/grambank/Grambank/wiki/Particle)
+* [Productively](https://github.com/grambank/Grambank/wiki/Productively)
+* [Wordhood](https://github.com/grambank/Grambank/wiki/Wordhood)
+* ["On the verb/noun" or "by morphology"](https://github.com/grambank/Grambank/wiki/%E2%80%9Con-the-verb-noun%E2%80%9D-or-%22by-morphology%22)

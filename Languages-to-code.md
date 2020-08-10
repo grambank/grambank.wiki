@@ -1,18 +1,18 @@
-* Our project-wide to do list for languages is found [here](https://github.com/glottobank/Grambank/blob/master/For_coders/Grambank_languages_to_code_list.csv).
+* Our project-wide to do list for languages is found [here](https://github.com/grambank/Grambank/blob/master/For_coders/Grambank_languages_to_code_list.csv).
 
-* Our list of languages that have been coded but may need revision or completion, the to do list is [here](https://github.com/glottobank/Grambank/blob/master/For_coders/Grambank_languages_revision_completion.csv).
+* Our list of languages that have been coded but may need revision or completion, the to do list is [here](https://github.com/grambank/Grambank/blob/master/For_coders/Grambank_languages_revision_completion.csv).
 
 ***
 **Editing the list of languages to code or revise through web browser interface**
 
-1) go to the list in question ([to code](https://github.com/glottobank/Grambank/blob/master/For_coders/Grambank_languages_to_code_list.csv) or [to revise](https://github.com/glottobank/Grambank/blob/master/For_coders/Grambank_languages_revision_completion.csv))
-(https://github.com/glottobank/Grambank/tree/master/original_sheets). Click "raw". In your web browser, "save as.." page source. You now have a csv-file in your downloads folder of the coding sheet that you can edit. Open it in a spreadsheet program. 
+1) go to the list in question ([to code](https://github.com/grambank/Grambank/blob/master/For_coders/Grambank_languages_to_code_list.csv) or [to revise](https://github.com/grambank/Grambank/blob/master/For_coders/Grambank_languages_revision_completion.csv))
+(https://github.com/grambank/Grambank/tree/master/original_sheets). Click "raw". In your web browser, "save as.." page source. You now have a csv-file in your downloads folder of the coding sheet that you can edit. Open it in a spreadsheet program. 
 
-2) make the edits necessary to the sheet in the spreadsheet program. For reserving languages, [you can find your acronym here.](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md)
+2) make the edits necessary to the sheet in the spreadsheet program. For reserving languages, [you can find your acronym here.](https://github.com/grambank/Grambank/blob/master/CONTRIBUTORS.md)
 
 3) Make sure it is saved as a **_csv_**-file and with the exact same file name as before.
 
-4) In a web browser, log into GitHub and navigate to the folder [For coders](https://github.com/glottobank/Grambank/blob/master/For_coders)
+4) In a web browser, log into GitHub and navigate to the folder [For coders](https://github.com/grambank/Grambank/blob/master/For_coders)
 
 5) Click "Upload Files". Drag and drop the edited sheet into the web browser window.
 
@@ -36,7 +36,7 @@
 
 4) find the lists in the folder "For coders" inside the folder called "grambank" on your computer, i.e. via your regular operative system interface (finder or explorer).
 
-5) make the necessary edits. For reserving languages, [you can find your acronym here.](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md)
+5) make the necessary edits. For reserving languages, [you can find your acronym here.](https://github.com/grambank/Grambank/blob/master/CONTRIBUTORS.md)
 
 6) Make sure it is saved as a _**csv**_-file and with the exact same file name as before. 
 
