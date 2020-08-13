@@ -5,13 +5,18 @@ This is the general workflow for coding languages. Please see [this page](https:
 https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit?usp=sharing))
 2. [download blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv)
 3. name the file "[your acronym](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) + underscore + glottocode + .tsv". 
-4. Finding references to consult. Search the glottocode on Glottolog.org. You are also free to explore other resources outside of Glottolog such as your university library or other repositories online. Use the most extensive and most recent descriptions available. Note that they **must** describe the precise languoid you are coding.
+4. Finding references to consult. Search the glottocode on Glottolog.org. You are also free to explore other resources outside of Glottolog such as your university library or other repositories online. Use the most extensive and most recent descriptions available. Note that they **must** describe the precise languoid you are coding.*
 5. Getting access to references. You can use gramfinder, interlibrary loans etc to find resources. Hedvig can also help track down resources which you cannot access on your own, for example by emailing authors. You are also welcome to correspond with language experts regarding specific datapoints ([see guidelines here](https://github.com/grambank/grambank/wiki/Interacting-with-experts)).
 6. Start coding
 7. Keep in contact with your node and/or the rest of the community and don't be afraid to ask questions
 8. Only fill in one value per row, always fill in source (Author year:pages, [guidelines here](https://github.com/grambank/grambank/wiki/Referencing-source-in-Grambank)) and remember that everyone can read your comments and that they may be reordered (i.e. you can't write "as above"). Make sure the sheet is saved with tab as field delimiter and " as text delimiter.
 9. When encountering problems: solve them like [this](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them)
 10. [submit finished coding](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
+
+### # Referencing correctly content-wise
+* The source you are using should described the language you are coding. You should not use inference from statements about the language family at large or inference from other related languages. You can use implicit information from an extensive resource ([see article on absence of evidence](https://github.com/grambank/grambank/wiki/Absence-of-evidence)), but you should not make inferences from statements about other languages. 
+
+Our coding will be used in analysis of these languages. If we use inference in this manner we distort the data by introducing too much similarity where it may not be warranted.
 
 ## Introduction 
 Grambank contains information on structural features, i.e. morphosyntax. Grambank contains 195 features, 189 of which are binary and 6 which are multi-valued. The binary features are phrased as yes/no-questions. For example:
