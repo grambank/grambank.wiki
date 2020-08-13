@@ -23,7 +23,7 @@ The Grambank feature set covers a wide range of topics, including argument marki
 
 This wiki contains more details on each of the features, search for the feature number in the menu to the right. If questions still persists, consult [this procedure](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them).
 
-**Workflow**
+# **Workflow**
 
 1. Pick/get assigned a language (see list [here](
 https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit?usp=sharing))
