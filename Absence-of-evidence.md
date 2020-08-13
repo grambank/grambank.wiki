@@ -9,3 +9,5 @@ These are the possible values when coding:
 * "**1, 2, 3, 4**" (references present) = there is enough information to select one of the positive values
 
 You can always add more information about the coding in the comment fields, either the free text field or by selecting from the [standardised comments](https://github.com/grambank/Grambank/wiki/Standardised-comments). There is always the standardised comment "not mentioned" available.
+
+The source you are using should described the language you are coding. You should not use inference from statements about the language family at large or inference from other related languages and how they have been described. Our coding will be used in analysis of these languages. If we use inference in this manner we distort the data by introducing too much similarity where it may not be warranted. Using inference from related languages to make coding directly is not the same as being familiar with a writing tradition and knowing what the expect from a grammar.
