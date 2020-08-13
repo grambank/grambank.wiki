@@ -4,7 +4,7 @@
 https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit?usp=sharing))
 2. [download blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv)
 3. name the file "[your acronym](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) + underscore + glottocode + .tsv". 
-4. Find references to consult by searching the glottocode on Glottolog.org. You are also free to explore other resources outside of Glottolog such as your university library or other repositories online. Use the most extensive and most recent descriptions available.
+4. Finding references to consult. Search the glottocode on Glottolog.org. You are also free to explore other resources outside of Glottolog such as your university library or other repositories online. Use the most extensive and most recent descriptions available. Note that they **must** describe the precise languoid you are coding..
 5. Getting access to references. You can use gramfinder, interlibrary loans etc to find resources. Hedvig can also help track down resources which you cannot access on your own, for example by emailing authors. You are also welcome to correspond with language experts regarding specific datapoints ([see guidelines here](https://github.com/grambank/grambank/wiki/Interacting-with-experts)).
 6. Start coding
 7. Keep in contact with your node and/or the rest of the community and don't be afraid to ask questions
