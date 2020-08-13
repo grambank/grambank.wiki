@@ -26,9 +26,9 @@ This wiki contains more details on each of the features, search for the feature 
 **Workflow**
 
 1. Pick/get assigned a language (see list [here](
-https://github.com/grambank/Grambank/blob/master/For_coders/Grambank_languages_to_code_list.csv))
-2. [download blank coding sheet](https://github.com/grambank/Grambank/blob/master/For_coders/GramBank_most_updated_sheet.tsv)
-3. name the file "[your acronym](https://github.com/grambank/Grambank/blob/master/CONTRIBUTORS.md) + underscore + glottocode + .tsv". 
+https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit?usp=sharing))
+2. [download blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv)
+3. name the file "[your acronym](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) + underscore + glottocode + .tsv". 
 4. Find references to consult by searching Glottolog.org. You are also free to explore other resources outside of Glottolog such as your uni library or other repositories online.
 5. If need be, email filepath of PDF from Glottolog to Hedvig, or find reference in other way
 6. Start coding
