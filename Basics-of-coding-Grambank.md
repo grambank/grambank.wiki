@@ -1,3 +1,18 @@
+# **General workflow**
+
+1. Pick/get assigned a language (see list [here](
+https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit?usp=sharing))
+2. [download blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv)
+3. name the file "[your acronym](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) + underscore + glottocode + .tsv". 
+4. Find references to consult by searching the glottocode on Glottolog.org. You are also free to explore other resources outside of Glottolog such as your university library or other repositories online. Use the most extensive and most recent descriptions available.
+5. Getting access to references. You can use gramfinder, interlibrary loans etc to find resources. Hedvig can also help track down resources which you cannot access on your own. You are also welcome to correspond with language experts ([see guidelines here](https://github.com/grambank/grambank/wiki/Interacting-with-experts)).
+6. Start coding
+7. Keep in contact with your node and/or the rest of the community and don't be afraid to ask questions
+8. Only fill in one value per row, always fill in source (Author year:pages, [guidelines here](https://github.com/grambank/grambank/wiki/Referencing-source-in-Grambank)) and remember that everyone can read your comments and that they may be reordered (i.e. you can't write "as above"). Make sure the sheet is saved with tab as field delimiter and " as text delimiter.
+9. When encountering problems: solve them like [this](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them)
+10. [submit finished coding](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
+
+## Introduction 
 Grambank contains information on structural features, i.e. morphosyntax. Grambank contains 195 features, 189 of which are binary and 6 which are multi-valued. The binary features are phrased as yes/no-questions. For example:
 
 | feature number| feature question  |
@@ -22,20 +37,6 @@ The source column should contain information on the source consulted, preferably
 The Grambank feature set covers a wide range of topics, including argument marking (flagging and indexing, alignment and inverse marking), number, gender/noun classes, attributive and predicative possession, counting, TAME, negation, derivation and valency change, predication, interrogation, comparison, relativization, verb classification and word order. Each feature has a unique ID. These numbers identify the order in which features were added and are not ideal for using to sort by if you want to get a thematic order. If you want a a thematic order, please see the file with "Jakob's categories" in [this folder](https://github.com/grambank/Grambank/tree/master/For_coders).
 
 This wiki contains more details on each of the features, search for the feature number in the menu to the right. If questions still persists, consult [this procedure](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them).
-
-# **Workflow**
-
-1. Pick/get assigned a language (see list [here](
-https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit?usp=sharing))
-2. [download blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv)
-3. name the file "[your acronym](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) + underscore + glottocode + .tsv". 
-4. Find references to consult by searching Glottolog.org. You are also free to explore other resources outside of Glottolog such as your uni library or other repositories online.
-5. If need be, email filepath of PDF from Glottolog to Hedvig, or find reference in other way
-6. Start coding
-7. Keep in contact with your node and/or the rest of the community and don't be afraid to ask questions
-8. Only fill in one value per row, always fill in source (Author year:pages) and remember that everyone can read your comments and that they may be reordered (i.e. you can't write "as above").
-9. When encountering problems: solve them like [this](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them)
-10. [submit finished coding](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
 
 **See also**
 * [Responsibilities for parties involved in GramBank](https://github.com/grambank/Grambank/wiki/Responsibilities-for-parties-involved-in-GramBank)
