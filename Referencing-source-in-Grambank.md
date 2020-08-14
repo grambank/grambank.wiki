@@ -13,6 +13,9 @@ References in Grambank are checked for if:
 * The reference is found in Glottolog (hh-set) or in the [BibTeX file for Grambank](https://github.com/grambank/Grambank/blob/master/gb.bib)
 * The reference in the bibliography is tagged for the same language as what the coder is using it for
 
+## Avoiding typos
+It is easy to make small typos in names and dates if you type them manually every-time. It is a good idea to make a habit of copy pasting the names from the column "Name" on glottolog.org.
+
 ## Not in Glottolog?
 If you use a source that is not already indexed in Glottolog, let the reviewer team know when you submit the sheet. If you are familiar with bibTeX, you can add an entry for the reference in [gb.bib](https://github.com/grambank/Grambank/blob/master/gb.bib). If not, include a basic APA citation for the reference in [when you submit the sheet](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-pull-requests). You can read more about referencing [here](https://github.com/grambank/Grambank/wiki/Referencing-source-in-Grambank).
 
@@ -20,7 +23,7 @@ If you use a source that is not already indexed in Glottolog, let the reviewer t
 If you cannot find your answer in published documents but you are able to correspondence with a speaker or expert linguist, you can use this information. Note it as "Name (p.c. YEAR)".
 
 ## More than one author
-If there is more than one author, their last names should be separated by AND.
+If there is more than one author, their last names should be separated by AND. If there is a great number of authors, copy paste the list of their names as represented in the "Name" column on glottolog.org.
 
 ## Page numbers
 The page is the page number as represented inside the publication, not the page of the PDF-document you are reading. If more than one page is relevant and they are consecutive, write the fist and last with a dash in between:
