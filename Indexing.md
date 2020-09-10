@@ -5,4 +5,4 @@ For a marker to be considered an index, it does not matter whether it can or can
 
 ## References
 
-Haspelmath, Martin. 2013. Argument indexing: a conceptual framework for the syntactic status of bound person forms. In Dik Bakker and Martin Haspelmath,  Languages Across Boundaries: Studies in Memory of Anna Siewierska, 198-226. Berlin: de Gruyter.
+Haspelmath, Martin. 2013. Argument indexing: a conceptual framework for the syntactic status of bound person forms. In Dik Bakker and Martin Haspelmath, _Languages Across Boundaries: Studies in Memory of Anna Siewierska_, 198–226. Berlin: de Gruyter.
