@@ -1,10 +1,19 @@
-Dependencies are marked down between the different features of Grambank when there is a strict logical relationship between at least two features. We also use the same setup for mappings to other databases. 
+We aim to have no significant dependencies in our database such that one feature by necessity predicts the value of another. When the questionnaire was created, it was based on the questionnaires from the Sahul, Pioneers, Nijmegen Typological Survey and the World Atlas of Language Structures. From a set of 400+ features from these other surveys, we narrowed it down to 195 and dissolved dependencies along the way.
 
-When using an older version of the questionnaire where there are still logical dependencies, these mappings can be useful for coders to consult if they want to know more about a feature and how it works; it is also useful to eliminate errors and to facilitate proper analysis in analytical stages of the GlottoBank project that aim to evaluate patterns between languages. Many times consulting the dependencies of a tricky feature can give further insights into how it works (and how it doesn't work).
+# Known dependencies in the Grambank questionnaire
+There exists a dependency of kind between a set of four features concerning articles in our dataset.
 
-It is good to note that most of the dependencies in GramBank/NTS are not bidirectional, i.e. most often they only go one way (feature “a” triggers “b”, but b does not trigger “a”). It is also typically the case that not all values in a feature that trigger a dependency - exactly which value for which feature is always marked down (the value 2 in feature “a” triggers 2 in “b”, but the value 1 in “a” doesn’t effect “b” at all).
+* GB020 [Are there definite or specific articles?](https://github.com/grambank/Grambank/wiki/GB020)
+* GB021 [Do indefinite nominals commonly have indefinite articles?](https://github.com/grambank/Grambank/wiki/GB021)
+* GB022 [Are there prenominal articles?](https://github.com/grambank/Grambank/wiki/GB022)
+* GB023 [Are there postnominal articles?](https://github.com/grambank/Grambank/wiki/GB023)
 
-During the review process, at the meeting in Waiheke 2015 and since then, we have strived to eliminate logical dependencies. There are now no logical dependencies left (if you find any: SOUND THE ALARM). There are however older features from the NTS, Pioneer and Sahul-surveys and we keep track of dependencies involving those as well. To learn more about the background of the GramBank questionnaire, go [here](https://github.com/grambank/Grambank/wiki/Background-of-the-GramBank-questionnaire).
+It is possible that a 1 in either GB020 or GB021 (or both) necessarily predicts a 1 in at least one of GB022 or GB023. This depends on our understanding of "indefinite article" (non-specific articles included). GB021 asks not if there exists an indefinite article of any kind, but if it is commonly present when there is an indefinite nominal. Some grammar writes would not even describe a marker which isn't commonly with indefinite nominals as an indefinite marker, but sometimes markers such as "any" or "some" get subsumed under the label.
+
+In practice, there exist virtually no articles which aren't either definite, specific, indefinite or non-specific and therefore these features are dependent on each other.r
+
+# Dependencies in inactive features
+The Grambank dataset also contains old inactive features from these other surveys, and we keep track of dependencies there. To learn more about the background of the Grambank questionnaire, go [here](https://github.com/grambank/Grambank/wiki/Background-of-the-GramBank-questionnaire).
 
 To note down the dependencies we have used a simple system of parenthesis and logical symbols. Each feature is represented by its feat-ID followed by colons and the value that triggers the dependency. Here are the other symbols used.
 
