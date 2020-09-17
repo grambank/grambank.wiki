@@ -48,7 +48,8 @@ other adnominal modifiers, or restricted to occurring on possessors'
 domain of gender markers...The third condition is required to exclude possessive classifiers from the domain of
 gender markers.'
 
-
+find a better cut-off than 20?
+in practice i'm not sure we've used this criterion.
 
 
 
