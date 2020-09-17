@@ -3,7 +3,56 @@ An overview of the difference between noun classifiers and noun classes [current
 The criteria we have followed when coding for Grambank have been:
 1. Whether the grammar describes them as classifiers or classes/genders.
 2. The number of classes; < 30 is classes, > 30 is classifiers.  This is also related to whether there is a fixed number of classes; in a language with noun classes, a speaker is unlikely to be unaware of one of the noun classes, whereas not using a particular classifier may be more likely (this is linked with the number of classes/classifiers, (2)).
-3. flexibility: nouns are more likely to be associated with 
+3. whether there are morphemes used with e.g. numbers, demonstratives or possessives that are distinct from another noun class system, e.g. for marking on adjectives or on the noun itself.
+
+We adopt these criteria, by contrast with the criteria in Aikhenvald, because of problems identified by Haspelmath, and we use his framework of 'nomifiers' instead, of which both gender and classifiers are each instances.
+
+Haspelmath: Toward a new conceptual framework for comparing
+gender systems and some so-called classifier systems
+file:///Users/jeremycollins/Downloads/handout.nomifier.systems.pdf
+
+to quote:
+'2. Some problems with the terms “gender” and “classifier”
+(1) a. It has been found recently that gender and classifier systems cannot be kept apart
+clearly, despite what had been thought earlier (e.g. Dixon 1986).
+b. But we still want to talk about gender in the traditional sense (e.g. in contexts
+where we discuss “aquisition of gender” (Audring 2016), or when we informally
+ask whether a language has gender).
+c. Gender systems with few classes are very prominent in European languages
+and thus have unduly dominated our thinking about nominal classification
+systems.
+d. Gender is typically defined through “agreement”, but this notion is itself
+poorly defined, and it does not allow us to distinguish gender from classifiers.
+e. Gender is the name of a feature (like number and case), while classifier
+is the name of a kind of marker.
+f. Classifiers are often said to be separate elements, whereas gender markers
+are thought to be inflectional exponents, but the distinction between separate
+elements and morphological exponents has been elusive (Haspelmath 2011).
+g. The term “nominal classification” for the intended domain is odd, because there
+are many other ways in which nouns are grouped into classes (e.g. different ways
+of forming plurals, such as Swedish plural classes -or/-ar/-er/-n/-Ø)'
+
+his solution:
+'My proposed solution:
+– define a new notion of nomifier
+– say how gender markers and (some) classifiers are special types of nomifiers
+– the whole domain is called nomification (= “nominal classification”)'
+
+and the radical sounding suggestion of an arbitrary cut-off point such as 20:
+'gender system =
+a nomifier system with up to 20 nomifier classes (= gender classes) whose
+nomifiers are not restricted to occurring on numerals and possibly
+other adnominal modifiers, or restricted to occurring on possessors'
+
+'The second condition is required in order to exclude numeral classifiers from the
+domain of gender markers...The third condition is required to exclude possessive classifiers from the domain of
+gender markers.'
+
+
+
+
+
+
 
 numeral classifiers are distinct from noun class agreement with numerals [to be continued]
 
