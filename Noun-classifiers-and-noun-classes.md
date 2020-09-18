@@ -1,13 +1,10 @@
 An overview of the difference between noun classifiers and noun classes [currently in note form].
 
 The criteria we have followed when coding for Grambank have been:
-1. Whether the grammar describes them as classifiers or classes/genders.
-2. The number of classes; < 30 is classes, > 30 is classifiers.  This is also related to whether there is a fixed number of classes; in a language with noun classes, a speaker is unlikely to be unaware of one of the noun classes, whereas not using a particular classifier may be more likely (this is linked with the number of classes/classifiers, (2)).
-3. whether there are morphemes used with e.g. numbers, demonstratives or possessives that are distinct from another noun class system, e.g. for marking on adjectives or on the noun itself.
+1. we see whether there is a gender system.  this could be described directly as gender/noun class, and fit with our definition of nomifiers < 20 or 30 which are not exclusively used with numerals and possessors.
+2. if numerals/possessors/demonstratives agree with that main gender system, then there is agreement.  if they have their own system of nomification, then these are classifiers.
 
-We adopt these criteria, by contrast with the criteria in Aikhenvald, because of problems identified by Haspelmath, and we use his framework of 'nomifiers' instead, of which both gender and classifiers are each instances.
-
-Haspelmath: Toward a new conceptual framework for comparing
+The definition in (1) comes from Haspelmath: Toward a new conceptual framework for comparing
 gender systems and some so-called classifier systems
 file:///Users/jeremycollins/Downloads/handout.nomifier.systems.pdf
 
@@ -44,23 +41,21 @@ a nomifier system with up to 20 nomifier classes (= gender classes) whose
 nomifiers are not restricted to occurring on numerals and possibly
 other adnominal modifiers, or restricted to occurring on possessors'
 
+1. Whether the grammar describes them as classifiers or classes/genders.
+2. The number of classes; < 30 is classes, > 30 is classifiers.  This is also related to whether there is a fixed number of classes; in a language with noun classes, a speaker is unlikely to be unaware of one of the noun classes, whereas not using a particular classifier may be more likely (this is linked with the number of classes/classifiers, (2)).
+3. whether there are morphemes used with e.g. numbers, demonstratives or possessives that are distinct from another noun class system, e.g. for marking on adjectives or on the noun itself.
+
+We adopt these criteria, by contrast with the criteria in Aikhenvald, because of problems identified by Haspelmath, and we use his framework of 'nomifiers' instead, of which both gender and classifiers are each instances.
+
 'The second condition is required in order to exclude numeral classifiers from the
 domain of gender markers...The third condition is required to exclude possessive classifiers from the domain of
 gender markers.'
 
 find a better cut-off than 20?
-in practice i'm not sure we've used this criterion.
+in practice i'm not sure we've used this criterion actively.
 
 
-
-
-
-numeral classifiers are distinct from noun class agreement with numerals [to be continued]
-
-
-https://www.researchgate.net/publication/304041968_Classifiers_and_Noun_Classes_Semantics/link/5d5d25f3a6fdcc55e81c4f42/download
-
-compare with these criteria from Aikhenvald.
+These criteria contrast with compare criteria from Aikhenvald, https://www.researchgate.net/publication/304041968_Classifiers_and_Noun_Classes_Semantics/link/5d5d25f3a6fdcc55e81c4f42/download
 
 Noun classes:
 1. There is a limited, countable number of classes.
