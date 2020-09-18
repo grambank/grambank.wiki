@@ -14,9 +14,9 @@ https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo2
 10. [submit finished coding](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
 
 ### *Referencing correctly content-wise
-The source you are using should described the language you are coding. You should not use inference from statements about the language family at large or inference from other related languages. You can use implicit information from an extensive resource ([see article on absence of evidence](https://github.com/grambank/grambank/wiki/Absence-of-evidence)), but you should not make inferences from statements about other languages. 
+The source you are using should describe the language you are coding. You should not use inference from statements about the language family at large or inference from other related languages. You can use implicit information from an extensive resource ([see article on absence of evidence](https://github.com/grambank/grambank/wiki/Absence-of-evidence)), but you should not make inferences from statements about other languages. 
 
-Our coding will be used in analysis of these languages. If we use inference in this manner we distort the data by introducing too much similarity where it may not be warranted.
+Our coding will be used in the analysis of these languages. If we use inference in this manner we distort the data by introducing too much similarity where it may not be warranted.
 
 ## Introduction 
 Grambank contains information on structural features, i.e. morphosyntax. Grambank contains 195 features, 189 of which are binary and 6 which are multi-valued. The binary features are phrased as yes/no-questions. For example:
