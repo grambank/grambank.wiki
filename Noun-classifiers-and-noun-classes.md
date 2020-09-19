@@ -1,5 +1,17 @@
 An overview of the difference between noun classifiers and noun classes [currently in note form].
 
+Some questions in Grambank concern noun classes and noun classifiers; for example, ... asks whether the numeral agrees with the gender/noun class of the noun, and ... asks whether there are numeral classifiers.  Languages which answer 1 for either of these look similar, in that either type will have a morpheme used with the numeral that varies depending on the noun;
+
+ Japanese
+a. inu san-biki
+dog(BIKI) three-CLF.BIKI
+‘three dogs’
+b. niwatori san-ba
+chicken(BA) three-CLF.BA
+‘three chickens’
+
+compare with 
+
 The criteria we have followed when coding for Grambank have been:
 1. we see whether there is a gender system.  this could be described directly as gender/noun class, and fit with our definition of nomifiers < 20 or 30 which are not exclusively used with numerals and possessors.
 2. if numerals/possessors/demonstratives agree with that main gender system, then there is agreement.  if they have their own system of nomification, then these are classifiers.
