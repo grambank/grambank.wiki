@@ -1,19 +1,21 @@
 An overview of the difference between noun classifiers and noun classes [currently in note form].
 
-Some questions in Grambank concern noun classes and noun classifiers; for example, ... asks whether the numeral agrees with the gender/noun class of the noun, and ... asks whether there are numeral classifiers.  Languages which answer 1 for either of these look similar, in that either type will have a morpheme used with the numeral that varies depending on the noun;
+Some questions in Grambank concern noun classes and noun classifiers; for example, GB198 asks whether the numeral agrees with the gender/noun class of the noun, and GB057 asks whether there are numeral classifiers.  Languages which answer 1 for either of these look similar, in that either type will have a morpheme used with the numeral that varies depending on the noun;
 
- Japanese
-a. inu san-biki
+ Japanese (Haspelmath 2018)
+inu        san-biki
 dog(BIKI) three-CLF.BIKI
 ‘three dogs’
-b. niwatori san-ba
-chicken(BA) three-CLF.BA
-‘three chickens’
 
-compare with 
+compare with Cicipu [ISO 639-3: awc, Glottocode: cici1237] (McGill 2009:285-286)
 
-The criteria we have followed when coding for Grambank have been:
-1. we see whether there is a gender system.  this could be described directly as gender/noun class, and fit with our definition of nomifiers < 20 or 30 which are not exclusively used with numerals and possessors.
+kà-bárá      [ká-mpà]  [kà-yápù]
+NC1-old_man  AG1-this   AG1-two
+These two old men
+
+These phenomena look similar, and similar remarks apply for possessive constructions and demonstratives.  Since these phenomena look similar, the following criteria are used in Grambank to tell them apart:
+
+1. we see whether there is a gender system.  this could be described directly in a grammar as gender/noun class, and fit with our definition of nomifiers < 20 or 30 which are not exclusively used with numerals and possessors.
 2. if numerals/possessors/demonstratives agree with that main gender system, then there is agreement.  if they have their own system of nomification, then these are classifiers.
 
 The definition in (1) comes from Haspelmath: Toward a new conceptual framework for comparing
