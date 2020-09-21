@@ -1,1 +1,0 @@
-- Specification of an [interchange format for structural data](interchange-format).
