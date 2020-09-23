@@ -7,41 +7,55 @@ inu        san-biki
 dog(BIKI) three-CLF.BIKI
 ‘three dogs’
 
-compare with Cicipu [ISO 639-3: awc, Glottocode: cici1237] (McGill 2009:285-286)
+compared with Cicipu [ISO 639-3: awc, Glottocode: cici1237] (McGill 2009:285-286)
 
 kà-bárá      [ká-mpà]  [kà-yápù]
 NC1-old_man  AG1-this   AG1-two
 These two old men
 
-These phenomena look similar, and similar remarks apply for possessive constructions and demonstratives.  Since these phenomena look similar, the following criteria are used in Grambank to tell them apart:
+These two phenomena look similar, but are described as numeral classifiers in the case of Japanese; and as a gender system in the case of Cicipu, where the numeral can agree with the noun.  Haspelmath (2018: file:///Users/jeremycollins/Downloads/handout.nomifier.systems.pdf) expands on this point to note the following problems with the terms 'gender' and 'classifier':
 
-1. we see whether there is a gender system.  this could be described directly in a grammar as gender/noun class, and fit with our definition of nomifiers < 20 or 30 which are not exclusively used with numerals and possessors.
-2. if numerals/possessors/demonstratives agree with that main gender system, then there is agreement.  if they have their own system of nomification, then these are classifiers.
-
-The definition in (1) comes from Haspelmath: Toward a new conceptual framework for comparing
-gender systems and some so-called classifier systems
-file:///Users/jeremycollins/Downloads/handout.nomifier.systems.pdf
-
-to quote:
-'2. Some problems with the terms “gender” and “classifier”
 (1) a. It has been found recently that gender and classifier systems cannot be kept apart
 clearly, despite what had been thought earlier (e.g. Dixon 1986).
+
 b. But we still want to talk about gender in the traditional sense (e.g. in contexts
 where we discuss “aquisition of gender” (Audring 2016), or when we informally
 ask whether a language has gender).
+
 c. Gender systems with few classes are very prominent in European languages
 and thus have unduly dominated our thinking about nominal classification
 systems.
+
 d. Gender is typically defined through “agreement”, but this notion is itself
 poorly defined, and it does not allow us to distinguish gender from classifiers.
+
 e. Gender is the name of a feature (like number and case), while classifier
 is the name of a kind of marker.
+
 f. Classifiers are often said to be separate elements, whereas gender markers
 are thought to be inflectional exponents, but the distinction between separate
 elements and morphological exponents has been elusive (Haspelmath 2011).
+
 g. The term “nominal classification” for the intended domain is odd, because there
 are many other ways in which nouns are grouped into classes (e.g. different ways
 of forming plurals, such as Swedish plural classes -or/-ar/-er/-n/-Ø)'
+
+Haspelmath proposes that both phenomena are types of 'nomifiers'.  A 'nomification system' is defined as 'a paradigm of grammatical markers which occur on noun-associated forms and each of which reflects a broad property of the corresponding noun other than person and number'; a nomifier is a grammatical marker in such as system.  
+
+He further suggests that, if linguists want to invoke the traditional notion of gender, this can be defined as 'a nomifier system with up to 20 nomifier classes (= gender classes) whose nomifiers are not restricted to occurring on numerals and possibly other adnominal modifiers, or restricted to occurring on possessors'.  
+
+Grambank in practice uses a modified version of these criteria in distinguishing gender from classifiers:
+
+1. Coders first check whether there is a gender system.  This could be described directly in a grammar as gender/noun class, and fit with our definition of number of nomifiers < 30 which are not exclusively used with numerals and possessors.
+2. If numerals/possessors/demonstratives agree with that main gender system, then there is agreement.  if they have their own system of nomification, then these are classifiers.
+
+The definition in (1) comes from Haspelmath: Toward a new conceptual framework for comparing
+gender systems and some so-called classifier systems
+
+
+to quote:
+'2. Some problems with the terms “gender” and “classifier”
+
 
 his solution:
 'My proposed solution:
