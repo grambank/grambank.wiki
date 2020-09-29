@@ -1,0 +1,22 @@
+For the purpose of Grambank, we define *core arguments* as those arguments functioning as the single argument of an intransitive verb (=S), as the patient-like argument of a transitive verb (=P), or as the agent-like argument of a transitive verb (=A).
+
+(to do: DEFINE AND INSERT EXAMPLES OF EACH)
+
+Our definition of *core argument* and each type of core argument is relevant for the following Grambank features:
+
+* GB070 [Are there morphological cases for non-pronominal core arguments (i.e. S/A/P)?](https://github.com/grambank/Grambank/wiki/GB070)
+* GB071 [Are there morphological cases for pronominal core arguments (i.e. S/A/P)?](https://github.com/grambank/Grambank/wiki/GB071)
+* GB089 [Can the S argument be indexed by a suffix/enclitic on the verb in the simple main clause?](https://github.com/grambank/Grambank/wiki/GB089)
+* GB090 [Can the S argument be indexed by a prefix/proclitic on the verb in the simple main clause?](https://github.com/grambank/Grambank/wiki/GB090)
+* GB091 [Can the A argument be indexed by a suffix/enclitic on the verb in the simple main clause?](https://github.com/grambank/Grambank/wiki/GB091)
+* GB092 [Can the A argument be indexed by a prefix/proclitic on the verb in the simple main clause?](https://github.com/grambank/Grambank/wiki/GB092)
+* GB093 [Can the P argument be indexed by a suffix/enclitic on the verb in the simple main clause?](https://github.com/grambank/Grambank/wiki/GB093)
+* GB094 [Can the P argument be indexed by a prefix/proclitic on the verb in the simple main clause?](https://github.com/grambank/Grambank/wiki/GB094)
+* GB095 [Are variations in marking strategies of core participants based on TAM distinctions?](https://github.com/grambank/Grambank/wiki/GB095)
+* GB096 [Are variations in marking strategies of core participants based on verb classes?](https://github.com/grambank/Grambank/wiki/GB096)
+* GB098 [Are variations in marking strategies of core participants based on person distinctions?](https://github.com/grambank/Grambank/wiki/GB098)
+* GB099 [Can verb stems alter according to the person of a core participant?](https://github.com/grambank/Grambank/wiki/GB099)
+* GB401 [Is there a class of patient-labile verbs?](https://github.com/grambank/Grambank/wiki/GB401)
+* GB408 [Is there any accusative alignment of flagging?](https://github.com/grambank/Grambank/wiki/GB408)
+* GB409 [Is there any ergative alignment of flagging?](https://github.com/grambank/Grambank/wiki/GB409)
+* GB410 [Is there any neutral alignment of flagging?](https://github.com/grambank/Grambank/wiki/GB410)
