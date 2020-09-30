@@ -2,7 +2,7 @@ Many features in Grambank make a distinction between morphological marking (affi
 
 This 'wordhood' issue is a well-known problem in linguistic typology (Haspelmath 2011). For the purpose of Grambank, we have decided to work with a phonological definition: 'bound' marking, or 'morphology' means 'phonologically bound'; 'unbound' marking (e.g. with inflecting or non-inflecting words) refers to encoding by phonologically free means.
 
-A morpheme is phonologically free if it occurs as a phonological word. It is phonologically bound if it does not occur as its own phonological word. Whether a morpheme is a phonological word or not can be established by looking at one or more of the following criteria:
+A morpheme is phonologically free if it occurs as a phonological word. It is phonologically bound if it does not occur as its own phonological word. Whether a morpheme is a phonological word or not can be established by looking at one or more of the following criteria.
 
 1. **stress**: if there is only one primary stress on a combination of morphemes, these morphemes should be seen as phonologically bound;
 
@@ -21,10 +21,12 @@ Conversely, if two words:
 
 they should be treated as phonologically free.
 
-If insufficient information on the phonologically bound or independent status of an item is available, we must rely on the orthography an author uses: if a form is orthographically bound, it can be assumed to be a bound morpheme; if it is orthographically free-standing, it is a 'word'. Reliance on orthography should be mentioned in the 'comments' column in the coding sheet.
+In practice, there is rarely sufficient information in a grammar to judge the phonological boundness of a given morpheme according to these criteria. In those cases, we rely on the orthograph an author uses. If a form is orthographically bound, it is assumed to be phonologically bound. If it stands on its own orthographically, it counts as a separate word. A small exploratory study of 134 morphemes across 23 languages in Grambank showed that 90% of the orthographically bound morphemes were also phonological bound in the sense laid out in this wiki article (Lesage & Neshcheret 2017).
 
-**Recommended further reading**
+**References and further reading**
 
-Dixon, R. M. W. and Aikhenvald, A. Y. (eds.) 2002. Word: a cross-linguistic typology. Cambridge University Press. 290pp.
+Dixon, R. M. W. and Aikhenvald, A. Y. (eds.) 2002. *Word: a cross-linguistic typology.* Cambridge University Press. 290pp.
 
-Haspelmath, M. (2011). The indeterminacy of word segmentation and the nature of morphology and syntax. Folia Linguistica, 45(1), 31–80.
+Haspelmath, M. (2011). The indeterminacy of word segmentation and the nature of morphology and syntax. *Folia Linguistica*, 45(1), 31–80.
+
+Lesage, Jakob & Neshcheret, Nataliia. 2017. Wordhood issues while compiling a large-scale typological database. Zürich. (Talk presented at the "What is a word?”, Zürich.)
