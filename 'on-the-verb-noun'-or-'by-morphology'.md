@@ -1,4 +1,4 @@
-When a feature contains this type of phrasing, it wants to capture marking by means of affixes and clitics as well as suppletion, reduplication and tone, unless this is stated otherwise in the feature description. For the purpose of Grambank, morphological marking does *not* include serial verb-constructions, verb compounding or clause-chaining, or marking by phonologically independent means (such as particles or auxiliaries).
+When a feature contains this type of phrasing, it aims to capture marking by means of affixes and clitics as well as suppletion, reduplication and tone, unless this is stated otherwise in the feature description. For the purpose of Grambank, morphological marking does *not* include serial verb-constructions, verb compounding or clause-chaining, or marking by phonologically independent means (such as particles or auxiliaries).
 
 For more on the definition of boundness and wordhood, please see this [page](https://github.com/grambank/Grambank/wiki/'Wordhood'-and-phonological-boundness-or-(in)dependence).
 
