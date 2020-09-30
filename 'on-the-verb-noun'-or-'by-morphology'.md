@@ -1,8 +1,8 @@
-This phrasing occurs in many different features and it refers to affixes and clitics as well as suppletion, reduplication and tone, unless this is stated otherwise in the feature description. It does NOT include serial verb-constructions, verb compounding or clause-chaining, or marking by phonologically independent means (such as particles or auxiliaries).
+When a feature contains this type of phrasing, it wants to capture marking by means of affixes and clitics as well as suppletion, reduplication and tone, unless this is stated otherwise in the feature description. For the purpose of Grambank, morphological marking does *not* include serial verb-constructions, verb compounding or clause-chaining, or marking by phonologically independent means (such as particles or auxiliaries).
 
 For more on the definition of boundness and wordhood, please see this [page](https://github.com/grambank/Grambank/wiki/'Wordhood'-and-phonological-boundness-or-(in)dependence).
 
-This applies to, among many others, for example:
+The following are some examples of features this applies to:
 
 * [GB047 Is there a productive morphological pattern for deriving an action/state noun from a verb?](https://github.com/grambank/Grambank/wiki/GB047)
 * [GB070 Are there morphological cases for non-pronominal core arguments (i.e. S/A/P)?](https://github.com/grambank/Grambank/wiki/GB070)
