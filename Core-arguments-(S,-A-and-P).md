@@ -1,7 +1,5 @@
 For the purpose of Grambank, we define *core arguments* as those arguments functioning as the single argument of an intransitive verb (=S), as the patient-like argument of a transitive verb (=P), or as the agent-like argument of a transitive verb (=A).
 
-(to do: DEFINE AND INSERT EXAMPLES OF EACH)
-
 Our definition of *core argument* and each type of core argument is relevant for the following Grambank features:
 
 * GB070 [Are there morphological cases for non-pronominal core arguments (i.e. S/A/P)?](https://github.com/grambank/Grambank/wiki/GB070)
