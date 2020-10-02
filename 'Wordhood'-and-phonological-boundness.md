@@ -13,7 +13,7 @@ A morpheme is phonologically free if it occurs as a phonological word. It is pho
 Conversely, if a morpheme:
 
 1. has its own stress domain, 
-2. is phonologically invariable, 
+2. is phonologically invariable, and
 3. does not show vowel harmony (in languages that have vowel harmony),
 
 they should be treated as phonologically free.
