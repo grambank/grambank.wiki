@@ -61,8 +61,6 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     3.13 [Productivity](https://github.com/grambank/grambank/wiki/Productively)
 
-    3.14 [Relative clauses](https://github.com/grambank/grambank/wiki/Relative-Clauses)  
-
 4. [Wiki articles about the individual Grambank features](https://github.com/grambank/grambank/wiki/List-of-all-features)  
 
 5. Practical information for coders and patrons  
