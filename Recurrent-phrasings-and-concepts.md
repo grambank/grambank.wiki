@@ -1,4 +1,4 @@
-Linguistics is a field well-known for having lots of terminology, and also much disagreement on terminology. In this survey we use terms and concepts in our specific way and it might not always be the same as what you have be taught before. Therefore we have summarised a few of the key points in this section for your benefit and for a more consistent coding of languages.
+Linguistics is a well-known for having lots of terminology, and also much disagreement on terminology. In this survey we use terms and concepts in a specific way that may not always be the same as in other established traditions. Therefore we have summarized a few of the key points in this section for your benefit and for a more consistent coding of languages.
 
 For most features, assume that these three elements are present:
 
