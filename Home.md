@@ -13,7 +13,7 @@ The wiki is under development, you can see [a list of all articles for each feat
 
 # Contents by theme
 
-You can search the individual articles alphabetically using the search bar on the right side of this page. Alternatively, the following list presents each article by theme. This list is preliminary. More articles will be added and some will be removed by the time the wiki is finished.
+You can search the individual articles alphabetically using the sidebar and by using the search bar on the right side of this page. Alternatively, the following list presents each article by theme. This list is preliminary. More articles will be added and some will be removed by the time the wiki is finished.
 
 1. Background information about the questionnaire  
 
