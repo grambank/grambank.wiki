@@ -4,12 +4,94 @@ The wiki contains the following types of documentation:
 
 1. Background information about the questionnaire
 2. Notes on coding methodology
-3. Notes on the linguistic terminology we adopt
-4. Wiki articles about the individual Grambank features
+3. Notes on the linguistic terminology and comparative concepts we adopt
+4. [Wiki articles about the individual Grambank features](https://github.com/grambank/grambank/wiki/List-of-all-features)
 5. Practical information for coders and patrons
 6. Acknowledgements
 
 The wiki is under development, you can see [a list of all articles for each feature here](https://github.com/grambank/Grambank/wiki/List-of-all-features). The article on the [basics of coding Grambank](https://github.com/grambank/Grambank/wiki/Basics-of-coding-GramBank) contains further links to useful information. If you are a coder looking for a new language to code, there is a priority list of [Languages to code](https://github.com/grambank/grambank/wiki/Languages-to-code).
+
+# Contents by theme
+
+You can search the individual articles alphabetically using the search bar on the right side of this page. Alternatively, the following list presents each article by theme. This list is preliminary. More articles will be added and some will be removed by the time the wiki is finished.
+
+1. Background information about the questionnaire  
+
+    1.1 [Background of the Grambank questionnaire](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire)  
+
+    1.2 [Logical dependencies between features](https://github.com/grambank/grambank/wiki/Dependencies-between-features)  
+
+    1.3 [General FAQ](https://github.com/grambank/grambank/wiki/FAQ-(general))  
+
+2. Notes on coding methodology
+ 
+    2.1 [Basics of coding Grambank](https://github.com/grambank/grambank/wiki/Basics-of-coding-Grambank)
+
+    2.2 [How we learn about a language's structure so that we might code](https://github.com/grambank/grambank/wiki/How-we-learn-about-the-languages%E2%80%99-structure-so-that-we-might-code)
+
+    2.3 [Coding strategies, hints and suggestions](https://github.com/grambank/grambank/wiki/Coding-strategies,-hints-and-suggestions)
+
+    2.4 [Language internal variation](https://github.com/grambank/grambank/wiki/Language-internal-variation)  
+
+3. Notes on terminology and comparative concepts
+
+    3.1 [Recurrent phrasings and concepts](https://github.com/grambank/grambank/wiki/Recurrent-phrasings-and-concepts)
+
+    3.2 [Wordhood and phonological boundness](https://github.com/grambank/grambank/wiki/'Wordhood'-and-phonological-boundness-or-(in)dependence)
+
+    3.3 [Morphology](https://github.com/grambank/grambank/wiki/'on-the-verb-noun'-or-'by-morphology')
+
+    3.4 [Affixes and clitics](https://github.com/grambank/grambank/wiki/Affixes-clitics)
+
+    3.5 [Particle](https://github.com/grambank/grambank/wiki/Particle)
+
+    3.6 [Agreement](https://github.com/grambank/grambank/wiki/Agreement)
+
+    3.7 [Indexing](https://github.com/grambank/grambank/wiki/Indexing)
+
+    3.8 [Core arguments (S, A and P)](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P))
+
+    3.9 [Noun classifiers and noun classes](https://github.com/grambank/grambank/wiki/Noun-classifiers-and-noun-classes)
+
+    3.10 [Relative clauses](https://github.com/grambank/grambank/wiki/Relative-Clauses)
+
+    3.11 [Dedicated marking](https://github.com/grambank/grambank/wiki/Dedicatory)
+
+    3.12 [Obligatory marking](https://github.com/grambank/grambank/wiki/Obligatorily)
+
+    3.13 [Productivity](https://github.com/grambank/grambank/wiki/Productively)
+
+    3.14 [Relative clauses](https://github.com/grambank/grambank/wiki/Relative-Clauses)  
+
+4. [Wiki articles about the individual Grambank features](https://github.com/grambank/grambank/wiki/List-of-all-features)  
+
+5. Practical information for coders and patrons  
+
+    5.1 [Preliminaries on typology in general](https://github.com/grambank/grambank/wiki/Some-preliminaries-on-typology-in-general-as-it-relates-to-Grambank)
+
+    5.2 [Responsibilities for parties involved in Grambank](https://github.com/grambank/grambank/wiki/Responsibilities-for-parties-involved-in-Grambank)
+
+    5.3 [Languages to code](https://github.com/grambank/grambank/wiki/Languages-to-code)
+
+    5.4 [Coding focus priorities](https://github.com/grambank/grambank/wiki/Coding-focus-priorities)
+
+    5.5 [Interacting with experts](https://github.com/grambank/grambank/wiki/Interacting-with-experts)
+
+    5.6 [Referencing sources in Grambank](https://github.com/grambank/grambank/wiki/Referencing-source-in-Grambank)
+
+    5.7 [Submitting coding sheets via Pull Requests (PR)](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
+
+    5.8 [Correcting erroneous coding](https://github.com/grambank/grambank/wiki/Correcting-erroneous-coding)
+
+    5.9 [FAQ (coders)](https://github.com/grambank/grambank/wiki/FAQ-(coders))
+
+    5.10 [ANU Grambank node links](https://github.com/grambank/grambank/wiki/ANU-Grambank-node-links)
+
+    5.11 [Template for feature description](https://github.com/grambank/grambank/wiki/Template-for-feature-description)
+
+6. [Acknowledgements](https://github.com/grambank/grambank/wiki/Acknowledgments)
+
+# Contributors
 
 The following people contributed to this wiki:
 - Alena Witzlack-Makarevich‬
