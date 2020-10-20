@@ -1,4 +1,4 @@
-As with all large projects, we sometimes need to revise existing data. We have some errors in the dataset from older coding that we can automatically detect and sometimes experts or coders notice miscoding manually.
+As with all large projects, we sometimes need to revise existing data. We have some errors in the dataset from older coding that we can automatically detect and sometimes experts or coders notice miscoding manually. We also engage in revision when we "code-up", i.e. complete coding sheets for languages where only some datapoints have been imported from elsewhere.
 
 These are the types of errors that we can automatically detect:
 
