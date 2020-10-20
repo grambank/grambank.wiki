@@ -40,7 +40,7 @@ The filename should be as follows: first is the acronym for the primary coder, a
 
 You can find your acronym [here](https://github.com/grambank/Grambank/blob/master/CONTRIBUTORS.md).
 
-Note that there is **an underscore** between your name and the glottocode (not a hyphen or a space). If there is more than one main coder of a language, separate the acronyms with dashes. I.e. "CB-PE_acha1250.tsv" is coded by CB and PE. If you are revising coding, please see [this page](https://github.com/grambank/Grambank/wiki/Correcting-erroneous-coding).
+Note that there is **an underscore** between your name and the glottocode (not a hyphen or a space). If there is more than one main coder of a language, separate the acronyms with dashes. I.e. "CB-PE_acha1250.tsv" is coded by CB and PE. If you are revising coding, please see [this page](https://github.com/grambank/grambank/wiki/Revising-existing-coding).
 
 All files need to be **tsv** or **csv** file formats (not xlsx). If you're using Excel, here is [a guide](http://en.excel-excel-excel.com/1112/) on how to save as tsv or csv-files. You can use any spreadsheet editing software program that you would like (Numbers, Excel, Google Spreadsheets, OpenOffice, etc). We recommend using the Open Source program [Libreoffice](http://www.libreoffice.org), it is similar in layout to Excel (Autofilter works the same for example), but it is lighter and more explicit when it comes to saving and reading in files. 
 
