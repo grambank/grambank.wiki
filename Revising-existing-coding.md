@@ -1,5 +1,6 @@
 As with all large projects, we sometimes need to revise existing data. We have some errors in the dataset from older coding that we can automatically detect and sometimes experts or coders notice miscoding manually. We also engage in revision when we "code-up", i.e. complete coding sheets for languages where only some datapoints have been imported from elsewhere.
 
+## Error correction
 These are the types of errors that we can automatically detect:
 
 * for every row where there is something in the "Value" column, there isn't something in the "Source" column (and vice versa)
@@ -8,14 +9,21 @@ These are the types of errors that we can automatically detect:
 * depending on the feature, the allowable characters in the Value column are either "0", "1" or "?" or "?", "1", "2", "3" or "4". Fields in the Value column that contain "1?" are **_not_** allowed. 
 * duplicate values for the same feature and language in the same sheet
 
-[We keep track of these automatically detectable errors in a sheet where you can sign up to sort a particular language out](https://github.com/grambank/Grambank/blob/master/For_coders/Grambank_languages_revision_completion.csv) If there are errors in previous coding that you are confident that you can correct adequately, you can reserve that language by adding your name in the column "Reserved by (person)". 
+[We keep track of these automatically detectable errors in our to do lists. If there are errors in previous coding that you are confident that you can correct adequately, you can reserve that language by adding your name in the column "Reserved by (person)". 
 
-Once you have identified what you seek to amend, you can submit an improved version of the coding sheet through the GitHub web browser interface or GitHub desktop app. The way you edit changes is the same as the way you submit new coding sheets via Pull Requests [guide here](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-pull-requests) through the GitHub Desktop app. There are only two differences: no changes to the filename and a new column.
+
+## "Coding up"
+We have inherited datapoints from other projects, and in many instances there are several datapoints left unanswered because there wasn't a precise match. These are coding sheets where we want to "code up", or complete the coding. This procedure for this is very similar to that of error correction, with the difference that this also involves new coding.
+
+If you find yourself revisiting a datapoint and re-evaluating the actual existing coding, as opposed to only adding new coding or making smaller corrections to the reference format, it is important that you indicate this in the comment section by typing "HG import, checked by GB coder manually and value confirmed/changed to X because Y". This way we can clearly tell apart which datapoints have been confirmed by you as a certified GB coder.
+
+## Practicalities
+Once you have identified what you seek to amend or complete, you can submit an improved version of the coding sheet through the GitHub web browser interface or GitHub desktop app. The way you edit changes is the same as the way you submit new coding sheets via Pull Requests [guide here](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-pull-requests) through the GitHub Desktop app. There are only three differences: no changes to the filename, no re-ordering of rows and a new column.
 
 We do **_not_** recommend changing the file directly in the GitHub web browser interface. It is easy to make a mistake with the alignment of tabs when viewing the file in the GitHub web browser interface. Please download the file, make changes and upload it instead.
 
 ***
-If there is more than one tsv-file in the original_sheets-folder with the relevant glottocode, only concern yourself with the one that is indicated in the sheet-column in the spreadsheet "Grambank_languages_revision_completion". The other files are either the result of double coding or code import from another database. When there is more than one sheet per language, we pick the one with the least missing values for the final dataset. When we create the spreadsheet "Grambank_languages_revision_completion" we only concern ourselves with the one that is picked. Please disregard the others in the rest of this process.
+If there is more than one tsv-file in the original_sheets-folder with the relevant glottocode, only concern yourself with the one that is indicated in the sheet-column in the spreadsheet. The other files are either the result of double coding or code import from another database. When there is more than one sheet per language, we pick the one with the least missing values for the final dataset. When we create the spreadsheet we only concern ourselves with the one that is picked. Please disregard the others in the rest of this process.
 
 ***
 
