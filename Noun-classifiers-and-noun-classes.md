@@ -7,7 +7,7 @@ inu        san-biki
 dog(BIKI) three-CLF.BIKI
 ‘three dogs’
 
-compared with Cicipu [ISO 639-3: awc, Glottocode: cici1237] (McGill 2009:285-286)
+compared with Cicipu (ISO 639-3: awc, Glottolog: cici1237) (McGill 2009:285-286)
 
 kà-bárá      [ká-mpà]  [kà-yápù]
 NC1-old_man  AG1-this   AG1-two
