@@ -8,7 +8,7 @@ For most features, assume that these three elements are present:
 
 Please have a look at these articles for recurrent phrasings and concepts:
 
-* [Affixes/clitics](https://github.com/grambank/Grambank/wiki/Affixes-clitics)
+* [Affixes and clitics](https://github.com/grambank/grambank/wiki/Affixes-and-clitics)
 * [Agreement](https://github.com/grambank/Grambank/wiki/Agreement)
 * [Dedicatory](https://github.com/grambank/Grambank/wiki/Dedicatory)
 * [Indexing](https://github.com/grambank/Grambank/wiki/indexing)
