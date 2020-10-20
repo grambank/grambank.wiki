@@ -41,7 +41,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     3.3 [Morphology](https://github.com/grambank/grambank/wiki/'on-the-verb-noun'-or-'by-morphology')
 
-    3.4 [Affixes and clitics](https://github.com/grambank/grambank/wiki/Affixes-clitics)
+    3.4 [Affixes and clitics](https://github.com/grambank/grambank/wiki/Affixes-and-clitics)
 
     3.5 [Particle](https://github.com/grambank/grambank/wiki/Particle)
 
