@@ -47,7 +47,7 @@ This wiki contains more details on each of the features, search for the feature 
 **See also**
 * [Responsibilities for parties involved in GramBank](https://github.com/grambank/Grambank/wiki/Responsibilities-for-parties-involved-in-GramBank)
 * [List of coder details](https://github.com/grambank/Grambank/wiki/Grambankers-details)
-* [Correcting erroneous coding](https://github.com/grambank/Grambank/wiki/Correcting-erroneous-coding)
+* [Correcting erroneous coding/revising coding/coding up](https://github.com/grambank/grambank/wiki/Revising-existing-coding)
 * [Encountering coding problems and solving them](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them)
 * [Coding strategies, hints and suggestions](https://github.com/grambank/Grambank/wiki/Coding-strategies,-hints-and-suggestions)
 * [Absence of evidence](https://github.com/grambank/Grambank/wiki/Absence-of-evidence)
