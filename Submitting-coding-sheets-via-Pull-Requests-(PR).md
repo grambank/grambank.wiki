@@ -98,7 +98,7 @@ If you are using a source that is not indexed by glottolog, please provide as fu
 
 2) Using Terminal or Command prompt, use Bash to navigate to your local clone of the glottobank/Grambank repository on your computer.
 
-3) Create a new branch, maybe using the Glottocode of the new sheet as BRANCH_NAME:
+3) Create a new branch, maybe using the glottocode of the new sheet as BRANCH_NAME:
 ```bash
 git checkout -b BRANCH_NAME
 ```
