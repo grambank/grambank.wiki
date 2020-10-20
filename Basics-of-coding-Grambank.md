@@ -1,5 +1,5 @@
 # **General workflow**
-This is the general workflow for coding languages. Please see [this page](https://github.com/grambank/grambank/wiki/Correcting-erroneous-coding) for revisions.
+This is the general workflow for coding languages. Please see [this page](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for revisions.
 
 1. Pick/get assigned a language (see list [here](
 https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit?usp=sharing))
