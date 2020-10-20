@@ -10,7 +10,7 @@ Active in the Grambank feature set:
 * GB027 [Are nominal conjunction and comitative expressed by different elements?](https://github.com/grambank/Grambank/wiki/GB027)
 * GB028 [Is there an inclusive/exclusive distinction?](https://github.com/grambank/Grambank/wiki/GB028)
 * GB030 [Is there a gender distinction in independent 3rd person pronouns?](https://github.com/grambank/Grambank/wiki/GB030)
-* GB031 [Is there a dual or unit augmented form (in addition to plural or augmented) for all person categories in the pronoun system?](https://github.com/grambank/Grambank/wiki/GB031)
+* GB031 [Is there a dual or unit augmented form (in addition to plural or augmented) for all person categories in the pronoun or person index system?](https://github.com/grambank/Grambank/wiki/GB031)
 * GB035 [Are there three or more distance contrasts in demonstratives?](https://github.com/grambank/Grambank/wiki/GB035)
 * GB036 [Do demonstratives show an elevation distinction?](https://github.com/grambank/Grambank/wiki/GB036)
 * GB037 [Do demonstratives show a visible-nonvisible distinction?](https://github.com/grambank/Grambank/wiki/GB037)
