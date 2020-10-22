@@ -47,6 +47,8 @@ elements and morphological exponents has been elusive (Haspelmath 2011)."
 are many other ways in which nouns are grouped into classes (e.g. different ways
 of forming plurals, such as Swedish plural classes -or/-ar/-er/-n/-Ø)'"
 
+[Note from Jakob: only 1. is really relevant to coders and users. Perhaps we can shorten the article a bit.]
+
 # Haspelmath's solutions
 
 Haspelmath proposes that both classifiers and noun class markers are types of 'nomifiers'. A 'nomification system' is defined as "a paradigm of grammatical markers which occur on noun-associated forms and each of which reflects a broad property of the corresponding noun other than person and number". A nomifier is a grammatical marker in such as system.  
@@ -57,6 +59,8 @@ Grambank in practice uses a modified version of these criteria in distinguishing
 
 1. Coders first check whether there is a gender system. This could be described directly in a grammar as gender/noun class system, and fits with our definition of (1) a system consisting of less than thirty nomifiers (2) which are not exclusively used with numerals and possessors.
 2. If numerals/possessors/demonstratives agree with that main gender system, then there is agreement. If they have their own system of nomification, then the class markers are considered classifiers.
+
+[Note from Jakob: instead of structuring the article in a "problem -> solution" sequence, we could start by mentioning our definition at the outset, and simply acknowledge that there's a definition problem after that, with some references. I really like the next section, it's a good idea to contrast our criteria with other criteria in the literature.]
 
 # Other criteria
 
