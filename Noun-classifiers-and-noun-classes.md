@@ -69,6 +69,12 @@ marker that varies depending on the modified noun, and is not the same
 as a marker of a gender system used also on noun modifiers other than
 cardinal numerals or demonstratives or on predicates."
 
+I would change that to:
+"This question concerns whether some cardinal numerals occur with a
+marker that varies depending on the modified noun, and is not the same
+as a marker of a gender system used also on noun modifiers other than
+cardinal numerals, demonstratives, possessives or on predicates."
+
 # Other criteria
 
 These criteria contrast with the following criteria from Aikhenvald (2006), 
