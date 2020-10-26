@@ -62,6 +62,13 @@ Grambank in practice uses a modified version of these criteria in distinguishing
 
 [Note from Jakob: instead of structuring the article in a "problem -> solution" sequence, we could start by mentioning our definition at the outset, and simply acknowledge that there's a definition problem after that, with some references. I really like the next section, it's a good idea to contrast our criteria with other criteria in the literature.]
 
+
+comment from Martin Haspelmath on the numberal classifiers issue:
+"This question concerns whether some cardinal numerals occur with a
+marker that varies depending on the modified noun, and is not the same
+as a marker of a gender system used also on noun modifiers other than
+cardinal numerals or demonstratives or on predicates."
+
 # Other criteria
 
 These criteria contrast with the following criteria from Aikhenvald (2006), 
