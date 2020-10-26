@@ -57,7 +57,7 @@ He further suggests that, if linguists want to invoke the traditional notion of 
 
 Grambank in practice uses a modified version of these criteria in distinguishing gender from classifiers:
 
-1. Coders first check whether there is a gender system. This could be described directly in a grammar as gender/noun class system, and fits with our definition of (1) a system consisting of less than thirty nomifiers (2) which are not exclusively used with numerals and possessors.
+1. Coders first check whether there is a gender system. This could be described directly in a grammar as gender/noun class system, and fits with our definition of a system of nomifiers  which are not exclusively used with numerals, possessors and demonstratives.
 2. If numerals/possessors/demonstratives agree with that main gender system, then there is agreement. If they have their own system of nomification, then the class markers are considered classifiers.
 
 [Note from Jakob: instead of structuring the article in a "problem -> solution" sequence, we could start by mentioning our definition at the outset, and simply acknowledge that there's a definition problem after that, with some references. I really like the next section, it's a good idea to contrast our criteria with other criteria in the literature.]
