@@ -16,14 +16,14 @@ Here are some bullet points of things that must be covered
 
 **Sample text**
 
-Dear <insert full name and title>
+Dear < insert full name with title >
 
-My name is <insert name> and I work with collecting information for a global grammatical survey - Grambank. I'm writing to you because I'm interested in <insert language name>
+My name is < insert name > and I work with collecting information for a global grammatical survey - Grambank. I'm writing to you because I'm interested in < insert language name >
 
-Grambank is a database of structural (typological) features of language. It consists of 200 logically independent features spanning most subdomains of morphosyntax. The Grambank feature questionnaire has been filled in, based on reference grammars, for over 1000 languages. The aim to eventually reach as many as 3,000 languages.  The database can be used to investigate deep language prehistory, the geographical-distribution of features, language universals and the functional interaction of structural features.
+Grambank is a database of structural (typological) features of language. It consists of 195 logically independent features spanning most subdomains of morphosyntax. The Grambank feature questionnaire has been filled in, based on reference grammars, for over 2000 languages. The aim to eventually reach as many as 3,500 languages.  The database can be used to investigate deep language prehistory, the geographical-distribution of features, language universals and the functional interaction of structural features.
 
-I have been coding <insert language name> based on the following resources
-<insert list of resources>. There are a few things that I didn't understand fully or that were not mentioned. I was wondering if I could go over a few of these items with you? I don't want to take up too much of your time, and you're welcome to reject the request. The final coding may contain some "?"s in the end, that's alright. It is often not possible to know everything in this questionnaire about every language, we'd just like to confirm with you some important issues so that they are recorded correctly.
+I have been coding < insert language name > based on the following resources
+< insert list of resources >. There are a few things that I didn't understand fully or that were not mentioned. I was wondering if I could go over a few of these items with you? I don't want to take up too much of your time, and you're welcome to reject the request. The final coding may contain some "?"s in the end, that's alright. It is often not possible to know everything in this questionnaire about every language, we'd just like to confirm with you some important issues so that they are recorded correctly.
 
 
 
