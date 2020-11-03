@@ -13,7 +13,7 @@ https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo2
 9. When encountering problems: solve them like [this](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them)
 10. [submit finished coding](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
 
-### *Referencing correctly content-wise
+### Referencing correctly content-wise
 The source you are using should describe the language you are coding. You should not use inference from statements about the language family at large or inference from other related languages. You can use implicit information from an extensive resource ([see article on absence of evidence](https://github.com/grambank/grambank/wiki/Absence-of-evidence)), but you should not make inferences from statements about other languages. 
 
 Our coding will be used in the analysis of these languages. If we use inference in this manner we distort the data by introducing too much similarity where it may not be warranted.
@@ -46,16 +46,15 @@ This wiki contains more details on each of the features, search for the feature 
 
 **See also**
 * [Responsibilities for parties involved in GramBank](https://github.com/grambank/Grambank/wiki/Responsibilities-for-parties-involved-in-GramBank)
-* [List of coder details](https://github.com/grambank/Grambank/wiki/Grambankers-details)
-* [Correcting erroneous coding/revising coding/coding up](https://github.com/grambank/grambank/wiki/Revising-existing-coding)
+* [Referencing source in Grambank](https://github.com/grambank/Grambank/wiki/Referencing-source-in-Grambank)
+* [Revising coding/coding up](https://github.com/grambank/grambank/wiki/Revising-existing-coding)
 * [Encountering coding problems and solving them](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them)
 * [Coding strategies, hints and suggestions](https://github.com/grambank/Grambank/wiki/Coding-strategies,-hints-and-suggestions)
 * [Absence of evidence](https://github.com/grambank/Grambank/wiki/Absence-of-evidence)
-* [Some preliminaries on typology in general as it relates to GramBank](https://github.com/grambank/Grambank/wiki/Some-preliminaries-on-typology-in-general-as-it-relates-to-GramBank)
-* [Background of the GramBank questionnaire](https://github.com/grambank/Grambank/wiki/Background-of-the-GramBank-questionnaire)
+* [Some preliminaries on typology in general as it relates to Grambank](https://github.com/grambank/Grambank/wiki/Some-preliminaries-on-typology-in-general-as-it-relates-to-GramBank)
+* [Background of the Grambank questionnaire](https://github.com/grambank/Grambank/wiki/Background-of-the-GramBank-questionnaire)
 * [Dependencies between features](https://github.com/grambank/Grambank/wiki/Dependencies-between-features)
 * [Recurrent phrasings and concepts](https://github.com/grambank/Grambank/wiki/Recurrent-phrasings-and-concepts)
 * [Language internal variation](https://github.com/grambank/Grambank/wiki/Language-internal-variation)
 * [How we learn about the languages' structure so that we might code](https://github.com/grambank/Grambank/wiki/How-we-learn-about-the-languages%E2%80%99-structure-so-that-we-might-code)
 * [Interacting with experts](https://github.com/grambank/Grambank/wiki/Interacting-with-experts)
-* [Referencing source in Grambank](https://github.com/grambank/Grambank/wiki/Referencing-source-in-Grambank)
