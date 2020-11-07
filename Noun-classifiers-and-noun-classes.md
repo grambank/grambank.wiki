@@ -20,34 +20,17 @@ NC1-old.man  AG1-this AG1-two
 
 # Problems distinguishing noun class markers from classifiers
 
-These two phenomena look similar, but are described as numeral classifiers in the case of Japanese and as a gender system in the case of Cicipu, where the numeral can agree with the noun. Haspelmath (2018) expands on this point to note the following problems with the terms 'gender' and 'classifier':
+These two phenomena look similar, but are described as numeral classifiers in the case of Japanese and as a gender system in the case of Cicipu, where the numeral can agree with the noun. Haspelmath (2018) expands on this point to note the following problems with the terms 'gender' and 'classifier': "It has been found recently that gender and classifier systems cannot be kept apart
+clearly, despite what had been thought earlier (e.g. Dixon 1986)..."
 
-1. "It has been found recently that gender and classifier systems cannot be kept apart
-clearly, despite what had been thought earlier (e.g. Dixon 1986)."
 
-2. "But we still want to talk about gender in the traditional sense (e.g. in contexts
-where we discuss “aquisition of gender” (Audring 2016), or when we informally
-ask whether a language has gender)."
+Grambank in practice uses a modified version of these criteria in distinguishing gender from classifiers:
 
-3. "Gender systems with few classes are very prominent in European languages
-and thus have unduly dominated our thinking about nominal classification
-systems."
+1. Coders first check whether there is a gender system. This could be described directly in a grammar as gender/noun class system, and fits with our definition of a system of nomifiers  which are not exclusively used with numerals, possessors and demonstratives.
 
-4. "Gender is typically defined through “agreement”, but this notion is itself
-poorly defined, and it does not allow us to distinguish gender from classifiers."
 
-5. "Gender is the name of a feature (like number and case), while classifier
-is the name of a kind of marker."
+2. If numerals/possessors/demonstratives agree with that main gender system, then there is agreement. If they have their own system of nomification, then the class markers are considered classifiers.
 
-6. "Classifiers are often said to be separate elements, whereas gender markers
-are thought to be inflectional exponents, but the distinction between separate
-elements and morphological exponents has been elusive (Haspelmath 2011)."
-
-7. "The term “nominal classification” for the intended domain is odd, because there
-are many other ways in which nouns are grouped into classes (e.g. different ways
-of forming plurals, such as Swedish plural classes -or/-ar/-er/-n/-Ø)'"
-
-[Note from Jakob: only 1. is really relevant to coders and users. Perhaps we can shorten the article a bit.]
 
 # Haspelmath's solutions
 
@@ -55,10 +38,7 @@ Haspelmath proposes that both classifiers and noun class markers are types of 'n
 
 He further suggests that, if linguists want to invoke the traditional notion of gender, a gender system can be defined as "a nomifier system with up to 20 nomifier classes (= gender classes) whose nomifiers are not restricted to occurring on numerals and possibly other adnominal modifiers, or restricted to occurring on possessors".  
 
-Grambank in practice uses a modified version of these criteria in distinguishing gender from classifiers:
 
-1. Coders first check whether there is a gender system. This could be described directly in a grammar as gender/noun class system, and fits with our definition of a system of nomifiers  which are not exclusively used with numerals, possessors and demonstratives.
-2. If numerals/possessors/demonstratives agree with that main gender system, then there is agreement. If they have their own system of nomification, then the class markers are considered classifiers.
 
 [Note from Jakob: instead of structuring the article in a "problem -> solution" sequence, we could start by mentioning our definition at the outset, and simply acknowledge that there's a definition problem after that, with some references. I really like the next section, it's a good idea to contrast our criteria with other criteria in the literature.]
 
