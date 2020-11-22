@@ -18,6 +18,8 @@ The source you are using should describe the language you are coding. You should
 
 Our coding will be used in the analysis of these languages. If we use inference in this manner we distort the data by introducing too much similarity where it may not be warranted.
 
+All datapoints filled in must have a reference, including question marks.
+
 ## Introduction 
 Grambank contains information on structural features, i.e. morphosyntax. Grambank contains 195 features, 189 of which are binary and 6 which are multi-valued. The binary features are phrased as yes/no-questions. For example:
 
