@@ -1,5 +1,7 @@
 ## Basics
 
+All data-points in Grambank need a source, including ?s. Sources for ? data-points are all the sources that were consulted. If in future another sources is published, we know whether it was considered for this feature or not.
+
 Sources used in Grambank are to be formatted in the following way:
 
 Author (and Author (and Author)) YEAR:page(s)
