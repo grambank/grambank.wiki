@@ -44,8 +44,8 @@ If the issue is not solved in the mailing list, it will be discussed at the next
 
 ￼A not uncommon case is when nothing is mentioned about a given feature in the grammatical description, this could mean either that
 
-1) The language doesn't have it, i.e., the should be value "0".
-2) The language may or may not have it, it's just that the grammar isn't complete enough to cover it, i.e., the value should be "?".
+1) The language doesn't have it, i.e. the value should be 0.
+2) The language may or may not have it. The grammar is not complete enough to cover it. That is, the value should be ?.
 
 It is not easy determine which of these cases it is you're face with. This is why we have hired you, for your ability to make judgements and take in a lot of different information. There are different grammar writing traditions in different parts of the world and for different language families. In same parts it is obvious that you need to describe a certain phenomena, whereas in others it is not commonly known to descriptivists and often gets left out - even when it is present.
 
