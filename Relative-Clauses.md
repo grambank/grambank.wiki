@@ -6,7 +6,7 @@ tall') as the main clause. A dependent clause is a relative clause if
 it modifies the head. For example, a dependent clause that can modify
 'the woman' is 'who has a green hat'. (It may be that the function of
 the nominal takes in the relative clause is in some way restricted,
-e.g., it may only function as subject but not as object, but this does
+e.g. it may only function as subject but not as object, but this does
 not concern the present set of questions on the relative clause.) The
 questions mainly concern the placement of the relative clause with
 respect to the head nominal. Before spelling out the ordering options,
@@ -17,7 +17,7 @@ require an overt anaphoric pronoun "copy" of the head nominal, either
 in the main clause or in the dependent clause. 
 
 **A:** Suppose now that a language requires no overt pronoun copy in the
-main clause (i.e., no pronoun copy is required at all, or one is required
+main clause (i.e. no pronoun copy is required at all, or one is required
 in the relative clause), the following may happen:
 
 * GB327: Can the relative clause follow the noun?
