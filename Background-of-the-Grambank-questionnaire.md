@@ -34,21 +34,21 @@ Here are the different questionnaires, their associated publications, number of 
 * Features: 121
 * Languages: 21
 * Designers: Angela Terrill, Michael Dunn, Stephen Levinson, Eva Lindström, and Ger Reesink
-* Publication: Dunn, M., Terrill, A., Reesink, G., Foley, R. A., & Levinson, S. C. (2005). Structural phylogenetics and the reconstruction of ancient language history. Science, 309(5743), 2072-2075. doi:10.1126/science.1114615,
+* Publication: Dunn, M., Terrill, A., Reesink, G., Foley, R. A., & Levinson, S. C. 2005. Structural phylogenetics and the reconstruction of ancient language history. *Science*, 309(5743), 2072-2075.
 * Focus: Oceanic and papuan languages
 
 **Pioneers2**
 * Features: 115
 * Languages: 38
 * Designers: Dunn, Michael, Stephen C. Levinson, Eva Lindström, Ger Reesink, and Angela Terrill
-* Publication: Dunn, M., Levinson, S. C., Lindström, E., Reesink, G., & Terrill, A. (2008). Structural phylogeny in historical linguistics: Methodological explorations applied in Island Melanesia. Language, 84(4), 710-759. doi:10.1353/lan.0.0069
+* Publication: Dunn, M., Levinson, S. C., Lindström, E., Reesink, G., & Terrill, A. 2008. Structural phylogeny in historical linguistics: Methodological explorations applied in Island Melanesia. *Language*, 84(4), 710-759.
 * Focus: Oceanic and papuan languages
 
 **Sahul**
 * Features: 160
 * Languages: 121
 * Designers: Ger Reesink and Michael Dunn
-* Publication: Reesink, G., Singer, R., & Dunn, M. (2009). Explaining the linguistic diversity of Sahul using population models. PLoS Biology, 7(11), e1000241. doi:10.1371/journal.pbio.1000241.
+* Publication: Reesink, G., Singer, R., & Dunn, M. 2009. Explaining the linguistic diversity of Sahul using population models. *PLoS Biology*, 7(11), e1000241.
 * Focus: Australian (both PN and non-PN),, Oceanic, other Western Austronesian, Papuan (both TNG and non-TNG), Andamese
 
 **NTS (Nijmegen Typological Survey)**
@@ -81,42 +81,43 @@ As we code new languages we learn new things about how to apply our comparative 
 
 **References <shall be ordered correctly>:**
 
-Collins, Chris and Richard Kayne (2009) Database of the Syntactic Structures of the World's Languages. ((Available online at: http://sswl.railsplayground.net/)
+Collins, Chris and Richard Kayne. 2009. *Database of the Syntactic Structures of the World's Languages*. ((Available online at: http://sswl.railsplayground.net/)
 
 Cysouw, Michael & Jeff Good. 2013. Languoid, Doculect, Glossonym: Formalizing the notion “language”. Language Documentation and Conservation 7. 331-359. http://hdl.handle.net/10125/4606
 Di Garbo, Francesca (forth) The interaction between gender, number and evaluative markers. Ph.D thesis at Stockholm Univeristy
 
-Dryer, Matthew S (2013) Polar Questions.  In:Dryer, Matthew S. & Haspelmath, Martin (eds.)  The World Atlas of Language Structures Online.  Leipzig: Max Planck Institute for Evolutionary Anthropology. 
+Dryer, Matthew S 2013. Polar Questions. In: Dryer, Matthew S. & Haspelmath, Martin (eds.) *The World Atlas of Language Structures Online*. Leipzig: Max Planck Institute for Evolutionary Anthropology. 
 
-Dryer, Matthew S. & Haspelmath, Martin (eds.)  (2013) The World Atlas of Language Structures Online.  Leipzig: Max Planck Institute for Evolutionary Anthropology.
+Dryer, Matthew S. & Haspelmath, Martin (eds.) 2013. *The World Atlas of Language Structures Online*.  Leipzig: Max Planck Institute for Evolutionary Anthropology.
 
-Dunn, Michael, Angela Terrill, Ger Reesink, Robert A. Foley & Stephen C. Levinson. 2005. Structural phylogenetics and the reconstruction of ancient language history. Science 309. 2072–2075.
-Dunn, Michael, Robert A. Foley, Stephen C. Levinson, Ger Reesink & Angela Terrill. 2007. Statistical reasoning in the evaluation of typological diversity in Island Melanesia. Oceanic Linguistics 46(2). 388-403.
+Dunn, Michael, Angela Terrill, Ger Reesink, Robert A. Foley & Stephen C. Levinson. 2005. Structural phylogenetics and the reconstruction of ancient language history. *Science* 309. 2072–2075.
 
-Dunn, Michael, Stephen C. Levinson, Eva Lindström, Ger Reesink, & Angela Terrill. 2008. Structural phylogeny in historical linguistics: Methodological explorations applied in Island Melanesia. Language 84(4). 710-759
+Dunn, Michael, Robert A. Foley, Stephen C. Levinson, Ger Reesink & Angela Terrill. 2007. Statistical reasoning in the evaluation of typological diversity in Island Melanesia. *Oceanic Linguistics* 46(2). 388-403.
 
-Floyd, S. (2013). Do field linguists really ask the “wrong questions”? A reply to Haspelmath (2012a). Blog post on Diversity Linguistics Comment.
+Dunn, Michael, Stephen C. Levinson, Eva Lindström, Ger Reesink, & Angela Terrill. 2008. Structural phylogeny in historical linguistics: Methodological explorations applied in Island Melanesia. *Language* 84(4). 710-759
 
-Hartmann, Iren & Haspelmath, Martin & Taylor, Bradley (eds.) 2013. Valency Patterns Leipzig. Leipzig: Max Planck Institute for Evolutionary Anthropology. 
+Floyd, S. 2013. Do field linguists really ask the “wrong questions”? A reply to Haspelmath (2012a). *Blog post on Diversity Linguistics Comment*.
 
-Haspelmath, M. (2010a). Comparative concepts and descriptive categories and in cross-linguistic studies. Language, 86:663–687. Max Planck Institute for Evolutionary Anthropology.
+Hartmann, Iren & Haspelmath, Martin & Taylor, Bradley (eds.) 2013. *Valency Patterns Leipzig*. Leipzig: Max Planck Institute for Evolutionary Anthropology. 
 
-Haspelmath, M. (2010b). Framework-free grammatical theory. In Heine, B. and Narrog, H., editors, The Oxford Hhandbook of Linguistics Analysis. Oxford University Press, Oxford.
+Haspelmath, M. 2010a. Comparative concepts and descriptive categories and in cross-linguistic studies. *Language*, 86:663–687. Max Planck Institute for Evolutionary Anthropology.
 
-Michaelis, Susanne Maria & Maurer, Philippe & Haspelmath, Martin & Huber, Magnus (eds.) 2013. Atlas of Pidgin and Creole Language Structures Online. Leipzig: Max Planck Institute for Evolutionary Anthropology.
+Haspelmath, M. 2010b. Framework-free grammatical theory. In Heine, B. and Narrog, H., editors, *The Oxford Hhandbook of Linguistics Analysis*. Oxford University Press, Oxford.
 
-Moran, Steven. 2012. Phonetics Information Base and Lexicon. PhD thesis. University of Washington.
+Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.). 2014. *Ethnologue: Languages of the World, Seventeenth edition*. Dallas, Texas: SIL International. Online version: http://www.ethnologue.com.
 
-Reesink, G., Singer, R., & Dunn, M. (2009). Explaining the linguistic diversity of Sahul using population models. PLoS Biology, 7(11), e1000241. doi:10.1371/journal.pbio.1000241
+Michaelis, Susanne Maria & Maurer, Philippe & Haspelmath, Martin & Huber, Magnus (eds.) 2013. *Atlas of Pidgin and Creole Language Structures Online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
 
-Round, E. (2013). ‘Big data’ typology and linguistic phylogenetics: Design principles for valid datasets. In 21st Manchester Phonology Meeting.
+Moran, Steven. 2012. *Phonetics Information Base and Lexicon*. PhD thesis. University of Washington.
 
-Round, Erich (2014) What to report? — Bayesian clustering & ‘researcher degrees of freedom’. TaSiL, Aarhus, Denmark
+Reesink, Ger & Michael Dunn 2012. Systematic typological comparison as a tool for investigating language history. in Nicholas Evans and Marian Klamer (eds.) *Language Documentation & Conservation Special Publication No. 5: Melanesian Languages on the Edge of Asia: Challenges for the 21st Century*. pp. 34–71
 
-Round, E. and Bonnin, C. (2013). How to design a dataset which doesn’t undermine automated analysis. In Association for Linguistic Typology’s 10th Biennial Conference (ALT 10).
+Reesink, G., Singer, R., & Dunn, M. 2009. Explaining the linguistic diversity of Sahul using population models. *PLoS Biology*, 7(11), e1000241.
 
-Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.). 2014. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: http://www.ethnologue.com.
+Round, E. 2013. ‘Big data’ typology and linguistic phylogenetics: Design principles for valid datasets. In *21st Manchester Phonology Meeting*.
 
-Reesink, Ger & Michael Dunn (2012) Systematic typological comparison as a tool for investigating language history. in Nicholas Evans and Marian Klamer (eds) Language Documentation & Conservation Special Publication No. 5 Melanesian Languages on the Edge of Asia: Challenges for the 21st Century. pp. 34–71
+Round, Erich 2014. What to report? — Bayesian clustering & ‘researcher degrees of freedom’. TaSiL, Aarhus, Denmark
 
-Stassen, Leon (2013) Predicative Possession.  In: Dryer, Matthew S. & Haspelmath, Martin (eds.)  The World Atlas of Language Structures Online.  Leipzig: Max Planck Institute for Evolutionary Anthropology.  
+Round, E. and Bonnin, C. 2013. How to design a dataset which doesn’t undermine automated analysis. In *Association for Linguistic Typology’s 10th Biennial Conference* (ALT 10).
+
+Stassen, Leon 2013. Predicative Possession. In: Dryer, Matthew S. & Haspelmath, Martin (eds.) *The World Atlas of Language Structures Online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.  
