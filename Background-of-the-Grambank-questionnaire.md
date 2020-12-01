@@ -14,7 +14,7 @@ The aim of GramBank is to create a large database of structural features coded b
 
 **The design of GramBank**
 
-Features are designed, as much as possible, in terms of language independent and cross-linguistically comparable categories, i.e., semantics, morphemes, order of elements, obligatoriness, etc. These features conform to basic database design principles to the extent that this is reconcilable with the aims of coverage, ease of codability and reusability of legacy data.
+Features are designed, as much as possible, in terms of language independent and cross-linguistically comparable categories, e.g. semantics, morphemes, order of elements, obligatoriness, etc. These features conform to basic database design principles to the extent that this is reconcilable with the aims of coverage, ease of codability and reusability of legacy data.
 
 **Data sources for GramBank**
 
