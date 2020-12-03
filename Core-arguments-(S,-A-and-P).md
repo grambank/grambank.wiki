@@ -1,4 +1,4 @@
-For the purpose of Grambank, we define *core arguments* as those arguments functioning as the single argument of an intransitive verb (=S), as the patient-like argument of a transitive verb (=P), or as the agent-like argument of a transitive verb (=A).
+For the purpose of Grambank, we define *core arguments* as those arguments functioning as the single argument of an intransitive verb (=S), as the patient-like argument of a transitive verb (=P), or as the agent-like argument of a transitive verb (=A). Only major argument marking patterns found with a substantial number of verbs are considered here.
 
 Our definition of *core argument* and each type of core argument is relevant for the following Grambank features:
 
