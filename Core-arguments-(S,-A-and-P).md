@@ -18,3 +18,7 @@ Our definition of *core argument* and each type of core argument is relevant for
 * GB408 [Is there any accusative alignment of flagging?](https://github.com/grambank/Grambank/wiki/GB408)
 * GB409 [Is there any ergative alignment of flagging?](https://github.com/grambank/Grambank/wiki/GB409)
 * GB410 [Is there any neutral alignment of flagging?](https://github.com/grambank/Grambank/wiki/GB410)
+
+## References
+
+Haspelmath, Martin. 2011. On S, A, P, T, and R as comparative concepts for alignment typology. *Linguistic Typology* 15: 3, 535–567.
