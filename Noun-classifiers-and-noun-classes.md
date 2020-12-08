@@ -20,8 +20,7 @@ NC1-old.man  AG1-this AG1-two
 
 # Problems distinguishing noun class markers from classifiers
 
-These two phenomena look similar, but are described as numeral classifiers in the case of Japanese and as a gender system in the case of Cicipu, where the numeral can agree with the noun. Haspelmath (2018) expands on this point to note the following problems with the terms 'gender' and 'classifier': "It has been found recently that gender and classifier systems cannot be kept apart
-clearly, despite what had been thought earlier (e.g. Dixon 1986)..."
+These two phenomena look similar, but are described as numeral classifiers in the case of Japanese and as a gender system in the case of Cicipu, where the numeral can agree with the noun. Haspelmath (2018) expands on this point to note the following problems with the terms 'gender' and 'classifier': "It has been found recently that gender and classifier systems cannot be kept apart clearly, despite what had been thought earlier (e.g. Dixon 1986)..."
 
 
 Grambank in practice uses a modified version of these criteria in distinguishing gender from classifiers:
@@ -40,19 +39,15 @@ He further suggests that, if linguists want to invoke the traditional notion of 
 
 
 
-[Note from Jakob: instead of structuring the article in a "problem -> solution" sequence, we could start by mentioning our definition at the outset, and simply acknowledge that there's a definition problem after that, with some references. I really like the next section, it's a good idea to contrast our criteria with other criteria in the literature.]
+[Note from Jakob: instead of structuring the article in a 'problem -> solution' sequence, we could start by mentioning our definition at the outset, and simply acknowledge that there's a definition problem after that, with some references. I really like the next section, it's a good idea to contrast our criteria with other criteria in the literature.]
 
 
-comment from Martin Haspelmath on the numberal classifiers issue:
-"This question concerns whether some cardinal numerals occur with a
-marker that varies depending on the modified noun, and is not the same
-as a marker of a gender system used also on noun modifiers other than
+comment from Martin Haspelmath on the numeral classifiers issue:
+"This question concerns whether some cardinal numerals occur with a marker that varies depending on the modified noun, and is not the same as a marker of a gender system used also on noun modifiers other than
 cardinal numerals or demonstratives or on predicates."
 
 I would change that to:
-"This question concerns whether some cardinal numerals occur with a
-marker that varies depending on the modified noun, and is not the same
-as a marker of a gender system used also on noun modifiers other than
+"This question concerns whether some cardinal numerals occur with a marker that varies depending on the modified noun, and is not the same as a marker of a gender system used also on noun modifiers other than
 cardinal numerals, demonstratives, possessives or on predicates."
 
 # Other criteria
@@ -105,7 +100,7 @@ gender systems and some so-called classifier systems
 
 
 to quote:
-'2. Some problems with the terms “gender” and “classifier”
+'2. Some problems with the terms 'gender' and 'classifier'
 
 
 his solution:
