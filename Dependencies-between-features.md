@@ -8,7 +8,7 @@ There exists a dependency between a set of four features concerning articles in 
 * GB022 [Are there prenominal articles?](https://github.com/grambank/Grambank/wiki/GB022)
 * GB023 [Are there postnominal articles?](https://github.com/grambank/Grambank/wiki/GB023)
 
-It is possible that a 1 in either GB022 or GB023 (or both) necessarily predicts a 1 in at least one of GB020 or GB021: if there are prenominal or postnominal articles, then there are also definite or indefinite articles. This depends on our understanding of "indefinite article" (non-specific articles included). GB021 does not ask if there are indefinite articles of any kind, but if it an indefinite article is commonly used. Some grammar writes would not describe a marker as an indefinite article if it isn't commonly used with indefinite nominals, but sometimes markers such as "any" or "some" get subsumed under the label.
+It is possible that a 1 in either GB022 or GB023 (or both) necessarily predicts a 1 in at least one of GB020 or GB021: if there are prenominal or postnominal articles, then there are also definite or indefinite articles. This depends on our understanding of 'indefinite article' (non-specific articles included). GB021 does not ask if there are indefinite articles of any kind, but if it an indefinite article is commonly used. Some grammar writes would not describe a marker as an indefinite article if it isn't commonly used with indefinite nominals, but sometimes markers such as "any" or "some" get subsumed under the label.
 
 In practice, there are virtually no articles which aren't either definite, specific, indefinite or non-specific and therefore these features are dependent on each other.
 
