@@ -1,21 +1,21 @@
-As with all large projects, we sometimes need to revise existing data. We have some errors in the dataset from older coding that we can automatically detect and sometimes experts or coders notice miscoding manually. We also engage in revision when we "code-up", i.e. complete coding sheets for languages where only some datapoints have been imported from elsewhere.
+As with all large projects, we sometimes need to revise existing data. We have some errors in the dataset from older coding that we can automatically detect and sometimes experts or coders notice miscoding manually. We also engage in revision when we complete coding sheets for languages where only some datapoints have been imported from elsewhere.
 
 ## Error correction
 These are the types of errors that we can automatically detect:
 
-* for every row where there is something in the "Value" column, there isn't something in the "Source" column (and vice versa)
-* for every row where there is something in the "Comment" column, there isn't something in the "Value" column
+* for every row where there is something in the 'Value' column, there isn't something in the 'Source' column (and vice versa)
+* for every row where there is something in the 'Comment' column, there isn't something in the 'Value' column
 * there are columns that have missing headers
-* depending on the feature, the allowable characters in the Value column are either "0", "1" or "?" or "?", "1", "2", "3" or "4". Fields in the Value column that contain "1?" are **_not_** allowed. 
+* depending on the feature, the allowable characters in the Value column are either 0, 1 or ? or ?, 1, 2, 3 or 4. Fields in the Value column that contain '1?' are **_not_** allowed. 
 * duplicate values for the same feature and language in the same sheet
 
-[We keep track of these automatically detectable errors in our to do lists. If there are errors in previous coding that you are confident that you can correct adequately, you can reserve that language by adding your name in the column "Reserved by (person)". 
+[We keep track of these automatically detectable errors in our to do lists. If there are errors in previous coding that you are confident that you can correct adequately, you can reserve that language by adding your name in the column 'Reserved by (person)'. 
 
 
-## "Coding up"
-We have inherited datapoints from other projects, and in many instances there are several datapoints left unanswered because there wasn't a precise match. These are coding sheets where we want to "code up", or complete the coding. This procedure for this is very similar to that of error correction, with the difference that this also involves new coding.
+## Coding up
+We have inherited datapoints from other projects, and in many instances there are several datapoints left unanswered because there wasn't a precise match. These are coding sheets where we want to code up, that is, complete the coding. This procedure for this is very similar to that of error correction, with the difference that this also involves new coding.
 
-If you find yourself revisiting a datapoint and re-evaluating the actual existing coding, as opposed to only adding new coding or making smaller corrections to the reference format, it is important that you indicate this in the comment section by typing "HG import, checked by GB coder manually and value confirmed/changed to X because Y". This way we can clearly tell apart which datapoints have been confirmed by you as a certified GB coder.
+If you find yourself revisiting a datapoint and re-evaluating the actual existing coding, as opposed to only adding new coding or making smaller corrections to the reference format, it is important that you indicate this in the comment section by typing 'HG import, checked by GB coder manually and value confirmed/changed to X because Y'. This way we can clearly tell apart which data points have been confirmed by you as a certified GB coder.
 
 ## Practicalities
 Once you have identified what you seek to amend or complete, you can submit an improved version of the coding sheet through the GitHub web browser interface or GitHub desktop app. The way you edit changes is the same as the way you submit new coding sheets via Pull Requests [guide here](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-pull-requests) through the GitHub Desktop app. There are only three differences: no changes to the filename, no re-ordering of rows and a new column.
@@ -33,7 +33,7 @@ If there is more than one tsv-file in the original_sheets-folder with the releva
 
 2) make the edits necessary to the sheet in the spreadsheet program. 
 
-3) add a new column to the sheet. Make the heading "contributed_datapoints". For every row where you made a change, add your acronym in that column. [You can find your acronym here.](https://github.com/grambank/Grambank/blob/master/CONTRIBUTORS.md) If you are editing your own sheet, you do not need to do this.
+3) add a new column to the sheet. Make the heading 'contributed_datapoints'. For every row where you made a change, add your acronym in that column. [You can find your acronym here.](https://github.com/grambank/Grambank/blob/master/CONTRIBUTORS.md) If you are editing your own sheet, you do not need to do this.
 
 4) Make sure it is saved as a **_tsv_**-file and with the exact same file name as before.
 
@@ -63,7 +63,7 @@ If there is more than one tsv-file in the original_sheets-folder with the releva
 
 5) make the necessary edits to fix the problem
 
-6) add a new column to the sheet. Call it "contributed_datapoints". For every row where you made a change, add your acronym in that column. [You can find your acronym here.](https://github.com/grambank/Grambank/blob/master/CONTRIBUTORS.md) If you are editing your own sheet, you do not need to do this.
+6) add a new column to the sheet. Call it 'contributed_datapoints'. For every row where you made a change, add your acronym in that column. [You can find your acronym here.](https://github.com/grambank/Grambank/blob/master/CONTRIBUTORS.md) If you are editing your own sheet, you do not need to do this.
 
 7) Make sure it is saved as a _**tsv**_-file and with the exact same file name as before. 
 
@@ -73,7 +73,7 @@ If there is more than one tsv-file in the original_sheets-folder with the releva
 
 10) click "create pull request" to the right
 
-11) write a short message stating something about the coding sheets committed ("5 languages from Nilotic from SOAS") and select Simon (@SimonGreenhill), Hedvig (@HedvigS) and Robert (@xrotwang) as reviewers.
+11) write a short message stating something about the coding sheets committed (e.g. "5 languages from Nilotic from SOAS") and select Simon (@SimonGreenhill), Hedvig (@HedvigS) and Robert (@xrotwang) as reviewers.
 
 12) once the changes have been processed, delete the branch.
 
