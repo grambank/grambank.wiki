@@ -28,9 +28,9 @@ Grambank contains information on structural features, i.e. morphosyntax. Gramban
 | GB74    | Are there prepositions?| 
 | GB196      | Is there a male/female distinction in 2nd person independent pronouns?    | 
 
-For each language we fill in one value per feature. For binary questions the value “1” means “yes” and the value “0” means “no”. The possible values available for each feature are referred to as the 'value set'. You also have the option of filling in “?” when there is available information, but it is unclear what the coding should be, or if there is no information at all.
+For each language we fill in one value per feature. For binary questions the value **1** means 'yes' and the value **0** means 'no'. The possible values available for each feature are referred to as the 'value set'. You also have the option of filling in **?** when there is available information, but it is unclear what the coding should be, or if there is no information at all.
 
-Many of the questions have to do with the existence of a certain function and/or function-form mapping (such as 74). In these cases a “no” indicates an absence. It can often be hard to clearly confirm an absence when reading linguistic descriptions; that a category is not mentioned doesn’t always mean that it is not there. Absence of evidence is not the same as evidence of absence. It might be that the author didn't investigate it or didn’t think it important to mention. Since negative evidence can be hard to obtain we will address negative responses and uncertainty in further detail [here](https://github.com/grambank/Grambank/wiki/Absence-of-evidence).
+Many of the questions have to do with the existence of a certain function and/or function-form mapping (such as 74). In these cases a 0 indicates an absence. It can often be hard to clearly confirm an absence when reading linguistic descriptions; that a category is not mentioned doesn’t always mean that it is not there. Absence of evidence is not the same as evidence of absence. It might be that the author didn't investigate it or didn’t think it important to mention. Since negative evidence can be hard to obtain we will address negative responses and uncertainty in further detail [here](https://github.com/grambank/Grambank/wiki/Absence-of-evidence).
 
 For each language three columns need to be filled out: Value, Source, and Comment. The top row contains information about the columns. Here is an example of a coding of Wolof for feature GB74 (Are there prepositions?).
 
@@ -38,7 +38,7 @@ For each language three columns need to be filled out: Value, Source, and Commen
 | -------------| -----|-----|-----|-----
 | GB74    | Are there prepositions?| 1  |Sauvageot 1965 Description synchronique d'un dialecte wolof: le parler du Dyolof: 186| |
 
-The source column can only be filled in with values that are valid for the feature. For binary features, that means only "0", "1" or "?". For the multistate features, "2", "3" and "4" are also possible. Only one value is allowed, i.e. "1?" is not a valid coding.
+The source column can only be filled in with values that are valid for the feature. For binary features, that means only **0**, **1** or **?**. For the multistate features, **2**, **3** and **4** are also possible. Only one value is allowed. '1?', for example is not a valid code.
 
 The source column should contain information on the source consulted, preferably complete with page numbers. If you use a source that is not already indexed in Glottolog, let the reviewer team know when you submit the sheet. If you are familiar with bibTeX, you can add an entry for the reference in [gb.bib](https://github.com/grambank/Grambank/blob/master/gb.bib). If not, include a basic APA citation for the reference in [when you submit the sheet](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)). You can read more about referencing [here](https://github.com/grambank/Grambank/wiki/Referencing-source-in-Grambank).
 
