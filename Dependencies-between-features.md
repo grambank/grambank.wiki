@@ -8,7 +8,7 @@ There exists a dependency between a set of four features concerning articles in 
 * GB022 [Are there prenominal articles?](https://github.com/grambank/Grambank/wiki/GB022)
 * GB023 [Are there postnominal articles?](https://github.com/grambank/Grambank/wiki/GB023)
 
-It is possible that a 1 in either GB022 or GB023 (or both) necessarily predicts a 1 in at least one of GB020 or GB021: if there are prenominal or postnominal articles, then there are also definite or indefinite articles. This depends on our understanding of 'indefinite article' (non-specific articles included). GB021 does not ask if there are indefinite articles of any kind, but if it an indefinite article is commonly used. Some grammar writes would not describe a marker as an indefinite article if it isn't commonly used with indefinite nominals, but sometimes markers such as "any" or "some" get subsumed under the label.
+It is possible that a 1 in either GB022 or GB023 (or both) necessarily predicts a 1 in at least one of GB020 or GB021: if there are prenominal or postnominal articles, then there are also definite or indefinite articles. This depends on our understanding of 'indefinite article' (non-specific articles included). GB021 does not ask if there are indefinite articles of any kind, but if it an indefinite article is commonly used. Some grammar writes would not describe a marker as an indefinite article if it is not commonly used with indefinite nominals, but sometimes markers such as *any* or *some* are subsumed under the label.
 
 In practice, there are virtually no articles which aren't either definite, specific, indefinite or non-specific and therefore these features are dependent on each other.
 
@@ -19,7 +19,7 @@ To note down the dependencies we have used a simple system of parenthesis and lo
 
 * () = bracketing information
 * and = and (all feature values need to be met)
-* or = or (inclusive or, i.e. "and/or")
+* or = or (inclusive or, i.e. 'and/or')
 * -> = implies that
 * : = follows feature number and indicates the value of that feature that is involved in the dependency.
 
@@ -45,7 +45,7 @@ There can be more complex relationships, for example
 
 (GB022:1 or GB023:1 or GB172:1 or GB186:1) -> GB020:1
 
-The above examples were all of inclusive or (i.e. "and/or"). Here's a complex relationship of "and", i.e. all values need to be present for the trigger to happen.
+The above examples were all of inclusive or (i.e. 'and/or'). Here's a complex relationship of 'and', i.e. all values need to be present for the trigger to happen.
 
 (GB030:1 and GB050:0 and GB197:0 And GB196:0) -> GB55:1.
 
@@ -58,7 +58,7 @@ To see more examples of mappings, go [here](https://github.com/glottobank/Depend
 When writing down dependencies, please remember:
 * specify both directions if they're both logically relevant, i.e XX001:1 ->XX002:1 and XX002:1 -> XX001:1
 * specify all values of a feature that are dependent, i.e. both  XX001:1 ->XX002:1 and  XX001:0 ->XX002:0
-* "or" is inclusive or ("and/or")
-* "and" means all withing the scope values need to be met
+* 'or' is inclusive or ('and/or')
+* 'and' means all withing the scope values need to be met
 
 You can find mappings of dependencies between different cross-linguistic datasets [here](https://github.com/glottobank/Dependencies-and-mappings-in-cross-linguistic-databases-of-structural-features).
