@@ -38,7 +38,7 @@ Email threads discussing several different issues at ones quickly get confusing,
 It is important that we are consistent, and this is a very hard task. Therefore, please keep in mind that our comparative concepts need to be pragmatically executable, compatible with previous coding and interesting rather than theoretically perfect.
 
 5) If not solved
-If the issue is not solved in the mailing list, it will be discussed at the next meeting. Remember, one solution can also be "it is not clear what to do, code it with "?"".
+If the issue is not solved in the mailing list, it will be discussed at the next meeting. The best coding could still be a ?, for example if it is not clear what the best interpretation of a language specific situation is for Grambank.
 
 **What do I do if the descriptions available do not mention the phenomena at all?**
 
