@@ -28,4 +28,4 @@ Dixon, R. M. W. and Aikhenvald, A. Y. (eds.) 2002. *Word: a cross-linguistic typ
 
 Haspelmath, M. 2011. The indeterminacy of word segmentation and the nature of morphology and syntax. *Folia Linguistica*, 45(1), 31–80.
 
-Lesage, Jakob & Neshcheret, Nataliia. 2017. Wordhood issues while compiling a large-scale typological database. Zürich. (Talk presented at the workshop "What is a word?”, Zürich.)
+Lesage, Jakob & Neshcheret, Nataliia. 2017. Wordhood issues while compiling a large-scale typological database. Zürich. (Talk presented at the workshop "What is a word?", Zürich.)
