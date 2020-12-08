@@ -24,9 +24,9 @@ The primary sources used in GramBank are linguistic descriptions. There are 4,33
 
 GramBank consists, as stated above, to a large part of legacy features from other surveys  - the World Atlas of Language Structures, the Pioneer-questionnaire, the Sahul-questionnaire and the Nijmegen Typological Survey <Hedvig is to insert right refs>.
 
-The first set of features that form the basis of the NTS and later GramBank was created in 2005 by Terrill, Dunn, Levinson, Lindström and Reesink for the Eurocores OMLL project “Pioneers of Island Melanesia” (Dunn et al. 2005). This questionnaire is sometimes referred to as the “Pioneers Questionnaire”. Reesink and Dunn describe the original questionnaire and its development into the so called “Sahul Questionnaire” in their 2012-paper on using structural features in cross-language comparison and investigation of language history:
+The first set of features that form the basis of the NTS and later GramBank was created in 2005 by Terrill, Dunn, Levinson, Lindström and Reesink for the Eurocores OMLL project *Pioneers of Island Melanesia* (Dunn et al. 2005). This questionnaire is sometimes referred to as the “Pioneers Questionnaire”. Reesink and Dunn describe the original questionnaire and its development into the so called “Sahul Questionnaire” in their 2012 paper on using structural features in cross-language comparison and investigation of language history:
 
-_features were selected on the basis of what in the literature (Dunn et al. 2002; Foley 1998, 2000; Lynch et al. 2002) was known as typical or common characteristics of various Austronesian and Papuan lineages. Some improvements on that set was done for Dunn et al (2008:731), in part in response to commentary in Donohue and Musgrave (2007); see also Dunn et al. (2007). But at the start of the study reported in Reesink et al. (2009) we carried out a major overhaul of the questionnaire in consultation with colleagues (acknowledged in Reesink et al. 2009). <sup>1</sup> _
+"features were selected on the basis of what in the literature (Dunn et al. 2002; Foley 1998, 2000; Lynch et al. 2002) was known as typical or common characteristics of various Austronesian and Papuan lineages. Some improvements on that set was done for Dunn et al (2008:731), in part in response to commentary in Donohue and Musgrave (2007); see also Dunn et al. (2007). But at the start of the study reported in Reesink et al. (2009) we carried out a major overhaul of the questionnaire in consultation with colleagues (acknowledged in Reesink et al. 2009)."<sup>1</sup>
 
 Here are the different questionnaires, their associated publications, number of features and languages.
 
@@ -61,7 +61,7 @@ Here are the different questionnaires, their associated publications, number of 
 **GramBank**
 * Features: 204
 * Languages: n/a
-* Designers: Harald Hammarström, Jeremy Collins, Hannah Haynie, Stephen Levinson, Nicholas Evans, Hedvig  * Skirgård, Martin Haspelmath, Michael Dunn
+* Designers: Harald Hammarström, Jeremy Collins, Hannah Haynie, Stephen Levinson, Nicholas Evans, Hedvig Skirgård, Martin Haspelmath, Michael Dunn
 * Publication: None, so far
 * Focus: Global
 
@@ -76,7 +76,7 @@ The legacy features have not been changed in phrasing or meaning, this is to ens
 
 As we code new languages we learn new things about how to apply our comparative concepts, there might be definitions needed for a concept that hadn’t been relevant before. With every such discussion we learn something new and add to the documentation of the feature, keeping it consistent with the legacy definitions of course.
 
-<sup>1</sup> These are: Sjef Barbiers, Milly Crevels, Nick Evans, Rob Goedemans, Eva Lindström, Pieter Muysken, Gunter Senft, Leon Stassen, and Hein van der Voort (Workshop 15 May 2006, Radboud University and Max Planck Institute for Psycholinguistics, Nijmegen, Netherlands). 
+<sup>1</sup>These are: Sjef Barbiers, Milly Crevels, Nick Evans, Rob Goedemans, Eva Lindström, Pieter Muysken, Gunter Senft, Leon Stassen, and Hein van der Voort (Workshop 15 May 2006, Radboud University and Max Planck Institute for Psycholinguistics, Nijmegen, Netherlands). 
 
 
 **References <shall be ordered correctly>:**
