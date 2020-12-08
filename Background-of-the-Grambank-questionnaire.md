@@ -1,30 +1,30 @@
 **Authors**: Hedvig Skirgård, Michael Dunn (+ more, add your name as you contribute)
 
-This is a document that aims to provide some relevant background to the typological enterprise that is GramBank. 
+This is a document that aims to provide some relevant background to the typological enterprise that is Grambank. 
 
-GramBank is a database of structural features of the languages of the world. The database is based at the Department of Linguistic and Cultural Evolution at the MPI of Science of Human History in Jena, directed by Russell Gray. The team working on GramBank includes Harald Hammarström, Michael Dunn, Jeremy Collins, Martin Haspelmath, Outi Vesakoski, Stephen Levinson, Nicholas Evans, Hannah Haynie, Hedvig Skirgård and more.
+Grambank is a database of structural features of the languages of the world. The database is based at the Department of Linguistic and Cultural Evolution at the MPI of Science of Human History in Jena, directed by Russell Gray. The team working on Grambank includes Harald Hammarström, Michael Dunn, Jeremy Collins, Martin Haspelmath, Outi Vesakoski, Stephen Levinson, Nicholas Evans, Hannah Haynie, Hedvig Skirgård and more.
 
-GramBank is a part of a larger project - Glottobank. Glottobank also includes a database on phonological features - PhonoBank - and one on lexical features - LexiBank.
+Grambank is a part of a larger project - Glottobank. Glottobank also includes a database on phonological features - PhonoBank - and one on lexical features - LexiBank.
 
-GramBank consist of a set of 200 features covering a large range of topics within grammar. The features of GramBank are to a large extent legacy features of previous surveys, mainly from the Nijmegen Typological Survey (which in turn is based on work by Ger Reesink, Michael Dunn and many others, more information below) and the World Atlas of Language structures (Dryer, Matthew S. & Haspelmath, Martin (eds.) 2013. The World Atlas of Language Structures Online. Leipzig: Max Planck Institute for Evolutionary Anthropology). 
+Grambank consist of a set of 200 features covering a large range of topics within grammar. The features of Grambank are to a large extent legacy features of previous surveys, mainly from the Nijmegen Typological Survey (which in turn is based on work by Ger Reesink, Michael Dunn and many others, more information below) and the World Atlas of Language structures (Dryer, Matthew S. & Haspelmath, Martin (eds.) 2013. The World Atlas of Language Structures Online. Leipzig: Max Planck Institute for Evolutionary Anthropology). 
 
-**The aims of GramBank**
+**The aims of Grambank**
 
-The aim of GramBank is to create a large database of structural features coded by (at least) means of grammar sketches in order to investigate deep time history. Deep history is the main aim of GramBank, but questions of language universals, shallow language history, language in the brain/mind and functional interaction of structural features are of course also interesting to investigate and possible to address with the data that will be produced.
+The aim of Grambank is to create a large database of structural features coded by (at least) means of grammar sketches in order to investigate deep time history. Deep history is the main aim of Grambank, but questions of language universals, shallow language history, language in the brain/mind and functional interaction of structural features are of course also interesting to investigate and possible to address with the data that will be produced.
 
-**The design of GramBank**
+**The design of Grambank**
 
 Features are designed, as much as possible, in terms of language independent and cross-linguistically comparable categories, e.g. semantics, morphemes, order of elements, obligatoriness, etc. These features conform to basic database design principles to the extent that this is reconcilable with the aims of coverage, ease of codability and reusability of legacy data.
 
-**Data sources for GramBank**
+**Data sources for Grambank**
 
-The primary sources used in GramBank are linguistic descriptions. There are 4,338 languages where there is at least a grammar sketch available (Glottolog). We also want to make use of personal correspondence with language experts that are willing to volunteer their time and energy to the project. We are well aware that there can exists many different analysis of the same language, our intent is by accessing as many available (good) sources of information as possible get as close to the true nature of that language as possible. Since different languages are subject to different levels of quality of the linguistic description available there exists the possibility that this will affect our comparisons. We are aware of this and strive towards minimizing this effect as much as possible.
+The primary sources used in Grambank are linguistic descriptions. There are 4,338 languages where there is at least a grammar sketch available (Glottolog). We also want to make use of personal correspondence with language experts that are willing to volunteer their time and energy to the project. We are well aware that there can exists many different analysis of the same language, our intent is by accessing as many available (good) sources of information as possible get as close to the true nature of that language as possible. Since different languages are subject to different levels of quality of the linguistic description available there exists the possibility that this will affect our comparisons. We are aware of this and strive towards minimizing this effect as much as possible.
 
 **The history of the features that make up Grambank**
 
-GramBank consists, as stated above, to a large part of legacy features from other surveys  - the World Atlas of Language Structures, the Pioneer-questionnaire, the Sahul-questionnaire and the Nijmegen Typological Survey <Hedvig is to insert right refs>.
+Grambank consists, as stated above, to a large part of legacy features from other surveys  - the World Atlas of Language Structures, the Pioneer-questionnaire, the Sahul-questionnaire and the Nijmegen Typological Survey <Hedvig is to insert right refs>.
 
-The first set of features that form the basis of the NTS and later GramBank was created in 2005 by Terrill, Dunn, Levinson, Lindström and Reesink for the Eurocores OMLL project *Pioneers of Island Melanesia* (Dunn et al. 2005). This questionnaire is sometimes referred to as the “Pioneers Questionnaire”. Reesink and Dunn describe the original questionnaire and its development into the so called “Sahul Questionnaire” in their 2012 paper on using structural features in cross-language comparison and investigation of language history:
+The first set of features that form the basis of the NTS and later Grambank was created in 2005 by Terrill, Dunn, Levinson, Lindström and Reesink for the Eurocores OMLL project *Pioneers of Island Melanesia* (Dunn et al. 2005). This questionnaire is sometimes referred to as the “Pioneers Questionnaire”. Reesink and Dunn describe the original questionnaire and its development into the so called “Sahul Questionnaire” in their 2012 paper on using structural features in cross-language comparison and investigation of language history:
 
 "features were selected on the basis of what in the literature (Dunn et al. 2002; Foley 1998, 2000; Lynch et al. 2002) was known as typical or common characteristics of various Austronesian and Papuan lineages. Some improvements on that set was done for Dunn et al (2008:731), in part in response to commentary in Donohue and Musgrave (2007); see also Dunn et al. (2007). But at the start of the study reported in Reesink et al. (2009) we carried out a major overhaul of the questionnaire in consultation with colleagues (acknowledged in Reesink et al. 2009)."<sup>1</sup>
 
@@ -58,7 +58,7 @@ Here are the different questionnaires, their associated publications, number of 
 * Publication: None, so far.
 * Focus: Legacy material from Sahul & Pioneers + Africa
 
-**GramBank**
+**Grambank**
 * Features: 204
 * Languages: n/a
 * Designers: Harald Hammarström, Jeremy Collins, Hannah Haynie, Stephen Levinson, Nicholas Evans, Hedvig Skirgård, Martin Haspelmath, Michael Dunn
@@ -66,13 +66,13 @@ Here are the different questionnaires, their associated publications, number of 
 * Focus: Global
 
 **Correspondences between the questionnaires**
-There are 141 features of the Sahul-questionnaire in the NTS and 118 features from the Sahul-questionnaire made it into GramBank. Of the 131 features that were new in the NTS (i.e. not from the Sahul-set), 42 survived into GramBank. 
+There are 141 features of the Sahul-questionnaire in the NTS and 118 features from the Sahul-questionnaire made it into Grambank. Of the 131 features that were new in the NTS (i.e. not from the Sahul-set), 42 survived into Grambank. 
 
-GramBank also consists of four features that occurred in the Pioneer-questionnaire, but not in the Sahul or NTS. These are a split of a multistate feature concerning counting system into four binary questions instead.
+Grambank also consists of four features that occurred in the Pioneer-questionnaire, but not in the Sahul or NTS. These are a split of a multistate feature concerning counting system into four binary questions instead.
 
-There are also 34 new features of GramBank that have no correspondence in any of the previous surveys, such as features on wh-questions and evidentiality. This set also contain features within the same topic domain as previous, but not identical, such as further questions on negation, voice etc. 
+There are also 34 new features of Grambank that have no correspondence in any of the previous surveys, such as features on wh-questions and evidentiality. This set also contain features within the same topic domain as previous, but not identical, such as further questions on negation, voice etc. 
 
-The legacy features have not been changed in phrasing or meaning, this is to ensure retro-compatibility. There are however 4 features from the Sahul-set (38, 119, 120, 121) that have not made it into GramBank with their current phrasing, but 4 new features with very similar function are found in GramBank instead (327, 308, 310 and 311).
+The legacy features have not been changed in phrasing or meaning, this is to ensure retro-compatibility. There are however 4 features from the Sahul-set (38, 119, 120, 121) that have not made it into Grambank with their current phrasing, but 4 new features with very similar function are found in Grambank instead (327, 308, 310 and 311).
 
 As we code new languages we learn new things about how to apply our comparative concepts, there might be definitions needed for a concept that hadn’t been relevant before. With every such discussion we learn something new and add to the documentation of the feature, keeping it consistent with the legacy definitions of course.
 
