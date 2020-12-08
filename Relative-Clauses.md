@@ -17,7 +17,7 @@ The entire relative clause comes (immediately) before the head nominal as in ***
 
 * GB329: Are there internally-headed relative clauses?
 
-The head nominal occurs inside the relative clause as in **A green hat the woman has** is tall*.
+The head nominal occurs inside the relative clause as in ***A green hat the woman has** is tall*.
 
 * GB331: Are there adjoined relative clauses?
 
