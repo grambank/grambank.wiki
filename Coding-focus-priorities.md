@@ -5,7 +5,7 @@ We keep track of who codes what in [this list](https://github.com/grambank/Gramb
 **ANU**
 1. filling in missing sources, list [here](https://github.com/grambank/Grambank/blob/master/For_coders/Grambank_languages_revision_completion.csv)
 2. Bismarck
-3. languages tagged "ANU Node" for one-per-family with Spanish resources
+3. languages tagged 'ANU Node' for one-per-family with Spanish resources
 4. other one-per-family
 5. Uto-Aztecan
 6. Austronesian & non-austronesian languages of Bismarck’s and the Admiralties
