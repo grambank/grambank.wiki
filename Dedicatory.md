@@ -1,4 +1,4 @@
-For many of the features it matters whether or not a marker is dedicated to a certain function or whether it also has other functions. Exactly what additional functions are "allowable" for a feature actually differs. The general idea is that you shouldn't need anything extra to get the intended function. So if the marker marks X as well as a different function Y that counts as a marker dedicated to X (as well as to Y). But if a marker marks something wider than X that often implies X or needs something extra, then it would not be dedicated. 
+For many of the features it matters whether or not a marker is dedicated to a certain function or whether it also has other functions. Exactly what additional functions are allowed for a feature actually differs. The general idea is that you shouldn't need anything extra to get the intended function. So if the marker marks X as well as a different function Y that counts as a marker dedicated to X (as well as to Y). But if a marker marks something wider than X that often implies X or needs something extra, then it would not be dedicated. 
 
 These are some examples:
 
