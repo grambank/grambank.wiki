@@ -49,9 +49,9 @@ It is fairly common that nothing is mentioned about a given feature in the gramm
 
 It is not easy determine which of these cases it is you're face with. This is why we have hired you, for your ability to make judgements and take in a lot of different information. There are different grammar writing traditions in different parts of the world and for different language families. In same parts it is obvious that you need to describe a certain phenomena, whereas in others it is not commonly known to descriptivists and often gets left out - even when it is present.
 
-First off, you need to determine if the phenomena - if it was present - would be so frequent that it is implausible that the descriptivist has missed it. "Core case" is one such example, if it does exist it should definitely be described. 
+First off, you need to determine if the phenomenon - if it was present - would be so frequent that it is implausible that the descriptivist has missed it. Core case marking is one such example, if it does exist it should definitely be described. 
 
-Likewise, for the feature "Are there numeral classifiers?"and a very big grammar where there is no mention of classifiers and none visible in many examples of constructions with numerals, you may infer 0. In contrast for "Are causatives formed by constructions involving 'say'?" and a rather short grammar sketch where there is no mention of causatives and no texts, you may only infer "?".
+Likewise, for the feature 'Are there numeral classifiers?', if a very big grammar does not mention classifiers and none are visible in many examples of constructions with numerals, you may infer 0. In contrast for 'Are causatives formed by constructions involving 'say'?' and a rather short grammar sketch where there is no mention of causatives and no texts, you may only infer ?.
 
 In either case, remark in the comment field that there was no mention.
 
