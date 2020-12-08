@@ -1,7 +1,7 @@
 This is document outlining the responsibilities of the different parties involved in GramBank.
 
 **Coders**
-* Report in on progress to the project leaders. This includes stating when asked at what stage of coding different languages are and make clear what languages one has called “dibs” on.
+* Report in on progress to the project leaders. This includes stating when asked at what stage of coding different languages are and make clear what languages one has reserved.
 * Consult the major descriptive works for the languages selected
 * If possible and appropriate, consult with language experts. [Read more about this here.](https://github.com/grambank/Grambank/wiki/Interacting-with-experts)
 * turn in coding sheets for languages
