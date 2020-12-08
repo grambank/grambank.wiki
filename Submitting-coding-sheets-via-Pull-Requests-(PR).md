@@ -27,7 +27,7 @@ A coding sheet needs to pass these checks to be incorporated into the dataset:
 * for every row where there is something in the "Value" column, there is something in the "Source" column (and vice versa)
 * for every row where there is something in the "Comment" column, there is something in the "Value" column
 * there are no columns that have missing headers
-* depending on the feature, the allowable characters in the Value column are either "0", "1" or "?" or "?", "1", "2", "3" or "4". Fields in the Value column that contain "1?" are **_not_** allowed.
+* depending on the feature, the allowable characters in the Value column are either 0, 1 or ? or ?, 1, 2, 3 or 4. Fields in the Value column that contain '1?' are **_not_** allowed.
 * citations are in line with [this format](https://github.com/grambank/Grambank/wiki/Referencing-source-in-Grambank).
 
 ***
@@ -36,7 +36,7 @@ A coding sheet needs to pass these checks to be incorporated into the dataset:
 
 The filename should be as follows: first is the acronym for the primary coder, and then the glottocode. For example, Alena Witzlack-Makarevich has coded Amkoe and the filename for that sheet would be
 
-"AWM_hoaa1235.tsv"
+'AWM_hoaa1235.tsv'
 
 You can find your acronym [here](https://github.com/grambank/Grambank/blob/master/CONTRIBUTORS.md).
 
@@ -87,7 +87,7 @@ If you are using a source that is not indexed by glottolog, please provide as fu
 
 7) click "create pull request" to the right
 
-8) write a short message stating something about the coding sheets committed ("5 languages from Nilotic from SOAS"). Select @xrotwang and @HedvigS and @SimonGreenhill as reviewers.
+8) write a short message stating something about the coding sheets committed (e.g. "5 languages from Nilotic from SOAS"). Select @xrotwang and @HedvigS and @SimonGreenhill as reviewers.
 
 9) Reviewers will merge and delete branch as appropriate. If everything is alright, the PR will be reviewed and merged without request for revisions. If there is comment, please answer back in the thread. 
 
@@ -109,7 +109,7 @@ git add original_sheets/YOUR_SHEET
 ```
 6) Commit the changes:
 ```bash
-git commit -a -m"added sheet for GLOTTOCODE"
+git commit -a -m "added sheet for GLOTTOCODE"
 ```
 7) Push your changes to GitHub:
 ```bash
