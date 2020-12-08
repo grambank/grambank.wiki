@@ -14,7 +14,7 @@ In order to accomplish this we need to communicate, and we need concrete definit
 1. read [feature description thoroughly](https://github.com/grambank/Grambank/wiki/List-of-all-features)
 2. if possible, do a quick search of the internet and your university library for already existing writings on the subject, it might assist you more than you think! You're also most welcome to search through [old discussions at the mailing list](https://groups.google.com/forum/#!forum/grambank-and-nts-coders-discussion), [old meeting notes](https://drive.google.com/open?id=0B-lVFHmduY1Wb3FURnhTVkJvakE) and [GitHub-issue threads](https://github.com/grambank/Grambank/issues/). Do not stop here, this is just to help you orient yourself and to improve the following discussions. It's better if future discussions build on previous instead of re-starting
 3. talk to local group of coders where you are
-4. [bring up the issue as a GitHub-issue](https://github.com/grambank/Grambank/issues/new), tagging the relevant patron and clearly stating which feature(s) you're having trouble with. Give a clear context of the language, the source you're using and preferably include quotes or examples from the source. Use the tag "coding problem", and as mentioned before: don't forget to tag the patron. Please limit each thread to discussion of one problem, be it relevant to several features or just one. Do not mix several different separate topics in one thread.
+4. [bring up the issue as a GitHub-issue](https://github.com/grambank/Grambank/issues/new), tagging the relevant patron and clearly stating which feature(s) you're having trouble with. Give a clear context of the language, the source you're using and preferably include quotes or examples from the source. Use the tag 'coding problem', and as mentioned before: don't forget to tag the patron. Please limit each thread to discussion of one problem, be it relevant to several features or just one. Do not mix several different separate topics in one thread.
 5. the patron will now respond and discuss with you. Other coders and associated people are also welcome to partake in the discussion, but are not required to follow all twists and turns. The patron has responsibility to lead the discussion, keep it from derailing and at the end close the issue, make a clear statement about what has been decided/known. 
 6. if the patron does not respond in reasonable time, bother them.
 7. the final conclusion is stated in the GitHub-issue thread by the patron and the wiki-articles concerned are updated.
@@ -25,7 +25,7 @@ Please see [this article](https://github.com/grambank/Grambank/wiki/Basics-of-co
 
 
 # GitHub issues
-GitHub has something called "issues" where you can keep track of ongoing discussions. You can also assign people to issues (i.e. assign the patron), label it etc. This is where the detailed discussions of specific coding issues takes place. Coders start issues, patrons lead and close them. After an issue is closed, the patron is tasked with writing up conclusions and posting it to the mailing-list (i.e. notifying all).
+GitHub has something called 'issues' where you can keep track of ongoing discussions. You can also assign people to issues (i.e. assign the patron), label it etc. This is where the detailed discussions of specific coding issues takes place. Coders start issues, patrons lead and close them. After an issue is closed, the patron is tasked with writing up conclusions and posting it to the mailing-list (i.e. notifying all).
 
 There are a couple of things to keep in mind when creating new issues:
 
@@ -42,7 +42,7 @@ Threads discussing several different coding issues at ones quickly get confusing
 It is important that we are consistent, and this is a very hard task. Therefore, please keep in mind that our comparative concepts need to be pragmatically executable, sufficiently compatible with previous coding and interesting rather than theoretically perfect. In other words, lengthy theoretical discussions about the nature of language might not always contribute to solving the issue at hand - keep it pragmatic.
 
 5. If not solved
-If the issue is not solved in the issue thread, it will be discussed at the next meeting. Remember, one solution can also be "it is not clear what to do because there is not enough information, code it with "?"". The final call is dealt by the feature patron.
+If the issue is not solved in the issue thread, it will be discussed at the next meeting. The final conclusion could be that the feature should be coded ?, for example because we don't know what the best interpretation of the language specific situation is given our comparative concepts. If the issue is complicated, the feature patron has the final say on the solution and how to deal with similar situations in the future.
 
 6. Don't forget to tag patron
 Assign patrons to issues so that's it's clear and they are notified.
@@ -64,7 +64,7 @@ The list of all features on the wiki is [here](https://github.com/grambank/Gramb
 It is the patron's responsibility to keep the feature description updated.
 
 # Mailing list
-The [mailing list](https://groups.google.com/forum/#!forum/grambank-and-nts-coders-discussion) is administrated by Google Groups. Google Groups is an application for communicating that is accessible both as its own website (like a forum) and as a mailing list directly in your inbox. You do no need to have a Google-account to make use of it. You can use it like a regular mailing list by emailing "GramBank-and-NTS-coders-discussion@googlegroups.com" and you can access its own page [here](hhttps://groups.google.com/forum/#!forum/grambank-and-nts-coders-discussion). At the page of the Google Group you can see old threads, other members and change your settings (set to only getting digests, adding another email address for yourself). If you recently joined and would like to see old discussions; go to the site, browse and search.
+The [mailing list](https://groups.google.com/forum/#!forum/grambank-and-nts-coders-discussion) is administrated by Google Groups. Google Groups is an application for communicating that is accessible both as its own website (like a forum) and as a mailing list directly in your inbox. You do no need to have a Google-account to make use of it. You can use it like a regular mailing list by emailing **GramBank-and-NTS-coders-discussion@googlegroups.com** and you can access its own page [here](hhttps://groups.google.com/forum/#!forum/grambank-and-nts-coders-discussion). At the page of the Google Group you can see old threads, other members and change your settings (set to only getting digests, adding another email address for yourself). If you recently joined and would like to see old discussions; go to the site, browse and search.
 
 Please make sure that you are subscribed to this mailing list with your preferred address. We have added you all to the group with the addresses we currently have for you, but this might not be the one you prefer. 
 
