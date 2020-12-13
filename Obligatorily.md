@@ -2,10 +2,10 @@ Many of the features in grambank specify that the marker needs to be obligatory.
 
 * GB308 Can tense be marked by a productive, obligatory and dedicated construction that is not morphologically bound to the verb?
 
-by this we mean that whenever this meaning is evoked, the marker should be there.
+by this we mean that whenever this meaning is evoked, the marker should nearly always be there. Exceptions are possible, there may be suppletive forms for example or special circumstances where the marker/marking is not present. However, the marker/marking should be the most dominant way of expressing the given concept and the concept should nearly always be present when the concept is being expressed. This is in contrast to optional marking where most of the time the meaning is left under-specified but it can be marked spontaneously if the meaning is particularly relevant. For example, dual number marking is different from the use of the numeral 'two' in that dual number marking should almost always be present when there is indeed two of something, whereas the numeral 'two' can be left out and under-specified: for example if plural marking is present and the fact that there is two of something isn't important enough.
 
-Obligatoriness plays in to almost all features of Grambank, but sometimes it is not spelled out. Take for example this feature:
+Obligatoriness is one of the three key concepts of grammar in Grambank. Grammatical markers/marking should be:
 
-* GB166 Is there productive morphological paucal marking on nouns?
-
-It does not spell out that it needs to be obligatory, but part of the meaning of using the grammatical term here assumes this. In a paucal context can you fail to mark it altogether or use a plural marker? If the answer is 'yes', then the feature here should be coded as '0'.
+* near universally obligatory
+* productive (i.e. not restricted to only a subset of lexemes)
+* dedicated
