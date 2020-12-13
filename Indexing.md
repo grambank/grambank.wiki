@@ -6,3 +6,9 @@ For a marker to be considered an index, it does not matter whether it can or can
 ## References
 
 Haspelmath, Martin. 2013. Argument indexing: a conceptual framework for the syntactic status of bound person forms. In Dik Bakker and Martin Haspelmath, _Languages Across Boundaries: Studies in Memory of Anna Siewierska_, 198–226. Berlin: de Gruyter.
+
+Comrie, Bernard. 2013. [Alignment of Case Marking of Full Noun Phrases](http://wals.info/chapter/98). In Dryer, Matthew S. & Haspelmath, Martin (eds.) *The World Atlas of Language Structures Online*. Leipzig: MPI EVA.
+
+Haspelmath, Martin. 2005. [Argument Marking in Ditransitive Alignment Types](http://journals.dartmouth.edu/cgi-bin/WebObjects/Journals.woa/xmlpage/1/article/280). *Linguistic Discovery* 3:1.
+
+Haspelmath, Martin. 2019. Indexing and flagging, and head and dependent marking. Te Reo (the Journal of the Linguistic Society of New Zealand) 62(1): 93–115.
