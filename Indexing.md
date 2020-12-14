@@ -11,4 +11,4 @@ Comrie, Bernard. 2013. [Alignment of Case Marking of Full Noun Phrases](http://w
 
 Haspelmath, Martin. 2005. [Argument Marking in Ditransitive Alignment Types](http://journals.dartmouth.edu/cgi-bin/WebObjects/Journals.woa/xmlpage/1/article/280). *Linguistic Discovery* 3:1.
 
-Haspelmath, Martin. 2019. Indexing and flagging, and head and dependent marking. Te Reo (the Journal of the Linguistic Society of New Zealand) 62(1): 93–115.
+Haspelmath, Martin. 2019. Indexing and flagging, and head and dependent marking. *Te Reo (The Journal of the Linguistic Society of New Zealand)* 62(1): 93–115.
