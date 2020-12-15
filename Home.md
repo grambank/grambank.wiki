@@ -31,7 +31,9 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     2.3 [Coding strategies, hints and suggestions](https://github.com/grambank/grambank/wiki/Coding-strategies,-hints-and-suggestions)
 
-    2.4 [Language internal variation](https://github.com/grambank/grambank/wiki/Language-internal-variation)  
+    2.4 [Absence of evidence and evidence of absence](https://github.com/grambank/grambank/wiki/Absence-of-evidence)
+
+    2.5 [Language internal variation](https://github.com/grambank/grambank/wiki/Language-internal-variation)  
 
 3. Notes on terminology and comparative concepts
 
@@ -43,7 +45,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     3.4 [Affixes and clitics](https://github.com/grambank/grambank/wiki/Affixes-and-clitics)
 
-    3.5 [Particle](https://github.com/grambank/grambank/wiki/Particle)
+    3.5 [Particles](https://github.com/grambank/grambank/wiki/Particles)
 
     3.6 [Agreement](https://github.com/grambank/grambank/wiki/Agreement)
 
@@ -79,13 +81,15 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     5.7 [Submitting coding sheets via Pull Requests (PR)](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
 
-    5.8 [Correcting erroneous coding](https://github.com/grambank/grambank/wiki/Correcting-erroneous-coding)
+    5.8 [Revising existing coding](https://github.com/grambank/grambank/wiki/Revising-existing-coding)
 
-    5.9 [FAQ (coders)](https://github.com/grambank/grambank/wiki/FAQ-(coders))
+    5.9 [Encountering and solving coding problems](https://github.com/grambank/grambank/wiki/Encountering-coding-problems-and-solving-them)
 
-    5.10 [ANU Grambank node links](https://github.com/grambank/grambank/wiki/ANU-Grambank-node-links)
+    5.10 [FAQ (coders)](https://github.com/grambank/grambank/wiki/FAQ-(coders))
 
-    5.11 [Template for feature description](https://github.com/grambank/grambank/wiki/Template-for-feature-description)
+    5.11 [ANU Grambank node links](https://github.com/grambank/grambank/wiki/ANU-Grambank-node-links)
+
+    5.12 [Template for feature description](https://github.com/grambank/grambank/wiki/Template-for-feature-description)
 
 6. [Acknowledgements](https://github.com/grambank/grambank/wiki/Acknowledgments)
 
