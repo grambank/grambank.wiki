@@ -71,25 +71,23 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     5.2 [Responsibilities for parties involved in Grambank](https://github.com/grambank/grambank/wiki/Responsibilities-for-parties-involved-in-Grambank)
 
-    5.3 [Languages to code](https://github.com/grambank/grambank/wiki/Languages-to-code)
+    5.3 [Coding focus priorities](https://github.com/grambank/grambank/wiki/Coding-focus-priorities)
 
-    5.4 [Coding focus priorities](https://github.com/grambank/grambank/wiki/Coding-focus-priorities)
+    5.4 [Interacting with experts](https://github.com/grambank/grambank/wiki/Interacting-with-experts)
 
-    5.5 [Interacting with experts](https://github.com/grambank/grambank/wiki/Interacting-with-experts)
+    5.5 [Referencing sources in Grambank](https://github.com/grambank/grambank/wiki/Referencing-source-in-Grambank)
 
-    5.6 [Referencing sources in Grambank](https://github.com/grambank/grambank/wiki/Referencing-source-in-Grambank)
+    5.6 [Submitting coding sheets via Pull Requests (PR)](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
 
-    5.7 [Submitting coding sheets via Pull Requests (PR)](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
+    5.7 [Revising existing coding](https://github.com/grambank/grambank/wiki/Revising-existing-coding)
 
-    5.8 [Revising existing coding](https://github.com/grambank/grambank/wiki/Revising-existing-coding)
+    5.8 [Encountering and solving coding problems](https://github.com/grambank/grambank/wiki/Encountering-coding-problems-and-solving-them)
 
-    5.9 [Encountering and solving coding problems](https://github.com/grambank/grambank/wiki/Encountering-coding-problems-and-solving-them)
+    5.9 [FAQ (coders)](https://github.com/grambank/grambank/wiki/FAQ-(coders))
 
-    5.10 [FAQ (coders)](https://github.com/grambank/grambank/wiki/FAQ-(coders))
+    5.10 [ANU Grambank node links](https://github.com/grambank/grambank/wiki/ANU-Grambank-node-links)
 
-    5.11 [ANU Grambank node links](https://github.com/grambank/grambank/wiki/ANU-Grambank-node-links)
-
-    5.12 [Template for feature description](https://github.com/grambank/grambank/wiki/Template-for-feature-description)
+    5.11 [Template for feature description](https://github.com/grambank/grambank/wiki/Template-for-feature-description)
 
 6. [Acknowledgements](https://github.com/grambank/grambank/wiki/Acknowledgments)
 
