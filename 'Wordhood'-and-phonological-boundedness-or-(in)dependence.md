@@ -1,1 +1,1 @@
-The page you're looking for is [here](https://github.com/grambank/Grambank/wiki/'Wordhood'-and-phonological-boundness-or-(in)dependence). The correct noun derived from 'bound' is 'boundness', not 'boundedness'.
+The page you're looking for is [here](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence). The correct noun derived from 'bound' is 'boundness', not 'boundedness'.
