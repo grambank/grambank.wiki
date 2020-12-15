@@ -7,9 +7,9 @@ The wiki contains the following types of documentation:
 3. Notes on the linguistic terminology and comparative concepts we adopt
 4. [Wiki articles about the individual Grambank features](https://github.com/grambank/grambank/wiki/List-of-all-features)
 5. Practical information for coders and patrons
-6. Acknowledgements
+6. Acknowledgments
 
-The wiki is under development, you can see [a list of all articles for each feature here](https://github.com/grambank/Grambank/wiki/List-of-all-features). The article on the [basics of coding Grambank](https://github.com/grambank/Grambank/wiki/Basics-of-coding-GramBank) contains further links to useful information. If you are a coder looking for a new language to code, there is a priority list of [Languages to code](https://github.com/grambank/grambank/wiki/Languages-to-code).
+You can find [a list of all articles for each feature here](https://github.com/grambank/Grambank/wiki/List-of-all-features). The article on the [basics of coding Grambank](https://github.com/grambank/Grambank/wiki/Basics-of-coding-GramBank) contains further links to useful information. If you are a coder looking for a new language to code, there is a priority list of [languages to code](https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit#gid=0) and [languages that need updating and revision](https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit#gid=850227498).
 
 # Contents by theme
 
@@ -91,7 +91,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
 # Contributors
 
-The following people contributed to this wiki:
+The following people wrote this wiki:
 - Alena Witzlack-Makarevich‬
 - Hannah Haynie
 - Harald Hammarström
