@@ -1,52 +1,60 @@
-# **General workflow**
-This is the general workflow for coding languages. Please see [this page](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for revisions.
-
-1. Pick/get assigned a language (see list [here](
-https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit?usp=sharing))
-2. [download blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv)
-3. name the file '[your acronym](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) + underscore + glottocode + .tsv'. 
-4. Finding references to consult. Search the glottocode on Glottolog.org. You are also free to explore other resources outside of Glottolog such as your university library or other repositories online. Use the most extensive and most recent descriptions available. Note that they **must** describe the precise languoid you are coding.*
-5. Getting access to references. You can use gramfinder, interlibrary loans etc to find resources. Hedvig can also help track down resources which you cannot access on your own, for example by emailing authors. You are also welcome to correspond with language experts regarding specific datapoints ([see guidelines here](https://github.com/grambank/grambank/wiki/Interacting-with-experts)).
-6. Start coding (**strongly** recommended to use LibreOffice instead of excel)
-7. Read [the feature descriptions here on this wiki](https://github.com/grambank/grambank/wiki/List-of-all-features), keep in contact with your node and/or the rest of the community and don't be afraid to ask questions
-8. Only fill in one value per row, always fill in source (Author year:pages, [guidelines here](https://github.com/grambank/grambank/wiki/Referencing-source-in-Grambank)) and remember that everyone can read your comments and that they may be reordered (i.e. you can't write "as above"). Make sure the sheet is saved with tab as field delimiter and " as text delimiter.
-9. When encountering problems: solve them like [this](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them)
-10. [submit finished coding](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
-
-### Referencing correctly content-wise
-The source you are using should describe the language you are coding. You should not use inference from statements about the language family at large or inference from other related languages. You can use implicit information from an extensive resource ([see article on absence of evidence](https://github.com/grambank/grambank/wiki/Absence-of-evidence)), but you should not make inferences from statements about other languages. 
-
-Our coding will be used in the analysis of these languages. If we use inference in this manner we distort the data by introducing too much similarity where it may not be warranted.
-
-All datapoints filled in must have a reference, including question marks.
-
 ## Introduction 
-Grambank contains information on structural features, i.e. morphosyntax. Grambank contains 195 features, 189 of which are binary and 6 which are multi-valued. The binary features are phrased as yes/no-questions. For example:
+Grambank contains 195 features, phrased as questions about the grammatical structure of a language. 189 of these features are binary and have a 'yes' or a 'no' answer. 6 features are multi-valued. All questions can also be answered with 'unknown'. The following are some examples:
 
-| feature number| feature question  |
-| -------------| -----|
-| GB74    | Are there prepositions?| 
-| GB196      | Is there a male/female distinction in 2nd person independent pronouns?    | 
+| feature number | feature question | possible answers |
+| ------------- | ----- | --- | 
+| G0B74      | Are there prepositions? | yes, no, unknown |
+| GB196      | Is there a masculine/feminine distinction in 2nd person independent pronouns? | yes, no, unknown |
+| GB024      | What is the order of numeral and noun in the NP? | numeral-noun, noun-numeral, both, unknown |
+| GB203      | What is the order of the adnominal collective universal quantifier ('all') and the noun? | quantifier-noun, noun-quantifier, both, no universal quantifier, unknown |
 
-For each language we fill in one value per feature. For binary questions the value **1** means 'yes' and the value **0** means 'no'. The possible values available for each feature are referred to as the 'value set'. You also have the option of filling in **?** when there is available information, but it is unclear what the coding should be, or if there is no information at all.
+For each language we fill in one value per feature. For binary questions the value **1** means 'yes' and the value **0** means 'no'. The possible values for each feature are referred to as the 'value set'. It is also possible to answer **?**, either (a) if there is information on the feature for a language, but it is unclear what the coding should be, or if (b) there is no information on the feature at all.
 
-Many of the questions have to do with the existence of a certain function and/or function-form mapping (such as 74). In these cases a 0 indicates an absence. It can often be hard to clearly confirm an absence when reading linguistic descriptions; that a category is not mentioned doesn’t always mean that it is not there. Absence of evidence is not the same as evidence of absence. It might be that the author didn't investigate it or didn’t think it important to mention. Since negative evidence can be hard to obtain we will address negative responses and uncertainty in further detail [here](https://github.com/grambank/Grambank/wiki/Absence-of-evidence).
+Many of the questions have to do with the existence of a marker or construction with a specific function. In these cases a 0 indicates an absence. It can be difficult to clearly confirm an absence when reading linguistic descriptions. That a construction is not mentioned does not always mean that it does not exist. In other words, absence of evidence is not the same as evidence of absence. It could be that an author did not investigate a certain topic because it was not their priority at the time. Or it could be that a feature is so rare in a language that it only comes up in a considerable corpus of natural language data, which we do not have for many languages. Negative responses and uncertainty are treated in further detail [here](https://github.com/grambank/Grambank/wiki/Absence-of-evidence).
 
-For each language three columns need to be filled out: Value, Source, and Comment. The top row contains information about the columns. Here is an example of a coding of Wolof for feature GB74 (Are there prepositions?).
+For each language, three columns can be filled out: Value, Source, and Comment. For example, Tsafiki (ISO 639-3: cof, Glottolog: colo1256) has morphological cases for pronouns, a feature that is captured with a 1 code for GB071. In the example below, the coder indicated the source they used, including the page numbers (Dickinson 2002: 227-228), and provided a helpful comment that in this language, case is marked by means of enclitics.
 
 | feature number| feature question  | Value  | Source | Comment|
-| -------------| -----|-----|-----|-----
-| GB74    | Are there prepositions?| 1  |Sauvageot 1965 Description synchronique d'un dialecte wolof: le parler du Dyolof: 186| |
+| -------------| -----|-----|-----|-----|
+| GB071    | Are there morphological cases for pronominal core arguments (i.e. S/A/P)? | 1  | Dickinson 2002: 227-228 | By means of enclitics. |
 
-The source column can only be filled in with values that are valid for the feature. For binary features, that means only **0**, **1** or **?**. For the multistate features, **2**, **3** and **4** are also possible. Only one value is allowed. '1?', for example is not a valid code.
+The source column can only be filled in with values that are valid for the feature. For binary features, that means only **0**, **1** or **?**. For the multistate features, **2**, **3** and **4** are also possible. Only one value is allowed. '1?', for example, is not a valid code.
 
-The source column should contain information on the source consulted, preferably complete with page numbers. If you use a source that is not already indexed in Glottolog, let the reviewer team know when you submit the sheet. If you are familiar with bibTeX, you can add an entry for the reference in [gb.bib](https://github.com/grambank/Grambank/blob/master/gb.bib). If not, include a basic APA citation for the reference in [when you submit the sheet](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)). You can read more about referencing [here](https://github.com/grambank/Grambank/wiki/Referencing-source-in-Grambank).
+The source column contains information on the source consulted, with page numbers. If there are no specific page numbers to refer to, for example because a feature is judged absent because it is not mentioned in a grammar, this is indicated with 'in passim'.
+
+**Information for coders**
+
+When you use a source that is not already indexed in Glottolog, let the reviewer team know when you submit the sheet. If you are familiar with bibTeX, you can add an entry for the reference in [gb.bib](https://github.com/grambank/Grambank/blob/master/gb.bib). If not, include a basic APA citation for the reference [when you submit the sheet](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)). You can read more about referencing [here](https://github.com/grambank/Grambank/wiki/Referencing-source-in-Grambank).
 
 The Grambank feature set covers a wide range of topics, including argument marking (flagging and indexing, alignment and inverse marking), number, gender/noun classes, attributive and predicative possession, counting, TAME, negation, derivation and valency change, predication, interrogation, comparison, relativization, verb classification and word order. Each feature has a unique ID. These numbers identify the order in which features were added and are not ideal for using to sort by if you want to get a thematic order. If you want a a thematic order, please see the file with "Jakob's categories" in [this folder](https://github.com/grambank/Grambank/tree/master/For_coders).
 
-This wiki contains more details on each of the features, search for the feature number in the menu to the right. If questions still persists, consult [this procedure](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them).
+If you have any further problems, please consult [this procedure](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them).
+
+# General workflow
+
+The following is our procedure for coding new languages. Please see [this page](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for our workflow for revising existing data.
+
+1. Pick/get assigned a language (see list [here](
+https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit?usp=sharing))
+2. [Download a blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv).
+3. Name the file '[your acronym](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) + underscore + glottocode + .tsv'. 
+4. Find references to consult. Search the glottocode on Glottolog.org and track down the most suitable sources. You are free to explore other resources outside of Glottolog, for example in your university library or in other repositories online. Use the most extensive and most recent descriptions available. Note that they **must** describe the precise languoid you are coding.
+5. Getting access to references. You can use [gramfinder](https://gramfinder.shh.mpg.de/), interlibrary loans, etc. to find resources. The node leaders and patrons can also help track down resources which you cannot access on your own, for example by emailing authors.
+6. Code the language. We **strongly** recommend using [LibreOffice Calc](https://www.libreoffice.org/download/download/) to edit spreadsheets. Excel sometimes unpredictably changes the encoding of files, which causes problems when processing the data.
+7. Read [the feature descriptions here on this wiki](https://github.com/grambank/grambank/wiki/List-of-all-features) and keep in contact with your node leader and the rest of the community. Do not be afraid to ask questions if the feature description is unclear.
+8. You are free to correspond with language experts if you have any questions regarding specific datapoints. See our guidelines for this [here](https://github.com/grambank/grambank/wiki/Interacting-with-experts).
+9. Only fill in one value per row, always fill in the source (Author year:pages, [guidelines here](https://github.com/grambank/grambank/wiki/Referencing-source-in-Grambank)). Remember that everyone can read your comments. The features will sometimes be reordered in the database. This means that you should not refer to other features in the comments, for example, by commenting "see above". Make sure that the sheet is saved with tab as field delimiter and " as text delimiter.
+10. When encountering problems, contact node leaders and feature patrons, or post an issue in the GitHub repository. You can find more information about how to do this [here](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them).
+11. [Submit finished coding](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
+
+The source you are using should describe the language you are coding. You should not use inference from statements about the language family at large or about related languages.
+
+If we use inference in this manner we distort the data by introducing similarity where it may not be warranted.
+
+All datapoints must have a reference, including question marks.
 
 **See also**
+
 * [Responsibilities for parties involved in GramBank](https://github.com/grambank/Grambank/wiki/Responsibilities-for-parties-involved-in-GramBank)
 * [Referencing source in Grambank](https://github.com/grambank/Grambank/wiki/Referencing-source-in-Grambank)
 * [Revising coding/coding up](https://github.com/grambank/grambank/wiki/Revising-existing-coding)
