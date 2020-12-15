@@ -1,4 +1,4 @@
-Many features are concerned with affixes and clitics. Both affixes and clitics are [phonologically bound](https://github.com/grambank/grambank/wiki/'Wordhood'-and-phonological-boundness-or-(in)dependence) to a neighboring element. The difference between affixes and clitics lies in the different types of items they can attach to:
+Many features are concerned with affixes and clitics. Both affixes and clitics are [phonologically bound](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence) to a neighboring element. The difference between affixes and clitics lies in the different types of items they can attach to:
 
 - Affixes combine with hosts belonging to just one grammatical category. (e.g. only with nouns or only with verbs). Prefixes precede their host; suffixes follow their host.
 
