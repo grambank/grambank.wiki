@@ -19,7 +19,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     1.1 [Background of the Grambank questionnaire](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire)  
 
-    1.2 [Logical dependencies between features](https://github.com/grambank/grambank/wiki/Dependencies-between-features)  
+    1.2 [Logical dependencies between features](https://github.com/grambank/grambank/wiki/Logical-dependencies-between-features)  
 
     1.3 [General FAQ](https://github.com/grambank/grambank/wiki/FAQ-(general))  
 
