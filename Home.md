@@ -101,4 +101,6 @@ The following people wrote this wiki:
 - Jakob Lesage
 - Jay Latarche
 - Jeremy Collins
+- Michael Dunn
+- Nataliia Hübler
 - Tobias Weber
