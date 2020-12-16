@@ -1,11 +1,25 @@
-This is document outlining the responsibilities of the different parties involved in GramBank.
+The Grambank team consists of more than one hundred global members. Each member has a role in the project, and some members have more than one role. These roles are the following. They are explained in more detail below.
+
+1. Coders
+2. Feature patrons
+3. Node leaders
+4. Designers
+5. Project leaders
+6. Database coordinators
+7. Expert consultants
+8. Kaumatua
 
 **Coders**
-* Report in on progress to the project leaders. This includes stating when asked at what stage of coding different languages are and make clear what languages one has reserved.
-* Consult the major descriptive works for the languages selected
-* If possible and appropriate, consult with language experts. [Read more about this here.](https://github.com/grambank/Grambank/wiki/Interacting-with-experts)
-* turn in coding sheets for languages
-* keep up to date with the changes and discussions that are going on with the feature set and update the coding of languages accordingly. I.e. if new information arises for a datapoint, go in to the submitted sheet and make changes.
+
+Coders are responsible for data input. They become familiar with our comparative concepts and features by reading the wiki articles. They [reserve languages](https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit#gid=875110597) for coding. They critically read the descriptive literature and translate the information from grammars into 0s and 1s. They regularly report their progress to the project leaders. They [contact language experts](https://github.com/grambank/Grambank/wiki/Interacting-with-experts). They [submit coded sheets with pull requests](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)). They bring up [feature and coding issues](https://github.com/grambank/grambank/wiki/Encountering-coding-problems-and-solving-them) with the node leaders and patrons. They also [revise existing coding](https://github.com/grambank/grambank/wiki/Revising-existing-coding).
+
+**Feature patrons**
+
+The feature patrons keep the feature documentation in this wiki up to date. They help the coders with the interpretation of features when issues arise. They also improve definitions when this is necessary, without majorly altering the interpretation of the features. They make decisions in case a feature is difficult to code for a particular (group of) language(s). They make sure that such decisions are clearly communicated to the coders and the node leaders. The current feature patrons are Jeremy Collins, ‪Hannah Haynie, Jakob Lesage, Jay Latarche, Hedvig Skirgård and Alena Witzlack-Makarevich. 
+
+**Node leaders** 
+
+A Grambank node is an place or institute that hosts or supports a group of coders. There are and were nodes in the Australian National University in Canberra, in the University of Colorado Boulder, in SOAS, in Nijmegen, in Uppsala, in Kiel and in Leipzig. Each node has a node leader. Node leaders support coders in their node and respond to immediate questions that can be solved without a general discussion. They keep track of discussions and are a link between the project leaders and patrons on the one hand and coders on the other hand. The current node leaders are Hannah Haynie in Colorado, Jay Latarche in SOAS, Hedvig Skirgård in Leipzig, and Tobias Weber and Alena Witzlack-Makarevich in Kiel.
 
 **Designers**
 * ensure the quality of the features active in the set and work on improving as far as possible
@@ -14,21 +28,11 @@ This is document outlining the responsibilities of the different parties involve
 
 These are: Harald Hammarström, Hedvig Skirgård, Michael Dunn, Jeremy Collins, Hannah Haynie, Steven Levinson, Outi Vesakoski, Robert Forkel and Nicholas Evans.
 
-**Project (Node) leaders** 
-* respond to immediate questions from coders that can be solved without a larger discussion
-* keep track of discussions and changes
-* coordinate between coders and designers
+**Project leaders**
 
-These are: Hannah Haynie, Hedvig Skirgård, Simon Greenhill, Jay Latarche, Alena Witzlack-Makarevich and Tobias Weber.
+**Database coordinators**
 
-**Language experts**
-* no formal responsibilities within our project, unless involved in publication. Language experts who are consulted on coding are not payed, so coders and other members of the Grambank-team are to treat them as friendly as possible and not intrude inappropriately on their time and space.
+**Expert consultants**
 
-**Feature patrons**
-* use the information in [meeting notes](https://drive.google.com/open?id=1DikhgYdXQCB1HKFUYdgZN_OhKoT1PispCTKQmr9__L8), clarifying comments and from [Google Group-discussions](https://groups.google.com/forum/#!forum/grambank-and-nts-coders-discussion)to inform the feature description. The meeting notes are searchable by searching through the Google Drive-folders of the meeting notes with the feature number.
-* take responsibility for the discussions on the concern features and make a clear final call on the issues raised
-* make sure that the feature description wiki article and the cells in the GramBank-sheet with most recent updates reflect recent decisions
-* make sure that important decisions are clearly communicated to the rest of the group, by meeting notes and/or mailing list
+**Kaumatua**
 
-
-These are: Hannah Haynie, Hedvig Skirgård, Harald Hammarström, Alena Witzlack-Makarevich, Jay Latarche, Jeremy Collins and Jakob Lesage.
