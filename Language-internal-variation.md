@@ -1,20 +1,21 @@
-As discussed before, languages show internal variation and in Grambank we survey each language of the ISO 639-3 set as one unit. This can prove problematic at times. However, it is made less problematic because the survey allows for multiple strategies per function. The features of Grambank are mostly binary and many features cover what can be called one function. This means that if a language has more than one strategy to express one function it is possible to code for all of those, not just the one that is deemed dominant, most frequent or 'least marked' as has been the case in many previous typological surveys. Take these features for example that all target the expression of comparison of two NPs by one or several finite clauses.
+Languages show internal variation and in Grambank we survey each language of the ISO 639-3 set as one unit. This can prove problematic at times. This is made less problematic in Grambank because its features are mostly binary and one function can be covered by multiple features, each representing a different strategy. This means that if a language has more than one strategy to express one function it is possible to code for all of those strategies, not just the one that is deemed dominant.
 
-Grambank_ID | Feature question
--- |---
-GB265| Can comparative constructions be construed with a verb meaning 'surpass' or 'exceed'?
-GB266| Can comparative constructions be construed with a locative comparative?
-GB270| Can comparative constructions be construed with conjoined clauses?
-Gb273| Can comparative constructions be construed with a particle?
+An example of this is the feature set on polar questions. Some languages may have different strategies for forming polar questions, 
+including changing the intonation of a clause, adding a clause-final interrogative particle, or changing the tone of the final syllable of a clause. Such languages are coded 1 for GB257, for GB263 and GB291, even if one of the strategies is the dominant pattern.
 
-Uduk [udu], a Koman language of Ethiopia, can for example express comparison both with the strategy of feature 262 and of 266, and is coded as 'yes' for both.
+* GB257 [Can polar interrogation be marked by intonation only?](https://github.com/grambank/Grambank/wiki/GB257)
+* GB260 [Can polar interrogation be indicated by a special word order?](https://github.com/grambank/Grambank/wiki/GB260)
+* GB262 [Is there a clause-initial polar interrogative particle?](https://github.com/grambank/Grambank/wiki/GB262)
+* GB263 [Is there a clause-final polar interrogative particle?](https://github.com/grambank/Grambank/wiki/GB263)
+* GB264 [Is there a polar interrogative particle that most commonly occurs neither clause-initially nor clause-finally?](https://github.com/grambank/Grambank/wiki/GB264)
+* GB285 [Can polar interrogation be marked by a question particle and verbal morphology?](https://github.com/grambank/Grambank/wiki/GB285)
+* GB286 [Can polar interrogation be indicated by overt verbal morphology only?](https://github.com/grambank/Grambank/wiki/GB286)
+* GB291 [Can polar interrogation be marked by tone?](https://github.com/grambank/Grambank/wiki/GB291)
+* GB297 [Can polar interrogation be indicated by a V-not-V construction?](https://github.com/grambank/Grambank/wiki/GB297)
 
-Similarly, in the few multi-valued features such as 130 there is an option 'both' present which may be applicable.
+Similarly, some word order features are multi-valued and have the option to code that more than one word order is possible:
 
-Grambank_ID | Feature question
--- |---
-GB130 | What is the pragmatically unmarked order of S and V in intransitive clauses? (1 = SV, 2 = VS, 3 = both)
-
-Sometimes it might not be possible to adequately address language-internal variation by making use of the possibility to code for more than one strategy per language. These cases can be very different from one another and it’s difficult to give general advice. If you encounter such a case please bring it up for discussion in the larger group. 
-
-As one aim of Grambank is to get at deep-time relationships between languages, we tend to favor the more conservative, older or more archaic variety if this is a possible distinction to make in the specific case between a borrowed strategy and an older native one.
+| Feature number | Feature name | Possible Values |
+| --- | --- | --- |
+| GB130 | What is the pragmatically unmarked order of S and V in intransitive clauses? | (1 = SV, 2 = VS, 3 = both) |
+| GB056 | What is the pragmatically unmarked order of adnominal possessor noun and possessed noun? | (1 = possessor-possessed, 2 = possessed-possessee, 3 = both)
