@@ -1,19 +1,16 @@
-Linguistics is a well-known for having lots of terminology, and also much disagreement on terminology. In this survey we use terms and concepts in a specific way that may not always be the same as in other established traditions. Therefore we have summarized a few of the key points in this section for your benefit and for a more consistent coding of languages.
+Linguistic terminology can be a thorny issue. One person's serial verb construction is another person's verbal compound, and one person's adjective is another person's verb. Grambank has its own set of comparative concepts that are sometimes different from other conventions and established traditions. In the wiki article for each feature, we specify each comparative concept and we give examples to illustrate what each feature intends to capture.
 
-For most features, assume that these three elements are present:
+Some frequently recurrent concepts have their own page. These are cross-referenced in the feature articles.
 
-* **Obligatoriness** - is the marker there when this meaning is present?
-* **Dedication** - does the marker mark many other things besides this meaning?
-* **Productivity** - does the marker apply to a large set of roots or words, or is it limited to a small class?
-
-Please have a look at these articles for recurrent phrasings and concepts:
-
+* [Wordhood and phonological boundness](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence)
+* [Morphology](https://github.com/grambank/grambank/wiki/'on-the-verb-noun'-or-'by-morphology')
 * [Affixes and clitics](https://github.com/grambank/grambank/wiki/Affixes-and-clitics)
-* [Agreement](https://github.com/grambank/Grambank/wiki/Agreement)
-* [Dedicatory](https://github.com/grambank/Grambank/wiki/Dedicatory)
-* [Indexing](https://github.com/grambank/Grambank/wiki/indexing)
-* [Obligatorily](https://github.com/grambank/Grambank/wiki/Obligatorily)
-* [Particle](https://github.com/grambank/Grambank/wiki/Particle)
-* [Productively](https://github.com/grambank/Grambank/wiki/Productively)
-* [Wordhood](https://github.com/grambank/Grambank/wiki/Wordhood)
-* ["On the verb/noun" or "by morphology"](https://github.com/grambank/Grambank/wiki/%E2%80%9Con-the-verb-noun%E2%80%9D-or-%22by-morphology%22)
+* [Particles](https://github.com/grambank/grambank/wiki/Particles)
+* [Agreement](https://github.com/grambank/grambank/wiki/Agreement)
+* [Indexing](https://github.com/grambank/grambank/wiki/Indexing)
+* [Core arguments (S, A and P)](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P))
+* [Noun classifiers and noun classes](https://github.com/grambank/grambank/wiki/Noun-classifiers-and-noun-classes)
+* [Relative clauses](https://github.com/grambank/grambank/wiki/Relative-Clauses)
+* [Dedicated marking](https://github.com/grambank/grambank/wiki/Dedicatory)
+* [Obligatory marking](https://github.com/grambank/grambank/wiki/Obligatorily)
+* [Productivity](https://github.com/grambank/grambank/wiki/Productively)
