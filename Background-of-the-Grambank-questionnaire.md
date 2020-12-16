@@ -23,7 +23,7 @@ Features are designed in terms of language independent and cross-linguistically 
 
 ## Data sources for Grambank
 
-The primary sources for Grambank data are grammatical descriptions. There are 4,702 languages where there is at least a grammar sketch available ([Hammarström et al. 2020](https://glottolog.org/langdoc/status)). We also reach out to language experts that are willing to volunteer their time and energy to the project. We are well aware that there can be different analyses of the same phenomenon in a single language. We attempt to access as many available sources of information as possible in order to record the most suitable answer to each of our questions given our current state of knowledge. Different languages are subject to different levels and quality of analysis, which may in some cases affect the quality of our data. We are aware of this and strive towards minimizing this as much as possible.
+The primary sources for Grambank data are grammatical descriptions. At least 4,702 languages have at least a grammar sketch ([Hammarström et al. 2020](https://glottolog.org/langdoc/status)). We also reach out to language experts that are willing to volunteer their time and energy to the project. We are well aware that there can be different analyses of the same phenomenon in a single language. We attempt to access as many available sources of information as possible in order to record the most suitable answer to each of our questions given our current state of knowledge. Different languages are subject to different levels and quality of analysis, which may in some cases affect the quality of our data. We are aware of this and strive towards minimizing this as much as possible.
 
 ## The history of the features
 
