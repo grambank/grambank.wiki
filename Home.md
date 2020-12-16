@@ -94,13 +94,13 @@ You can search the individual articles alphabetically using the sidebar and by u
 # Contributors
 
 The following people wrote this wiki:
-- Alena Witzlack-Makarevich‬
-- Hannah Haynie
-- Harald Hammarström
-- Hedvig Skirgård
-- Jakob Lesage
-- Jay Latarche
 - Jeremy Collins
 - Michael Dunn
+- Hannah Haynie
+- Harald Hammarström
 - Nataliia Hübler
+- Jay Latarche
+- Jakob Lesage
+- Hedvig Skirgård
 - Tobias Weber
+- Alena Witzlack-Makarevich‬
