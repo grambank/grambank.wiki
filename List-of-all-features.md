@@ -194,7 +194,7 @@ Active in the Grambank feature set:
 * GB519 [Can mood be marked by a non-inflecting word ('auxiliary particle')?](https://github.com/grambank/Grambank/wiki/GB519)
 * GB520 [Can aspect be marked by a non-inflecting word ('auxiliary particle')?](https://github.com/grambank/Grambank/wiki/GB520)
 * GB521 [Can tense be marked by a non-inflecting word ('auxiliary particle')?](https://github.com/grambank/Grambank/wiki/GB521)
-* GB522 [Can the S or A argument be omitted from a pragmatically unmarked clause when the referent is inferrable from context ('pro-drop' or 'null anaphora')?](https://github.com/grambank/Grambank/wiki/GB522)
+* GB522 [Can the S or A argument be omitted from a pragmatically unmarked clause when the referent is inferable from context ('pro-drop' or 'null anaphora')?](https://github.com/grambank/Grambank/wiki/GB522)
 
 
 No longer active in the Grambank feature set (for historical interest only):
