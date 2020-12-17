@@ -14,7 +14,7 @@ Sometimes, the literature will not tell you everything you need to know about a 
 
 **A sample message**
 
-Subject: Grambank database: some questions on <insert language name>
+Subject: Grambank database: some questions on < insert language name >
 
 Dear colleague (or: Dear < title + full name >),
  
