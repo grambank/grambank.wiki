@@ -43,7 +43,7 @@ https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo2
 6. Code the language. We **strongly** recommend using [LibreOffice Calc](https://www.libreoffice.org/download/download/) to edit spreadsheets. Excel sometimes unpredictably changes the encoding of files, which causes problems when processing the data.
 7. Read [the feature descriptions here on this wiki](https://github.com/grambank/grambank/wiki/List-of-all-features) and keep in contact with your node leader and the rest of the community. Do not be afraid to ask questions if the feature description is unclear.
 8. You are free to correspond with language experts if you have any questions regarding specific datapoints. See our guidelines for this [here](https://github.com/grambank/grambank/wiki/Interacting-with-experts).
-9. Only fill in one value per row, always fill in the source (Author year:pages, [guidelines here](https://github.com/grambank/grambank/wiki/Referencing-source-in-Grambank)). Remember that everyone can read your comments. The features will sometimes be reordered in the database. This means that you should not refer to other features in the comments, for example, by commenting "see above". Make sure that the sheet is saved with tab as field delimiter and " as text delimiter.
+9. Only fill in one value per row, always fill in the source (Author year:pages, [guidelines here](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank)). Remember that everyone can read your comments. The features will sometimes be reordered in the database. This means that you should not refer to other features in the comments, for example, by commenting "see above". Make sure that the sheet is saved with tab as field delimiter and " as text delimiter.
 10. When encountering problems, contact node leaders and feature patrons, or post an issue in the GitHub repository. You can find more information about how to do this [here](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them).
 11. [Submit finished coding](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
 
@@ -56,7 +56,7 @@ All datapoints must have a reference, including question marks.
 **See also**
 
 * [Responsibilities for parties involved in GramBank](https://github.com/grambank/Grambank/wiki/Responsibilities-for-parties-involved-in-GramBank)
-* [Referencing source in Grambank](https://github.com/grambank/Grambank/wiki/Referencing-source-in-Grambank)
+* [Referencing source in Grambank](https://github.com/grambank/Grambank/wiki/Referencing-sources-in-Grambank)
 * [Revising coding/coding up](https://github.com/grambank/grambank/wiki/Revising-existing-coding)
 * [Encountering coding problems and solving them](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them)
 * [Coding strategies, hints and suggestions](https://github.com/grambank/Grambank/wiki/Coding-strategies,-hints-and-suggestions)
