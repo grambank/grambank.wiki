@@ -1,29 +1,33 @@
-This article contains advice and sample text for use when interacting with language experts in the role of a Grambank data collection
+Sometimes, the literature will not tell you everything you need to know about a language to code all features. In those cases, it may be interesting to contact an expert on the language. Experts are usually happy to help. Contacting experts is also a good opportunity to spread awareness of Grambank among its potential users. Before contacting an expert, make sure that you have already filled in the questionnaire to the best of your abilities with the available sources. The main goals of contacting experts are:
 
-Here are some bullet points of things that must be covered
-* Introducing yourself, the task and the project
-* ask about recommendations for sources
-* Credit (make clear that they won't be payed and discuss what is proper citation in the situation)
- * comparative concepts are not lg-spec concepts
- * everything does not need to be filled out, there can be question marks remaining at the end (we do not want overconfident coding)
+* To clarify phenomena that were difficult to code on the basis of the available descriptions.
+* To confirm whether certain constructions or markers are absent from the language or simply absent from the descriptions or under researched in the language.
 
-**Going through coding**
-* fill in the coding before to the best of your abilities with sources
-* ask about important things you are not sure about and missing gaps
-* do not just sent the raw sheet and leave them to figure out what is going on. Pick out a specific topic and ask more general questions about that.
- * everything does not need to be filled out, there can be question marks remaining at the end (we do not want overconfident coding)
-* focus on topics that pertain to several features rather than single specific tricky features 
+**When interacting with experts:**
 
-**Sample text**
+* You should introduce yourself, the task and the project. 
+* Show respect for what the author or other researchers of the language have written on the language. So mention which sources you are familiar with and ask them if they have any other source recommendations. We do not want to come across as if we want to skip the reading process. Experts will appreciate it if you have already put some effort into finding information in their work.
+* Mention that they will be cited as personal communication for any information they contribute. Ask them if they would prefer to be cited in another way. In some cases it is necessary to mention that we cannot materially compensate experts for their time and expertise.
+* If an analysis of the author does not align with Grambank's comparative concepts, explicitly mention that you agree with their analysis for the language specific situation, but that our framework requires another perspective. Mention the author's opinion in the comments field and the reasons why it deviates from the coding. We do not want to credit something to an expert that they did not say or that they do not fully agree with.
+* Mention that some questions in the questionnaire may remain unanswered. We prefer accuracy over completeness. Question marks are sometimes the most appropriate answer.
+* Do not just sent the raw sheet and leave it to an expert to figure out what is going on. Select specific topics and prepare a session to ask questions about those topics. It is good to focus on topics rather than individual features.
 
-Dear < insert full name with title >
+**A sample message**
 
-My name is < insert name > and I work with collecting information for a global grammatical survey - Grambank. I'm writing to you because I'm interested in < insert language name >
+Subject: Grambank database: some questions on <insert language name>
 
-Grambank is a database of structural (typological) features of language. It consists of 195 logically independent features spanning most subdomains of morphosyntax. The Grambank feature questionnaire has been filled in, based on reference grammars, for over 2000 languages. The aim to eventually reach as many as 3,500 languages.  The database can be used to investigate deep language prehistory, the geographical-distribution of features, language universals and the functional interaction of structural features.
+Dear colleague (or: Dear <title + full name>),
+ 
+I am involved in Grambank, a typological project based at the MPI for Evolutionary Anthropology in Leipzig that tries to answer a set of 195 morphosyntactic questions for as many languages as possible (see https://glottobank.org/#grambank). We have currently coded over <currently 2,000, but update this if appropriate> languages. The database will be open for everyone and can be used to investigate deep language prehistory, geographical and historical grammatical patterns, language universals and the functional interaction of grammatical features.
 
-I have been coding < insert language name > based on the following resources
-< insert list of resources >. There are a few things that I didn't understand fully or that were not mentioned. I was wondering if I could go over a few of these items with you? I don't want to take up too much of your time, and you're welcome to reject the request. The final coding may contain some question marks in the end, that's alright. It is often not possible to know everything in this questionnaire about every language, we would just like to confirm with you some important issues so that they are recorded correctly.
+I recently tried to answer these questions for <insert language name>, based on <insert sources>.
 
+I was not able to answer all questions with full certainty. Some questions may require some expert input, and I was wondering if you would be willing to take some time to meet (online) and go over some of these issues with me? I do not want to take up too much of your time, and I understand if you are currently very busy and unable to meet.
 
+To give you an idea of what we would discuss, some open questions remain on <insert two topics here, e.g. 'comparative constructions', 'polar questions'>. The questionnaire consists of yes-no questions, and most answers should be fairly straightforward to an expert while adding essential information to the database.
 
+If you are happy to contribute, you will be cited as personal communication in the database, or we can cite you differently if you so wish. For example, if you are planning to publish something on these topics yourself, or if you prefer to write up our interaction so that it can be cited as a manuscript. Unfortunately, we cannot financially compensate you for your time and expertise.
+
+All the best,
+
+<Your name and your affiliation>
