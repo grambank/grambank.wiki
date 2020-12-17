@@ -28,7 +28,7 @@ A coding sheet needs to pass these checks to be incorporated into the dataset:
 * for every row where there is something in the "Comment" column, there is something in the "Value" column
 * there are no columns that have missing headers
 * depending on the feature, the allowable characters in the Value column are either 0, 1 or ? or ?, 1, 2, 3 or 4. Fields in the Value column that contain '1?' are **_not_** allowed.
-* citations are in line with [this format](https://github.com/grambank/Grambank/wiki/Referencing-source-in-Grambank).
+* citations are in line with [this format](https://github.com/grambank/Grambank/wiki/Referencing-sources-in-Grambank).
 
 ***
 
@@ -46,7 +46,7 @@ All files need to be **tsv** or **csv** file formats (not xlsx). If you're using
 
 If the file is csv, it will be reformatted into tsv before merging.
 
-If you are using a source that is not indexed by glottolog, please provide as full information as possible in the PR. Read more [here](https://github.com/glottobank/a/wiki/Referencing-source-in-Grambank/_edit).
+If you are using a source that is not indexed by glottolog, please provide as full information as possible in the PR. Read more [here](https://github.com/glottobank/a/wiki/Referencing-sources-in-Grambank).
 
 
 ***
