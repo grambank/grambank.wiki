@@ -25,7 +25,7 @@ It is easy to make small typos in names and dates. It is a good idea to make a h
 ## Not in Glottolog?
 If you use a source that is not (yet) indexed in Glottolog, let the reviewer team know when you submit the sheet. If you are familiar with bibTeX, you can add an entry for the reference in [gb.bib](https://github.com/glottobank/Grambank/blob/master/gb.bib). You could also choose to include a basic APA citation for the reference [when you submit the sheet](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-pull-requests).
 
-## Personal correspondence
+## Personal communication
 If some of the information in a coding sheet is based on [a discussion with a speaker or a language expert](https://github.com/grambank/grambank/wiki/Interacting-with-experts), they should be cited as follows:
 
 ```
