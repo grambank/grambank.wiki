@@ -75,7 +75,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     5.4 [Interacting with experts](https://github.com/grambank/grambank/wiki/Interacting-with-experts)
 
-    5.5 [Referencing sources in Grambank](https://github.com/grambank/grambank/wiki/Referencing-source-in-Grambank)
+    5.5 [Referencing sources in Grambank](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank)
 
     5.6 [Submitting coding sheets via Pull Requests (PR)](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
 
