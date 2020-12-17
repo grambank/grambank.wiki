@@ -60,7 +60,7 @@ It can happen that your coding is not based on a page or a page range, but on a 
 Lichtenberk 1979:in passim
 ```
 
-## More than one document with same author(s) and year?
+## More than one document by the same author(s) from the same year?
 Sometimes an author or a set of authors publish on the same language more than once in the same year. In that case, add an underscore after the author name(s) and enter one word from the title of the specific resource you are referencing. For example, Shaver published two papers in 1982 on the same language.
 
 * Shaver Swanson, Harold. 1982. Relaciones entre proposiciones en nomatsiguenga. M.R. Wise (ed.), *Conjunciones y otros nexos en tres idiomas amazónicos*: 129-182. Yarinacocha: ILV-SLP-19.
