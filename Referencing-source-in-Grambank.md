@@ -8,7 +8,7 @@ Sources used in Grambank should be formatted as follows:
 Author (and Author and Author) YEAR:page(s)
 ```
 
-**Example**
+For example:
 
 ```
 Hovdhaugen and Mosel 1992:34
