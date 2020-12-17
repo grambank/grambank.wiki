@@ -16,18 +16,18 @@ Sometimes, the literature will not tell you everything you need to know about a 
 
 Subject: Grambank database: some questions on <insert language name>
 
-Dear colleague (or: Dear <title + full name>),
+Dear colleague (or: Dear < title + full name >),
  
-I am involved in Grambank, a typological project based at the MPI for Evolutionary Anthropology in Leipzig that tries to answer a set of 195 morphosyntactic questions for as many languages as possible (see https://glottobank.org/#grambank). We have currently coded over <currently 2,000, but update this if appropriate> languages. The database will be open for everyone and can be used to investigate deep language prehistory, geographical and historical grammatical patterns, language universals and the functional interaction of grammatical features.
+I am involved in Grambank, a typological project based at the MPI for Evolutionary Anthropology in Leipzig that tries to answer a set of 195 morphosyntactic questions for as many languages as possible (see https://glottobank.org/#grambank). We have currently coded over < currently 2,000, but update this if appropriate > languages. The database will be open for everyone and can be used to investigate deep language prehistory, geographical and historical grammatical patterns, language universals and the functional interaction of grammatical features.
 
-I recently tried to answer these questions for <insert language name>, based on <insert sources>.
+I recently tried to answer these questions for < insert language name >, based on <insert sources>.
 
 I was not able to answer all questions with full certainty. Some questions may require some expert input, and I was wondering if you would be willing to take some time to meet (online) and go over some of these issues with me? I do not want to take up too much of your time, and I understand if you are currently very busy and unable to meet.
 
-To give you an idea of what we would discuss, some open questions remain on <insert two topics here, e.g. 'comparative constructions', 'polar questions'>. The questionnaire consists of yes-no questions, and most answers should be fairly straightforward to an expert while adding essential information to the database.
+To give you an idea of what we would discuss, some open questions remain on < insert two topics here, e.g. 'comparative constructions', 'polar questions' >. The questionnaire consists of yes-no questions, and most answers should be fairly straightforward to an expert while adding essential information to the database.
 
 If you are happy to contribute, you will be cited as personal communication in the database, or we can cite you differently if you so wish. For example, if you are planning to publish something on these topics yourself, or if you prefer to write up our interaction so that it can be cited as a manuscript. Unfortunately, we cannot financially compensate you for your time and expertise.
 
 All the best,
 
-<Your name and your affiliation>
+< Your name and your affiliation >
