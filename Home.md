@@ -85,9 +85,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     5.9 [FAQ (coders)](https://github.com/grambank/grambank/wiki/FAQ-(coders))
 
-    5.10 [ANU Grambank node links](https://github.com/grambank/grambank/wiki/ANU-Grambank-node-links)
-
-    5.11 [Template for feature description](https://github.com/grambank/grambank/wiki/Template-for-feature-description)
+    5.10 [Template for feature description](https://github.com/grambank/grambank/wiki/Template-for-feature-description)
 
 6. [Acknowledgements](https://github.com/grambank/grambank/wiki/Acknowledgments)
 
