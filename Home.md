@@ -94,6 +94,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 # Contributors
 
 The following people wrote this wiki:
+
 - Jeremy Collins
 - Michael Dunn
 - Hannah Haynie
@@ -104,3 +105,5 @@ The following people wrote this wiki:
 - Hedvig Skirgård
 - Tobias Weber
 - Alena Witzlack-Makarevich‬
+
+All authors contributed to the general articles. The wiki was started and drafted by Harald Hammarström and Hedvig Skirgård. The patrons - Jeremy Collins, Hannah Haynie, Jay Latarche, Jakob Lesage, Hedvig Skirgård and Alena Witzlack-Makarevich‬ - wrote the wiki articles on the individual Grambank features. Harald Hammarström also contributed to these. Tobias Weber helped during the final reviewing and revising process. Jakob Lesage coordinated the final writing and revising phases.
