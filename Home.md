@@ -61,7 +61,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     3.12 [Obligatory marking](https://github.com/grambank/grambank/wiki/Obligatorily)
 
-    3.13 [Productivity](https://github.com/grambank/grambank/wiki/Productively)
+    3.13 [Productivity](https://github.com/grambank/grambank/wiki/Productivity)
 
 4. [Wiki articles about the individual Grambank features](https://github.com/grambank/grambank/wiki/List-of-all-features)  
 
