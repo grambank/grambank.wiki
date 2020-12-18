@@ -1,5 +1,3 @@
-**Authors**: Hedvig Skirgård, Michael Dunn, Jakob Lesage (+ more, add your name as you contribute)
-
 ## Introduction
 
 Grambank is a database of morphosyntactic features of the languages of the world. The database is based at the Department of Linguistic and Cultural Evolution at the MPI for the Science of Human History in Jena and at the MPI for Evolutionary Anthropology in Leipzig. The project is currently led by Hedvig Skirgård and currently involves contributions by a team of 109 researchers around the world, from undergraduate students to institute directors. A full list of contributors can be found [here] **note: link to be added**.
