@@ -1,130 +1,144 @@
-Coders submit sheets to Grambank via Git pull requests (PR). The coding sheet will be checked automatically to make sure it doesn't contain any obvious errors. If there are any errors, you can change the file in the PR and once the changes are approved, the coding will be incorporated into the dataset (see section **Revision needed**). The automatic checks are listed below under the heading **checks**.
+## Introduction
 
-If you have any questions, you can email `grambank@shh.mpg.de`. Robert, Hedvig and/or Simon will then attend to your query. 
+Coders and node leaders submit sheets to Grambank via Git pull requests (PR). The coding sheet is then automatically checked to make sure it does not contain any formatting or referencing errors. If there are any errors, the coder receives a message in the PR thread and is asked to make the appropriate changes or supply additional information. Once these changes are made in the PR, it is approved and the sheet is incorporated into the dataset.
 
-GitHub is a platform for collaborative software development. It has a lot of functionalities in regards to versioning and collaborative editing of files and codes. One of the central functions of GitHub is Pull Requests. GitHub is organised into repositories and as a user you can create a different version of a repos by branching it. You can edit this branch, and when you feel ready ask for your edits to be incorporated into the master-branch. This is what Pull Requests are about, you create a branch with your changes and then request that it be pulled into the master.
+In this article, coders can find some information on this process. It briefly introduces GitHub, how to create a pull request (PR), which checks we run on submitted sheets, and how you can make requested edits in the PR thread.
 
-In the case of submitting coding sheets, this entails creating a branch of this GitHub repos (`glottobank/Grambank`), committing changes to that branch and filing a Pull Request (PR) for that branch to be incorporated into the master branch. It is not as complicated as it sounds, and this guide will lay out the steps. It is possible that your node leader will submit sheets on behalf of the coders within your node. In that case, make sure that your files are correctly formatted and named and passed them onto your node leader (see step 1).
+If they have any questions, coders can email grambank@shh.mpg.de. Robert, Hedvig and/or Simon will respond to your questions.
 
-One you have submitted the Pull Request, you will be alerted if any further action from you is needed. If everything is alright, reviewers will approve, merge and delete your branch all in one go.
+## GitHub and Git
 
-You can access and submit PRs to GitHub in 3 different ways:
+GitHub is a platform for collaborative software development. It provides hosting and an interface for projects using Git. Git is a version control system that allows collaborators to efficiently track changes made to a project. Git works with **repositories**, also called **repos**, which are storage spaces where projects live and where all its files as well as metadata on the changes to the project over time are stored. Some of the central functions of Git are the ability to make **branches** of a repository, to **commit changes** to a branch and to create **Pull Requests (PR)** to **merge** a branch with the **main** (the main branch used to be called the **master**, [a term that has now been abandoned by GitHub](https://www.bbc.com/news/technology-53050955)).
 
-* through a web browser
-* through the GitHub desktop app
-* via command line
+Git users can make **branches** within a repository, which allows them to make changes to the files independently of other users. After they changed a file, they commit these changes to their own branch. Once a user is satisfied with the content of their branch, they can merge their branch with the main branch. This is what **Pull Requests** are about: they request that the changes made in the user's branch are pulled into the main branch. 
 
-This page outlines all of these methods, select the one that is the most convenient to you. Common to all workflows is that you first make sure that the files you are submitting are correctly named and formatted (see step 1). Using the GitHub web browser interface is probably the easiest approach for most coders.
+In Grambank's repository, the main branch is protected. Merges are not automatically carried out and have to be approved after a PR is made. If a PR is approved in Grambank, the reviewers also delete the sub-branch a coder made.
 
-***
+Git, the version control system, is often used with the command line. **GitHub** provides additional functionalities, including the ability to discuss [issues](https://github.com/glottobank/Grambank/issues), to add a [wiki](https://github.com/grambank/grambank/wiki) to a project, and to use the web interface or the GitHub desktop app to carry out actions that are usually done with the command line.
 
-**Checks**
+For Grambank coders, it is good to know that PR can be submitted to GitHub in 3 different ways:
 
-A coding sheet needs to pass these checks to be incorporated into the dataset:
+* Through the GitHub web browser interface
+* Through the GitHub desktop app
+* Via the command line
 
-* file is correctly named (see step 1)
-* file is tsv or csv (not xlsx)
-* for every row where there is something in the "Value" column, there is something in the "Source" column (and vice versa)
-* for every row where there is something in the "Comment" column, there is something in the "Value" column
-* there are no columns that have missing headers
-* depending on the feature, the allowable characters in the Value column are either 0, 1 or ? or ?, 1, 2, 3 or 4. Fields in the Value column that contain '1?' are **_not_** allowed.
-* citations are in line with [this format](https://github.com/grambank/Grambank/wiki/Referencing-sources-in-Grambank).
+The remainder of this page outlines how to make PR with each of these methods. Coders are advised to select the one that is the most convenient to them. Common to all workflows is that that the submitted files should be correctly named and formatted. We recommend coders to use either the web browser interface or the GitHub desktop app.
 
-***
+## Before submitting a sheet: basic checks
 
-**Step 1) File naming, formatting and references** (same for all interfaces)
+Before submitting a sheet, coders should make sure that
 
-The filename should be as follows: first is the acronym for the primary coder, and then the glottocode. For example, Alena Witzlack-Makarevich has coded Amkoe and the filename for that sheet would be
+1. The **file is correctly named**. It should be named as follows: '**ACRONYM_glottocode**'. For example, if Alena Witzlack-Makarevich has coded Amkoe, her acronym is AWM, and the glottocode for Amkoe is hoaa1235, the file should be called "AWM_hoaa1235.tsv". 
+2. The **file extension should be .tsv or .csv**, not .xlsx, .odt or something else.
+3. In **every row where there is something in the "Value" column, there should be something in the "Source" column** and vice versa.
+4. In **every row where there is something in the "Comment" column, there should be something in the "Value" column**.
+4. There are **no columns that have missing headers**.
+5. The **allowable characters** in the Value column are either **0, 1, ?, 2, 3 and 4**. '1?' and other combinations are _not_ allowed.
+6. Citations are in line with [this format](https://github.com/grambank/Grambank/wiki/Referencing-sources-in-Grambank).
 
-'AWM_hoaa1235.tsv'
+**Some notes on file naming**:
 
-You can find your acronym [here](https://github.com/grambank/Grambank/blob/master/CONTRIBUTORS.md).
+* Coders can find their acronym [here](https://github.com/Glottobank/Grambank/blob/master/CONTRIBUTORS.md).
+* Note that there is **an underscore** between the coder's name and the glottocode (not a hyphen or a space). 
+* If there is more than one main coder, the acronyms should be separated with dashes. For example, "CB-PE_acha1250.tsv" is coded by CB and PE. 
+* In revised sheets, coders do not add their acronym to the file name. They add a new column "contributed_datapoints" and add their acronym in that column to each feature they contributed to. See [this page](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for more on revisions.
 
-Note that there is **an underscore** between your name and the glottocode (not a hyphen or a space). If there is more than one main coder of a language, separate the acronyms with dashes. I.e. "CB-PE_acha1250.tsv" is coded by CB and PE. If you are revising coding, please see [this page](https://github.com/grambank/grambank/wiki/Revising-existing-coding).
+**Some notes on file extenions**
 
-All files need to be **tsv** or **csv** file formats (not xlsx). If you're using Excel, here is [a guide](http://en.excel-excel-excel.com/1112/) on how to save as tsv or csv-files. You can use any spreadsheet editing software program that you would like (Numbers, Excel, Google Spreadsheets, OpenOffice, etc). We recommend using the Open Source program [Libreoffice](http://www.libreoffice.org), it is similar in layout to Excel (Autofilter works the same for example), but it is lighter and more explicit when it comes to saving and reading in files. 
+* Coders can use any spreadsheet editing program (Numbers, Excel, Google Spreadsheets, OpenOffice, etc). However, **we recommend using the Open Source program [Libreoffice](http://www.libreoffice.org)**. It is similar in layout and functions to Excel, but it is ore explicit when it comes to saving and reading in files. This reduces the chance that something goes wrong with character encoding.
+* See [this guide](http://en.excel-excel-excel.com/1112/) on how to save as tsv or csv-files in **Excel**. 
+* If the file is saved as .csv, it will be converted to .tsv before it is merged.
 
-If the file is csv, it will be reformatted into tsv before merging.
+**A note on sources**
 
-If you are using a source that is not indexed by glottolog, please provide as full information as possible in the PR. Read more [here](https://github.com/glottobank/a/wiki/Referencing-sources-in-Grambank).
+If you are using a source that is not indexed by Glottolog, please provide as much information as possible about the source while submitting the PR. Read more about referencing sources [here](https://github.com/glottobank/a/wiki/Referencing-sources-in-Grambank).
 
+## Using the GitHub web browser interface
 
-***
+1) In a web browser, log into GitHub and in the Grambank repository navigate to the folder called [original_sheets](https://github.com/Glottobank/Grambank/tree/master/original_sheets)
 
-**Using the GitHub web browser interface**
+2) In the top right corner, click "Add file" and choose "Upload files" from the dropdown menu.
 
-2) In a web browser, log into GitHub and navigate to our reposes folder called [original_sheets](https://github.com/grambank/Grambank/tree/master/original_sheets)
+3) Drag and drop the coding sheets you are submitting into the web browser window.
 
-3) at the top right, click "upload file"
+4) In the "Commit changes" box, provide a brief but informative description of the changes, for example "fixed typo in source", "submitting coding for Kam", or "corrected coding for GB123 from 0 to 1".
 
-4) drag and drop the coding sheets you are submitting into the web browser window
+5) Under the text boxes, tick the option "Create a new branch for this commit and start a pull request." Leave the branch name as it is.
 
-5) Under the files, select the option "Create a new branch for this commit and start a pull request"
+6) click "Commit changes". 
 
-6) leave the branch name as is
+8) In the right sidebar, select @xrotwang, @HedvigS and @SimonGreenhill as reviewers.
 
-7) click "propose changes". 
+9) Click "Create pull request". This will create a PR with an associated thread.
 
-8) select Select @xrotwang and @HedvigS and @SimonGreenhill as reviewers.
+10) The reviewers will merge and delete branches as appropriate. If everything is alright, the PR will be reviewed and merged without requests for revisions. If there are comments or additional requests by the reviewers, they will comment in the thread. Revisions can then be made in the thread.
 
-9) Reviewers will merge and delete branch as appropriate. If everything is alright, the PR will be reviewed and merged without request for revisions. If there is comment, please answer back in the thread. 
+## Using the GitHub desktop app
 
-***
+If you have not already downloaded the GitHub desktop app, you can download it [here](https://desktop.github.com). 
 
-**Using the separate app GitHub desktop**
+If you have not already cloned the Grambank repository, under the "File" menu, click "Clone repository". Under the GitHub.com tab, search for the repos called "glottobank/Grambank". Make sure the "Local path" points somewhere that makes sense to you on your computer. You will now have a folder on your computer called "grambank" that will have all the contents of the Grambank repository, similar to  what you see under [the "Code" tab](https://github.com/glottobank/Grambank) in the web browser interface.
 
-2) download [the app GitHub desktop](https://desktop.github.com) and log in with your account
+1) In the top menu in the GitHub desktop app, click "Branch" menu and select "New branch". Name the branch with your Github username and a short representative title. Make sure that the "Current branch" tab in the interface lists your new branch.
 
-3) under the menu "file", find "clone repository" and find the repos called "glottobank/grambank" under the GitHub.com tab. Make sure the local path is somewhere that makes sense to you on your computer. You will now have a folder on your computer called "grambank" that will have all the content of this repos, like what you see under [the "code" tab](https://github.com/glottobank/Grambank) in the web browser interface.
+2) Move or copy the coding sheet to the folder called "original sheets" in the cloned repository on your machine. If you made changes to an existing sheet, save it in the "original sheets" folder.
 
-4) In the top menu in the GitHub desktop app, find the menu called "branch" and select "new branch". Make sure that the interface lists your new branch under "current branch".
+3) Go back to GitHub desktop. The app will automatically detect any changes that were made to the local clone. Check whether the changes that are listed for the Grambank repos are indeed the changes you made in the sheets that you want to submit.
 
-5) place the coding sheets you are submitting into the folder "original_sheets" inside the folder called "grambank" on your computer, i.e. via your regular operative system interface (finder or explorer).
+4) In the "Commit changes" box in the left bottom corner, provide a brief but informative description of the changes, for example "fixed typo in source", "submitting coding for Kam", or "corrected coding for GB123 from 0 to 1". Click "Commit to [name of branch]".
 
-5) go back to GitHub desktop. Check that the changes that are listed for the Grambank repos are indeed those new sheets that you want to submit. Untick anything else that isn't the relevant coding sheets.
+5) Click "Publish branch" in the main window.
 
-6) click "publish branch" in the top right
+6) Click "Create pull request". This will open a browser window and a pull request thread on GitHub.
 
-7) click "create pull request" to the right
+7) Select @xrotwang, @HedvigS and @SimonGreenhill as reviewers.
 
-8) write a short message stating something about the coding sheets committed (e.g. "5 languages from Nilotic from SOAS"). Select @xrotwang and @HedvigS and @SimonGreenhill as reviewers.
+8) Reviewers will merge and delete branch as appropriate. If everything is alright, the PR will be reviewed and merged without request for revisions. If there is comment, please answer back in the thread. 
 
-9) Reviewers will merge and delete branch as appropriate. If everything is alright, the PR will be reviewed and merged without request for revisions. If there is comment, please answer back in the thread. 
+9) Click "Create pull request". This will create a PR with an associated thread.
 
-***
+10) The reviewers will merge and delete branches as appropriate. If everything is alright, the PR will be reviewed and merged without requests for revisions. If there are comments or additional requests by the reviewers, they will comment in the thread. Revisions can then be made in the thread.
 
+## Using the command line**
 
-**Using git via command line**
+1) Using Terminal or Command prompt, use Bash to navigate to the local clone of the glottobank/Grambank repository on your computer.
 
-2) Using Terminal or Command prompt, use Bash to navigate to your local clone of the glottobank/Grambank repository on your computer.
+2) Create a new branch, maybe using the glottocode of the new sheet as BRANCH_NAME.
 
-3) Create a new branch, maybe using the glottocode of the new sheet as BRANCH_NAME:
 ```bash
 git checkout -b BRANCH_NAME
 ```
+
 4) Copy your sheet to the `original_sheets` directory.
-5) Add your sheet to the repository:
+
+5) Add your sheet to the repository.
+
 ```bash
 git add original_sheets/YOUR_SHEET
 ```
-6) Commit the changes:
+
+6) Commit the changes.
+
 ```bash
 git commit -a -m "added sheet for GLOTTOCODE"
 ```
-7) Push your changes to GitHub:
+
+7) Push your changes to GitHub.
+
 ```bash
 git push origin BRANCH_NAME
 ```
+
 GitHub will accept the push sending back some info, including how to create a PR now, similar to
+
 ```
 remote: Create a pull request for 'BRANCH_NAME' on GitHub by visiting:
-remote:      https://github.com/grambank/Grambank/pull/new/BRANCH_NAME
+remote:      https://github.com/glottobank/Grambank/pull/new/BRANCH_NAME
 ```
-8) Do create the PR, selecting @xrotwang and @HedvigS and @SimonGreenhill as reviewers.
 
-9) Reviewers will merge and delete branch as appropriate. If everything is alright, the PR will be reviewed and merged without request for revisions. If there is comment, please answer back in the thread. 
+8) Create the PR, selecting @xrotwang and @HedvigS and @SimonGreenhill as reviewers.
 
-***
+9) The reviewers will merge and delete branches as appropriate. If everything is alright, the PR will be reviewed and merged without requests for revisions. If there are comments or additional requests by the reviewers, they will comment in the thread. Revisions can then be made in the thread. 
 
 **Revision needed**
 
