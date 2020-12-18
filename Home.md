@@ -33,7 +33,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     2.4 [Absence of evidence and evidence of absence](https://github.com/grambank/grambank/wiki/Absence-of-evidence)
 
-    2.5 [Language internal variation](https://github.com/grambank/grambank/wiki/Language-internal-variation)  
+    2.5 [Language internal variation: different strategies for one function](https://github.com/grambank/grambank/wiki/Language-internal-variation:-different-strategies-for-one-function)  
 
 3. Notes on terminology and comparative concepts
 
