@@ -13,4 +13,4 @@ Some frequently recurrent concepts have their own page. These are cross-referenc
 * [Relative clauses](https://github.com/grambank/grambank/wiki/Relative-Clauses)
 * [Dedicated marking](https://github.com/grambank/grambank/wiki/Dedicatory)
 * [Obligatory marking](https://github.com/grambank/grambank/wiki/Obligatorily)
-* [Productivity](https://github.com/grambank/grambank/wiki/Productively)
+* [Productivity](https://github.com/grambank/grambank/wiki/Productivity)
