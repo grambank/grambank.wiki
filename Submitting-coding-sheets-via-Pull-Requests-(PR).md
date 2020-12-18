@@ -55,7 +55,7 @@ If you are using a source that is not indexed by Glottolog, please provide as mu
 
 ## Using the GitHub web browser interface
 
-1) In a web browser, log into GitHub and in the Grambank repository navigate to the folder called [original_sheets](https://github.com/Glottobank/Grambank/tree/master/original_sheets)
+1) In a web browser, log into GitHub and in the Grambank repository navigate to the folder called [original_sheets](https://github.com/Glottobank/Grambank/tree/master/original_sheets).
 
 2) In the top right corner, click "Add file" and choose "Upload files" from the dropdown menu.
 
