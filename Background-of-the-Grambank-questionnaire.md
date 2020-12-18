@@ -83,8 +83,6 @@ Grambank consists of [**Note: check these numbers**]
 
 We have strived to keep the meaning of the legacy features unchanged in Grambank. Some features have seen a change in interpretation to facilitate coding of phenomena that were not relevant in the intended language set of the Sahul and Pioneers questionnaires.
 
-[There are 4 features from the Sahul-set (38, 119, 120, 121) that have not made it into Grambank with their current phrasing, but 4 new features with very similar function are found in Grambank instead (327, 308, 310 and 311).[**These numbers probably have to be checked, or we could leave out this paragraph**]]
-
 ## References
 
 Dryer, Matthew S. & Haspelmath, Martin (eds.) 2013. *[The World Atlas of Language Structures Online](https://wals.info/)*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
