@@ -37,7 +37,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
 3. Notes on terminology and comparative concepts
 
-    3.1 [Recurrent phrasings and concepts](https://github.com/grambank/grambank/wiki/Recurrent-phrasings-and-concepts)
+    3.1 [Terminology and concepts](https://github.com/grambank/grambank/wiki/Terminology-and-concepts)
 
     3.2 [Wordhood and phonological boundness](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence)
 
