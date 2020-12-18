@@ -100,35 +100,3 @@ Hedvig Skirgård, Suzanne van der Meer & Harald Hammarström. 2014. *[The Nijmeg
 Reesink, Ger & Michael Dunn 2012. [Systematic typological comparison as a tool for investigating language history](https://pure.mpg.de/rest/items/item_1539331_11/component/file_1587895/content). in Nicholas Evans and Marian Klamer (eds.) *Language Documentation & Conservation Special Publication No. 5: Melanesian Languages on the Edge of Asia: Challenges for the 21st Century*. pp. 34–71
 
 Reesink, Ger, Singer, Ruth, & Dunn, Michael. 2009. [Explaining the linguistic diversity of Sahul using population models](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000241). *PLoS Biology*, 7(11), e1000241.
-
-## [**Other references, possibly take these out?**; didn't find them in the text (Jakob)]
-
-Collins, Chris and Richard Kayne. 2009. *Database of the Syntactic Structures of the World's Languages*. ((Available online at: http://sswl.railsplayground.net/)
-
-Cysouw, Michael & Jeff Good. 2013. Languoid, Doculect, Glossonym: Formalizing the notion “language”. Language Documentation and Conservation 7. 331-359. http://hdl.handle.net/10125/4606
-
-Di Garbo, Francesca (forth) The interaction between gender, number and evaluative markers. Ph.D thesis at Stockholm Univeristy
-
-Dryer, Matthew S 2013. Polar Questions. In: Dryer, Matthew S. & Haspelmath, Martin (eds.) *The World Atlas of Language Structures Online*. Leipzig: Max Planck Institute for Evolutionary Anthropology. 
-
-Dunn, Michael, Robert A. Foley, Stephen C. Levinson, Ger Reesink & Angela Terrill. 2007. Statistical reasoning in the evaluation of typological diversity in Island Melanesia. *Oceanic Linguistics* 46(2). 388-403.
-
-Floyd, S. 2013. Do field linguists really ask the “wrong questions”? A reply to Haspelmath (2012a). *Blog post on Diversity Linguistics Comment*.
-
-Hartmann, Iren & Haspelmath, Martin & Taylor, Bradley (eds.) 2013. *Valency Patterns Leipzig*. Leipzig: Max Planck Institute for Evolutionary Anthropology. 
-
-Haspelmath, M. 2010. Framework-free grammatical theory. In Heine, B. and Narrog, H., editors, *The Oxford Hhandbook of Linguistics Analysis*. Oxford University Press, Oxford.
-
-Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.). 2014. *Ethnologue: Languages of the World, Seventeenth edition*. Dallas, Texas: SIL International. Online version: http://www.ethnologue.com.
-
-Michaelis, Susanne Maria & Maurer, Philippe & Haspelmath, Martin & Huber, Magnus (eds.) 2013. *Atlas of Pidgin and Creole Language Structures Online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
-
-Moran, Steven. 2012. *Phonetics Information Base and Lexicon*. PhD thesis. University of Washington.
-
-Round, E. 2013. ‘Big data’ typology and linguistic phylogenetics: Design principles for valid datasets. In *21st Manchester Phonology Meeting*.
-
-Round, Erich 2014. What to report? — Bayesian clustering & ‘researcher degrees of freedom’. TaSiL, Aarhus, Denmark
-
-Round, E. and Bonnin, C. 2013. How to design a dataset which doesn’t undermine automated analysis. In *Association for Linguistic Typology’s 10th Biennial Conference* (ALT 10).
-
-Stassen, Leon 2013. Predicative Possession. In: Dryer, Matthew S. & Haspelmath, Martin (eds.) *The World Atlas of Language Structures Online*. Leipzig: Max Planck Institute for Evolutionary Anthropology.  
