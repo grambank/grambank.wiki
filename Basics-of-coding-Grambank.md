@@ -65,6 +65,6 @@ All datapoints must have a reference, including question marks.
 * [Background of the Grambank questionnaire](https://github.com/grambank/Grambank/wiki/Background-of-the-GramBank-questionnaire)
 * [Dependencies between features](https://github.com/grambank/Grambank/wiki/Dependencies-between-features)
 * [Recurrent phrasings and concepts](https://github.com/grambank/Grambank/wiki/Recurrent-phrasings-and-concepts)
-* [Language internal variation](https://github.com/grambank/Grambank/wiki/Language-internal-variation)
+* [Language internal variation](https://github.com/grambank/grambank/wiki/Language-internal-variation-and-different-strategies-for-one-function)
 * [How we learn about the languages' structure so that we might code](https://github.com/grambank/Grambank/wiki/How-we-learn-about-the-languages%E2%80%99-structure-so-that-we-might-code)
 * [Interacting with experts](https://github.com/grambank/Grambank/wiki/Interacting-with-experts)
