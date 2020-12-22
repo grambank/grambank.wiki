@@ -12,7 +12,7 @@ As you are coding, you will undoubtedly encounter an issue that is difficult to 
 
 **What should I think about when asking questions?**
 
-There are a couple of things to keep in mind when posting to this mailing list:
+There are a couple of things to keep in mind when posting issues and asking questions:
 
 1) there are no stupid questions.
 
@@ -34,7 +34,7 @@ It is important that we are consistent, and this is a very hard task. Therefore,
 
 5) If not solved
 
-If the issue is not solved in the mailing list, it may be discussed at the next meeting. The final coding could still be a ?, for example if it is not clear what the best interpretation of a language specific situation is for Grambank.
+If the issue is not solved in an issue, it may be discussed at the next meeting. The final coding could still be a ?, for example if it is not clear what the best interpretation of a language specific situation is for Grambank.
 
 **What do I do if the descriptions available do not mention a phenomenon at all?**
 
