@@ -27,8 +27,4 @@ The last option is that the relative clause is not adjacent to the head nominal 
 For example the pattern ***The woman who has a green hat** she is tall* counts (only) as correlative (GB330), no matter where in the relative clause the erstwhile (now replaced by an anaphoric pronoun) head
 nominal occurs.
 
-For more on relative clauses, see the following references. More references are given in some of the feature articles.
-
-Dryer, Matthew S. 2013. [Order of Relative Clause and Noun.](http://wals.info/chapter/90) In: Dryer, Matthew S. & Haspelmath, Martin (eds.) *The World Atlas of Language Structures Online.* Leipzig: Max Planck Institute for Evolutionary Anthropology.
-
-Lehmann, Christian. 1986. On the typology of relative clauses. *Linguistics* 24(4). 663–680.
+References relevant to each specific feature are given in the feature articles.
