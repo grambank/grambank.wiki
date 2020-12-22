@@ -99,7 +99,7 @@ If you have not already cloned the Grambank repository, under the "File" menu, c
 
 10) The reviewers will merge and delete branches as appropriate. If everything is alright, the PR will be reviewed and merged without requests for revisions. If there are comments or additional requests by the reviewers, they will comment in the thread. Revisions can then be made in the thread.
 
-## Using the command line**
+## Using the command line
 
 1) Using Terminal or Command prompt, use Bash to navigate to the local clone of the glottobank/Grambank repository on your computer.
 
