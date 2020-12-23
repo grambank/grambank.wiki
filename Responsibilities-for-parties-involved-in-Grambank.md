@@ -33,6 +33,3 @@ These are: Harald Hammarström, Hedvig Skirgård, Michael Dunn, Jeremy Collins, 
 **Database coordinators**
 
 **Expert consultants**
-
-**Kaumatua**
-
