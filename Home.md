@@ -71,21 +71,19 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     5.2 [Responsibilities for parties involved in Grambank](https://github.com/grambank/grambank/wiki/Responsibilities-for-parties-involved-in-Grambank)
 
-    5.3 [Coding focus priorities](https://github.com/grambank/grambank/wiki/Coding-focus-priorities)
+    5.3 [Interacting with experts](https://github.com/grambank/grambank/wiki/Interacting-with-experts)
 
-    5.4 [Interacting with experts](https://github.com/grambank/grambank/wiki/Interacting-with-experts)
+    5.4 [Referencing sources in Grambank](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank)
 
-    5.5 [Referencing sources in Grambank](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank)
+    5.5 [Submitting coding sheets via Pull Requests (PR)](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
 
-    5.6 [Submitting coding sheets via Pull Requests (PR)](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
+    5.6 [Revising existing coding](https://github.com/grambank/grambank/wiki/Revising-existing-coding)
 
-    5.7 [Revising existing coding](https://github.com/grambank/grambank/wiki/Revising-existing-coding)
+    5.7 [Encountering and solving coding problems](https://github.com/grambank/grambank/wiki/Encountering-coding-problems-and-solving-them)
 
-    5.8 [Encountering and solving coding problems](https://github.com/grambank/grambank/wiki/Encountering-coding-problems-and-solving-them)
+    5.8 [FAQ (coders)](https://github.com/grambank/grambank/wiki/FAQ-(coders))
 
-    5.9 [FAQ (coders)](https://github.com/grambank/grambank/wiki/FAQ-(coders))
-
-    5.10 [Template for feature description](https://github.com/grambank/grambank/wiki/Template-for-feature-description)
+    5.9 [Template for feature description](https://github.com/grambank/grambank/wiki/Template-for-feature-description)
 
 6. [Acknowledgements](https://github.com/grambank/grambank/wiki/Acknowledgments)
 
