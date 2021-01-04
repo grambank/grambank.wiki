@@ -59,7 +59,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     3.11 [Dedicated marking](https://github.com/grambank/grambank/wiki/Dedicatory)
 
-    3.12 [Obligatory marking](https://github.com/grambank/grambank/wiki/Obligatorily)
+    3.12 [Obligatory marking](https://github.com/grambank/grambank/wiki/Obligatoriness)
 
     3.13 [Productivity](https://github.com/grambank/grambank/wiki/Productivity)
 
