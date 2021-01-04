@@ -12,5 +12,5 @@ Some frequently recurrent concepts have their own page. These are cross-referenc
 * [Noun classifiers and noun classes](https://github.com/grambank/grambank/wiki/Noun-classifiers-and-noun-classes)
 * [Relative clauses](https://github.com/grambank/grambank/wiki/Relative-Clauses)
 * [Dedicated marking](https://github.com/grambank/grambank/wiki/Dedicatory)
-* [Obligatory marking](https://github.com/grambank/grambank/wiki/Obligatorily)
+* [Obligatory marking](https://github.com/grambank/grambank/wiki/Obligatoriness)
 * [Productivity](https://github.com/grambank/grambank/wiki/Productivity)
