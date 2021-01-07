@@ -22,7 +22,7 @@ We recommend that you make changes to sheets with [LibreOffice Calc](https://www
 
 We do **_not_** recommend changing the file directly in the GitHub web browser interface. It is easy to make a mistake with the alignment of tabs when viewing the file in the GitHub web browser interface. Download the file, make changes and upload it instead.
 
-When you make changes to a sheet, you should indicate your [initials](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) in the column "contributed_datapoints". If there is no such column in the sheet, create one.
+When you make changes to a sheet, you should indicate your [initials](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) in the column "Contributed_Datapoints". If there is no such column in the sheet, create one.
 
 Once you made changes to the sheet, you can submit an improved version of the coding sheet through the GitHub web browser interface or with the GitHub desktop app. To do this, you follow the same procedure as when you submit a new coding sheet, explained [here](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)). 
 
