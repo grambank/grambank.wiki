@@ -26,7 +26,7 @@ When you make changes to a sheet, you should indicate your [initials](https://gi
 
 Once you made changes to the sheet, you can submit an improved version of the coding sheet through the GitHub web browser interface or with the GitHub desktop app. To do this, you follow the same procedure as when you submit a new coding sheet, explained [here](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)). 
 
-There are a few differences: (1) you do not make a new sheet, but instead edit a sheet that already exists in the [original sheets](https://github.com/glottobank/Grambank/tree/master/original_sheets) folder, (2) **do not change the filename**; (3) **do not reorder rows** and (4) if it does not already exist, you will add a new column "contributed_datapoints".
+There are a few differences: (1) you do not make a new sheet, but instead edit a sheet that already exists in the [original sheets](https://github.com/glottobank/Grambank/tree/master/original_sheets) folder, (2) **do not change the filename**; (3) **do not reorder rows** and (4) if it does not already exist, you will add a new column "Contributed_Datapoints".
 
 If there is more than one tsv-file in the 'original_sheets' folder with the relevant glottocode, only concern yourself with the one that is indicated in the sheet-column in the to-do spreadsheet. The other files are either the result of double coding or imported from another database. When there is more than one sheet per language, we pick the one with the least missing values for the final dataset.
 
