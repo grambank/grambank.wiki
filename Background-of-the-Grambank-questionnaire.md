@@ -39,7 +39,7 @@ The following summaries give an overview of the different questionnaires, their 
 * Features: 121
 * Languages: 21
 * Designers: Angela Terrill, Michael Dunn, Stephen Levinson, Eva Lindström, and Ger Reesink
-* Publication: Dunn, Michael, Terrill, Angela, Reesink, Ger, Foley, R. A., & Levinson, Stephen C. 2005. Structural phylogenetics and the reconstruction of ancient language history. *Science*, 309(5743), 2072-2075.
+* Publication: Dunn, Michael, Terrill, Angela, Reesink, Ger, Foley, Robert A., & Levinson, Stephen C. 2005. Structural phylogenetics and the reconstruction of ancient language history. *Science*, 309(5743), 2072-2075.
 * Focus: Oceanic and Papuan languages.
 
 **Pioneers2**
