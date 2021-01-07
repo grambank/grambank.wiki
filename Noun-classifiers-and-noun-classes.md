@@ -89,7 +89,7 @@ of animacy.
 
 # References
 
-Aikhenvald, A.Y. 2006. [Classifiers and noun classes: semantics.](https://www.researchgate.net/publication/304041968_Classifiers_and_Noun_Classes_Semantics/link/5d5d25f3a6fdcc55e81c4f42/download) In: Brown, Keith, (ed.) *Encyclopedia of languages and linguistics*. Elsevier, Oxford, UK, pp. 463-471
+Aikhenvald, Alexandra Y. 2006. [Classifiers and noun classes: semantics.](https://www.researchgate.net/publication/304041968_Classifiers_and_Noun_Classes_Semantics/link/5d5d25f3a6fdcc55e81c4f42/download) In: Brown, Keith, (ed.) *Encyclopedia of languages and linguistics*. Elsevier, Oxford, UK, pp. 463-471
 
 Haspelmath, Martin. 2018. [Toward a new conceptual framework for comparing gender systems and some so-called classifier systems](https://zenodo.org/record/1230569/files/handout.nomifier.systems.pdf). Talk presented at Stockholm University, Department of Linguistics on April 13, 2018.
 
