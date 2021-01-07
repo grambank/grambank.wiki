@@ -53,7 +53,7 @@ The following summaries give an overview of the different questionnaires, their 
 * Features: 160
 * Languages: 121
 * Designers: Ger Reesink and Michael Dunn
-* Publication: Reesink, G., Singer, R., & Dunn, M. 2009. Explaining the linguistic diversity of Sahul using population models. *PLoS Biology*, 7(11), e1000241.
+* Publication: Reesink, Ger, Singer, Ruth, & Dunn, Michael. 2009. Explaining the linguistic diversity of Sahul using population models. *PLoS Biology*, 7(11), e1000241.
 * Focus: Australian (both Pama-Nyungan and Non-Pama-Nyungan), Oceanic, other Western Austronesian, Papuan (both Trans-New Guinea and non-Trans New-Guinea), Andamanese.
 
 **NTS (Nijmegen Typological Survey)**
