@@ -41,7 +41,7 @@ Before submitting a sheet, coders should make sure that
 * Coders can find their acronym [here](https://github.com/Glottobank/Grambank/blob/master/CONTRIBUTORS.md).
 * Note that there is **an underscore** between the coder's name and the glottocode (not a hyphen or a space). 
 * If there is more than one main coder, the acronyms should be separated with dashes. For example, "CB-PE_acha1250.tsv" is coded by CB and PE. 
-* In revised sheets, coders do not add their acronym to the file name. They add a new column "contributed_datapoints" and add their acronym in that column to each feature they contributed to. See [this page](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for more on revisions.
+* In revised sheets, coders do not add their acronym to the file name. They add a new column "Contributed_Datapoints" and add their acronym in that column to each feature they contributed to. See [this page](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for more on revisions.
 
 **Some notes on file extenions**
 
