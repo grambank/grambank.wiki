@@ -83,8 +83,6 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     5.8 [FAQ (coders)](https://github.com/grambank/grambank/wiki/FAQ-(coders))
 
-    5.9 [Template for feature description](https://github.com/grambank/grambank/wiki/Template-for-feature-description)
-
 6. [Acknowledgements](https://github.com/grambank/grambank/wiki/Acknowledgments)
 
 # Contributors
