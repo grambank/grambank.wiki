@@ -23,14 +23,6 @@ We are also grateful to have had input from experts on specific languages in our
 
 The Grambank dataset also contains imported data from two related databases: South American Indigenous Language Structures (SAILS) and the Hunter Gatherer's database (HG). 2,017 datapoints were imported from Swintha Danielsens's part of SAILS and 8,086 datapoints from HG. Imported datapoints are marked as such in the comment field of the dataset. The SAILS data was possible to import because Danielsen had used the same underlying questionnaire as Grambank. The HG dataset took more effort to import. Judith Voss, Thiago Chacon, Claire Bowern, Harald Hammarström and Hedvig Skirgård oversaw the mapping of HG features to Grambank features and the import.
 
-#Questionnaire history
-The Grambank questionnaire consists of a set of 195 features covering a large range of grammatical topics. The features of Grambank are to a large extent adapted from previous surveys, which are treated in some more detail below.
-
-* The Nijmegen Typological Survey (cf. Skirgård et al. 2014), which in turn was based on 
-* the Sahul questionnaire (Reesink et al. 2009) and
-* the Pioneers questionnaires (Dunn et al. 2005, 2008).
-* The World Atlas of Language structures (Dryer & Haspelmath 2013).
-
 ## The aim of Grambank
 
 Grambank aims to provide a large amount of typological data on languages, as recorded in grammars and grammar sketches, that can be used to investigate deep language prehistory, geographical and historical grammatical patterns, language universals and the functional interaction of grammatical features.
@@ -43,7 +35,15 @@ Features are designed in terms of language independent and cross-linguistically 
 
 The primary sources for Grambank data are grammatical descriptions. At least 4,702 languages have at least a grammar sketch ([Hammarström et al. 2020](https://glottolog.org/langdoc/status)). We also reach out to language experts that are willing to volunteer their time and energy to the project. We are well aware that there can be different analyses of the same phenomenon in a single language. We attempt to access as many available sources of information as possible in order to record the most suitable answer to each of our questions given our current state of knowledge. Different languages are subject to different levels and quality of analysis, which may in some cases affect the quality of our data. We are aware of this and strive towards minimizing this as much as possible.
 
-## The history of the features
+## Questionnaire history
+The Grambank questionnaire consists of a set of 195 features covering a large range of grammatical topics. The features of Grambank are to a large extent adapted from previous surveys, which are treated in some more detail below.
+
+* The Nijmegen Typological Survey (cf. Skirgård et al. 2014), which in turn was based on 
+* the Sahul questionnaire (Reesink et al. 2009) and
+* the Pioneers questionnaires (Dunn et al. 2005, 2008).
+* The World Atlas of Language structures (Dryer & Haspelmath 2013).
+
+
 
 **Sources: Pioneers, Sahul and NTS**
 
