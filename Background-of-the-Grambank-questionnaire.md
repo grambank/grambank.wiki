@@ -1,9 +1,26 @@
 ## Introduction
 
-Grambank is a database of morphosyntactic features of the languages of the world. The database is based at the Department of Linguistic and Cultural Evolution at the MPI for the Science of Human History in Jena and at the MPI for Evolutionary Anthropology in Leipzig. The project is currently led by Hedvig Skirgård and currently involves contributions by a team of 109 researchers around the world, from undergraduate students to institute directors. A full list of contributors can be found [here](https://grambank.clld.org/contributors).
+Grambank is a database of morphosyntactic features of the languages of the world. This article gives an overview of the project and the history of the questionnaire.
 
-Grambank is a part of [Glottobank](https://glottobank.org/), a research consortium that involves work on complementary databases of lexical data, paradigms, numerals and sound patterns in the world's languages.
+## Organisation
+The database is based at the Department of Linguistic and Cultural Evolution (DLCE) formerly at the MPI for the Science of Human History in Jena, currently at the MPI for Evolutionary Anthropology in Leipzig. The Australian National University, the ARC Center of Excellence for the Dynamics of Language, University of Kiel, Uppsala University and the School of Oriental and African Studies are also part of the organisation of Grambank. 
 
+Grambank is a part of [Glottobank](https://glottobank.org/), a research consortium that involves work on complementary databases of lexical data, paradigms, numerals and sound patterns in the world's languages. 
+
+The project is led by Harald, Hammarström, Simon Greenhill, Russell Gray, Hedvig Skirgård and Robert Forkel. Many scholars aided in the creation of the questionnaire and the data is collected by a large global team of enthusiastic and talented student assistants. The coders are organised into nodes, 
+
+| Node | City | Institution | Leader | Members| 
+| ---- |  ---- |----------- |  ----------- |  ----------- |  
+|SOAS  |London, UK| SOAS| Jay Latarche and Jeremy Collins |Karolin Abbas, Giulia Barbos, India Castro, Ella Dorn, Hannah Gibson, Jemima Goodall, Samuel Griggs, Andrew Harvey, Rebekah Hayes, Biu Huntington-Rainey, Aarifah Khoodoruth, Tânia Martins, Celia Mata German, India Pearey, Amna Raja, Sydney Rey, Julia Rizaew, Frederick Schmidt and Maisie Yong.| 
+|ANU (inactive)|Canberra, Australia|ARC CoEDL & ANU|Hedvig Skirgård|Yustinus Ghanggo Ate, Eri Kashima, Kate Lynn Lindsey, Alexandra Marley, Saliha Muradoglu, Naomi Peck, Daniel Prestipino, Rhiannon Schembri, Henry Wu and Stephanie Yam|
+|Uppsala Uni|Uppsala, Sweden|Dept of Linguistics & Philology, Uppsala Univeristy|Harald Hammarström||
+|Kiel|Kiel| Institute for Scandinavian Studies, Frisian and General Linguistics Department of General Linguistics Christian-Albrechts-Universität zu Kiel| Alena Witzlack-Makarevich & Tobias Weber||
+|Leipzig|Leipzig|DLCE, MPI-EVA|||
+
+We are also grateful to have had input from experts on specific languages in our data collection. We would like to thank the following scholars for their contributions: Sunny Ananth, Mitchell Browen, Marie Duhamel, Nicholas Evans, Ivan Kapitonov, Eri Kashima, Kate Lynn Lindsey, Alexandra Marley, David Nash, Bruno Olsson, David Osgarby, Dineke Schokkin, Jeff Sigel, Jane Simpson, Solace Yankson, Desalegn Hagos Asfawwesen, Rebecca Defina, Saskia van Putten, Martine Vanhove, Guillaume Segerer, Serge Sagna, Becky Paterson, Nicholas Rolle, Tom Güldemann, Mark Dingemanse, Valentin Vydrin, Gerard Dumestre, Ronald Schaefer, Francis Ekboghare, Felix Ameka, Viktoria Apel, Olga Kuznetsova, Paulette Roulon-Doko, Gertie Hoymann, Maarten Mous, Jenia Gutova, Amina Mettouchi, Alexandra Vydrina, Yvonne Treis, Daria Mishchenko, Maria Khachaturyan, Vera Wilhemsen, Denis Creissels, Elena Perekhvalskaya,, Doris Richter, Hugh Paterson, Anna Marie Diagne, Yvonne Agbetsoamedo, Gerrit J. Dimmendaal, Don Killian, Tatiana Nikitina, Frank Seidel, Liza Kushnir, Ratchel Watson, Abbie Hantgan, Lee James Pratchett, Tim Gaved, Augustin N'Dione, Koen Bostoen, Lutz Marten, Cephas Delalorm, Philip Jaggar, Martin Orwin, Andrew Harvey, Sophie Salfner and Viktoria Apel.
+
+
+#Questionnaire history
 Grambank consists of a set of 195 features covering a large range of grammatical topics. The features of Grambank are to a large extent adapted from previous surveys, which are treated in some more detail below.
 
 * The Nijmegen Typological Survey (cf. Skirgård et al. 2014), which in turn was based on 
