@@ -3,7 +3,6 @@ The Grambank team consists of more than one hundred global members. Each member 
 1. Coders
 2. Feature patrons
 3. Node leaders
-4. Project leaders
 5. Database coordinators
 
 Besides assistants, PhD students, postdocs and other scholars employed or otherwise engaged in the Grambank project in the roles listed above, we have also benefitted greatly from scholars and experts who have lent us their expertise on specific languages. See [this section](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire#acknowledgements-of-contributions-from-scholars-not-employed-as-coders-within-the-project) in the wiki article on the background of the questionnaire for their names. These experts are not ultimately responsible for the data but have generously volunteered their time and energy. We are grateful that we may share in their knowledge.
@@ -28,8 +27,6 @@ A Grambank node is an place or institute that hosts or supports a group of coder
 |Colorado|Boulder|University of Colorado Boulder | Hannah Haynie|
 |ANU (inactive)|Canberra, Australia|ARC CoEDL & ANU|Hedvig Skirgård|
 |Uppsala (inactive)|Uppsala, Sweden|Dept of Linguistics & Philology, Uppsala Univeristy|Harald Hammarström|
-
-**Project leaders**
 
 **Database coordinators**
 
