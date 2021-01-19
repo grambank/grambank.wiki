@@ -49,7 +49,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     3.6 [Agreement](https://github.com/grambank/grambank/wiki/Agreement)
 
-    3.7 [Indexing](https://github.com/grambank/grambank/wiki/Indexing)
+    3.7 [Indexing vs. pronouns](https://github.com/grambank/grambank/wiki/Indexing-vs.-pronouns)
 
     3.8 [Core arguments (S, A and P)](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P))
 
