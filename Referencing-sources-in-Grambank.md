@@ -69,7 +69,7 @@ Sometimes an author or a set of authors publish on the same language more than o
 In order to separate these when referencing, use "Shaver_relaciones 1982" and "Shaver_funciones 1982".
 
 ## More than one reference per datapoint
-If you use multiple sources for one datapoint, please separate them with a semicolon *;*. For example:
+If you use multiple sources for one datapoint, separate them with a semicolon *;*. For example:
 
 ```
 Lichtenberk 1979:in passim; Shaver_relaciones 1982:25; Hovdhaugen and Mosel 1992:34; Jeremy Collins (p.c. 2017)
