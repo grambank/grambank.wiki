@@ -20,7 +20,7 @@ they should be treated as phonologically free.
 
 In practice, there is rarely sufficient information in a grammar to judge the phonological boundness of a given morpheme according to these criteria. In those cases, we rely on the orthograph an author uses. If a form is orthographically bound, it is assumed to be phonologically bound. If it stands on its own orthographically, it counts as a separate word. A small exploratory study of 134 morphemes across 23 random languages in Grambank showed that 90% of the orthographically bound morphemes were also phonological bound in the sense laid out in this wiki article (Lesage & Neshcheret 2017).
 
-Wordhood is also relevant to the distinction between [pronouns and indexes](https://github.com/grambank/grambank/wiki/Indexing) in Grambank: phonologically free person forms are pronouns; phonologically bound person forms are indexes.
+Wordhood is also relevant to the distinction between [pronouns and indexes](https://github.com/grambank/grambank/wiki/Indexing-vs.-pronouns) in Grambank: phonologically free person forms are pronouns; phonologically bound person forms are indexes.
 
 **References and further reading**
 
