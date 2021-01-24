@@ -1,4 +1,6 @@
-We sometimes need to revise existing data. Revisions are intended to correct errors from older coding, some of it automatically detected and some of it detected by coders, patrons or experts. Data for some languages is imported from other datasets which do not cover all domains of grammar that Grambank covers. In those cases, we complete the questionnaire after the data has been imported. In this article, we explain how to correct errors and how to add coding to incomplete sheets.
+We sometimes need to revise existing data. Revisions are intended to correct errors from older coding, some of it automatically detected and some of it detected by coders, patrons or experts. Data for some languages is imported from other datasets which do not cover all domains of grammar that Grambank covers. In those cases, we complete the questionnaire after the data has been imported ("up-coding"). In this article, we explain how to correct errors and how to add coding to incomplete sheets.
+
+For both changing of existing datapoints and addition of datapoints it is necessary to also add your coder initials to the "Contributed_Datapoints" column. This includes all kinds of changes, including improving the referencing of the source. In cases where the value is changed, it is necessary that the comment is also updated.
 
 ## Correcting errors
 These are the types of errors that we automatically detect:
@@ -14,13 +16,13 @@ We keep track of these automatically detectable errors in our [to do lists](http
 ## Coding up: completing incomplete sheets
 We have inherited datapoints from other projects. In many instances, several questions in the Grambank questionnaire are left unanswered either because the questions did not exist in the other project or because the question in the other database [could not be translated](https://github.com/grambank/grambank/wiki/Logical-dependencies-between-features) into a Grambank question. The languages for which we have incomplete data have to be coded up, that is, completed. The procedure for this is very similar to that of error correction, with the difference that this also involves new coding.
 
-If you revisit a datapoint, in addition to adding a datapoint, you wish to re-evaluate the existing coding, you should indicate this in the comment section by typing '[PROJECT] import, checked by GB coder manually and value confirmed/changed to X because Y'. Insert the project name in the [PROJECT] field, e.g. HG for the Hunter-Gatherer project. This way we can clearly tell apart which data points have been confirmed by a GB coder.
-
+If you revisit a datapoint, in addition to adding a datapoint, you wish to re-evaluate the existing coding, you should indicate this in the comment section by typing '[PROJECT] import, checked by GB coder manually and value confirmed/changed to X because Y'. Insert the project name in the [PROJECT] field, e.g. HG for the Hunter-Gatherer project. This way we can clearly tell apart which data points have been confirmed by a GB coder and which have not been revisited since the original import.
+ 
 ## Practical matters
 
 We recommend that you make changes to sheets with [LibreOffice Calc](https://www.libreoffice.org/discover/calc/). 
 
-We do **_not_** recommend changing the file directly in the GitHub web browser interface. It is easy to make a mistake with the alignment of tabs when viewing the file in the GitHub web browser interface. Download the file, make changes and upload it instead.
+We do **_not_** recommend changing the file directly in the GitHub web browser interface. It is easy to make a mistake with the alignment of tabs when viewing the file in the GitHub web browser interface. Download the file, make changes and upload it instead. Always ensure that you work on the most recent version of the file from the database, i.e. the most recent version in the master file. Pull down from origin as often as possible.
 
 When you make changes to a sheet, you should indicate your [initials](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) in the column "Contributed_Datapoints". If there is no such column in the sheet, create one.
 
