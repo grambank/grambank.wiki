@@ -18,7 +18,7 @@ Active in the Grambank feature set:
 * GB039 [Is there nonphonological allomorphy of noun number markers?](https://github.com/grambank/Grambank/wiki/GB039)
 * GB041 [Are there several nouns (more than three) which are suppletive for number?](https://github.com/grambank/Grambank/wiki/GB041)
 * GB042 [Is there a productive overt morphological singular marker on nouns?](https://github.com/grambank/Grambank/wiki/GB042)
-* GB043 [Is there productive morphological dual marking on nouns?](https://github.com/grambank/Grambank/wiki/GB043)
+* GB043 [Is there a productive morphological dual marker on nouns?](https://github.com/grambank/Grambank/wiki/GB043)
 * GB044 [Is there productive morphological plural marking on nouns?](https://github.com/grambank/Grambank/wiki/GB044)
 * GB046 [Is there an associative plural marker for nouns?](https://github.com/grambank/Grambank/wiki/GB046)
 * GB047 [Is there a productive morphological pattern for deriving an action/state noun from a verb?](https://github.com/grambank/Grambank/wiki/GB047)
