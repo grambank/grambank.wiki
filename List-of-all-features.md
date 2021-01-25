@@ -115,7 +115,7 @@ Active in the Grambank feature set:
 * GB186 [Can an article agree with the noun in number?](https://github.com/grambank/Grambank/wiki/GB186)
 * GB187 [Is there any productive diminutive marking on the noun (exclude marking by system of nominal classification only)?](https://github.com/grambank/Grambank/wiki/GB187)
 * GB188 [Is there any productive augmentative marking on the noun (exclude marking by system of nominal classification only)?](https://github.com/grambank/Grambank/wiki/GB188)
-* GB192 [Is there a gender system where a noun's phonological properties are a factor in class assignment?](https://github.com/grambank/Grambank/wiki/GB192)
+* GB192 [Is there a noun class/gender system where a noun's phonological properties are a factor in class assignment?](https://github.com/grambank/Grambank/wiki/GB192)
 * GB193 [What is the order of adnominal property word and noun?](https://github.com/grambank/Grambank/wiki/GB193)
 * GB196 [Is there a masculine/feminine distinction in 2nd person independent pronouns?](https://github.com/grambank/Grambank/wiki/GB196)
 * GB197 [Is there a masculine/feminine distinction in 1st person independent pronouns?](https://github.com/grambank/Grambank/wiki/GB197)
