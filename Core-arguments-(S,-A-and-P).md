@@ -13,7 +13,7 @@ This definition of *core argument* and each type of core argument is relevant fo
 * GB095 [Are variations in marking strategies of core participants based on TAM distinctions?](https://github.com/grambank/Grambank/wiki/GB095)
 * GB096 [Are variations in marking strategies of core participants based on verb classes?](https://github.com/grambank/Grambank/wiki/GB096)
 * GB098 [Are variations in marking strategies of core participants based on person distinctions?](https://github.com/grambank/Grambank/wiki/GB098)
-* GB099 [Can verb stems alter according to the person of a core participant?](https://github.com/grambank/Grambank/wiki/GB099)
+* GB099 [Is there verb suppletion for participant person?](https://github.com/grambank/Grambank/wiki/GB099)
 * GB401 [Is there a class of patient-labile verbs?](https://github.com/grambank/Grambank/wiki/GB401)
 * GB408 [Is there any accusative alignment of flagging?](https://github.com/grambank/Grambank/wiki/GB408)
 * GB409 [Is there any ergative alignment of flagging?](https://github.com/grambank/Grambank/wiki/GB409)
