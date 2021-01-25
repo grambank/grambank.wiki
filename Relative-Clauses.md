@@ -16,9 +16,9 @@ The entire relative clause comes (immediately) before the head nominal as in ***
 
 The head nominal occurs inside the relative clause as in ***A green hat the woman has** is tall*.
 
-* [GB331: Are there adjoined relative clauses?](https://github.com/grambank/Grambank/wiki/GB331)
+* [GB331: Are there non-adjacent relative clauses?](https://github.com/grambank/Grambank/wiki/GB331)
 
-The last option is that the relative clause is not adjacent to the head nominal as in *the woman is tall **who has a green hat***, then it is adjoined.
+The last option is that the relative clause is not adjacent to the head nominal as in *the woman is tall **who has a green hat***, then it is non-adjacent.
 
 **B:** Suppose now that a language requires a overt 'copy' pronoun in the main clause:
 
