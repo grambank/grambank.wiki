@@ -103,7 +103,7 @@ Active in the Grambank feature set:
 * GB158 [Are verbs reduplicated?](https://github.com/grambank/Grambank/wiki/GB158)
 * GB159 [Are nouns reduplicated?](https://github.com/grambank/Grambank/wiki/GB159)
 * GB160 [Are elements apart from verbs or nouns reduplicated?](https://github.com/grambank/Grambank/wiki/GB160)
-* GB165 [Is there productive morphological trial marking on nouns?](https://github.com/grambank/Grambank/wiki/GB165)
+* GB165 [Is there a productive morphological trial marker on nouns?](https://github.com/grambank/Grambank/wiki/GB165)
 * GB166 [Is there productive morphological paucal marking on nouns?](https://github.com/grambank/Grambank/wiki/GB166)
 * GB167 [Is there a logophoric pronoun?](https://github.com/grambank/Grambank/wiki/GB167)
 * GB170 [Can an adnominal property word agree with the noun in gender/noun class?](https://github.com/grambank/Grambank/wiki/GB170)
