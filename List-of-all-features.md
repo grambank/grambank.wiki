@@ -59,7 +59,7 @@ Active in the Grambank feature set:
 * GB099 [Is there verb suppletion for participant person?](https://github.com/grambank/Grambank/wiki/GB099)
 * GB103 [Can a verb have a benefactive marker (applicative marker or index)?](https://github.com/grambank/Grambank/wiki/GB103)
 * GB104 [Can a verb have an instrumental marker (applicative marker or index)?](https://github.com/grambank/Grambank/wiki/GB104)
-* GB105 [Can the recipient in a ditransitive construction be marked like the monotransitive patient?](https://github.com/grambank/Grambank/wiki/GB105)
+* GB105 [Can the recipient in a ditransitive construction be marked like the transitive patient?](https://github.com/grambank/Grambank/wiki/GB105)
 * GB107 [Can standard negation be marked by an affix, clitic or modification of the verb?](https://github.com/grambank/Grambank/wiki/GB107)
 * GB108 [Is there directional or locative morphological marking on verbs?](https://github.com/grambank/Grambank/wiki/GB108)
 * GB109 [Is there verb suppletion for participant number?](https://github.com/grambank/Grambank/wiki/GB109)
