@@ -162,7 +162,7 @@ Active in the Grambank feature set:
 * GB318 [Is plural number regularly marked in the noun phrase by a phonologically free element?](https://github.com/grambank/Grambank/wiki/GB318)
 * GB319 [Is trial number regularly marked in the noun phrase by a phonologically free element?](https://github.com/grambank/Grambank/wiki/GB319)
 * GB320 [Is paucal number regularly marked in the noun phrase by a phonologically free element?](https://github.com/grambank/Grambank/wiki/GB320)
-* GB321 [Is there a large class of nouns whose gender/noun class is not phonologically or semantically predictable?](https://github.com/grambank/Grambank/wiki/GB321)
+* GB321 [Is there a large class of nouns whose noun class/gender is not phonologically or semantically predictable?](https://github.com/grambank/Grambank/wiki/GB321)
 * GB322 [Is there grammatical marking of direct evidence (perceived with the senses)?](https://github.com/grambank/Grambank/wiki/GB322)
 * GB323 [Is there grammatical marking of indirect evidence (hearsay, inference, etc.)?](https://github.com/grambank/Grambank/wiki/GB323)
 * GB324 [Is there an interrogative verb for content interrogatives (who?, what?, etc.)?](https://github.com/grambank/Grambank/wiki/GB324)
