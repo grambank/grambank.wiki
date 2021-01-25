@@ -172,7 +172,7 @@ Active in the Grambank feature set:
 * GB328 [Can the relative clause precede the noun?](https://github.com/grambank/Grambank/wiki/GB328)
 * GB329 [Are there internally-headed relative clauses?](https://github.com/grambank/Grambank/wiki/GB329)
 * GB330 [Are there correlative relative clauses?](https://github.com/grambank/Grambank/wiki/GB330)
-* GB331 [Are there adjoined relative clauses?](https://github.com/grambank/Grambank/wiki/GB331)
+* GB331 [Are there non-adjacent relative clauses?](https://github.com/grambank/Grambank/wiki/GB331)
 * GB333 [Is there a decimal numeral system?](https://github.com/grambank/Grambank/wiki/GB333)
 * GB334 [Is there synchronic evidence for any element of a quinary numeral system?](https://github.com/grambank/Grambank/wiki/GB334)
 * GB335 [Is there synchronic evidence for any element of a vigesimal numeral system?](https://github.com/grambank/Grambank/wiki/GB335)
