@@ -1,6 +1,6 @@
 ## Logical dependencies in Grambank
 
-A logical dependency is a situation where the presence of on phenomenon necessarily predicts the presence of another. For example, we could define two features (a) and (b), where (a) encodes the presence of a noun class system (1 means that it is present; 0 means that it is absent), and (b) encodes whether there is a noun class for plants (1 means that there is; 0 means that there isn't). If (a) is coded 0, then (b) is also necessarily coded 0: if there is no noun class system, there logically cannot be a noun class for plants. 
+A logical dependency is a situation where the presence of on phenomenon necessarily predicts the presence of another. For example, we could define two features (a) and (b), where (a) encodes the presence of a noun class system (1 means that it is present; 0 means that it is absent), and (b) encodes whether there is a noun class for plants (1 means that such a feature exists; 0 means that it does not exist). If (a) is coded 0, then (b) is also necessarily coded 0: if there is no noun class system, there logically cannot be a noun class for plants. 
 
 Logical dependencies limit the types of statistical analyses that can be applied to a dataset. For this reason, we try to avoid logical dependencies in Grambank. The Grambank questionnaire has inherited features from [a number of earlier questionnaires](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire). Some of these questionnaires included logically dependent features. From a set of over 400 features from these other surveys, we selected only logically independent features. Adding a number of new questions, we arrived at a smaller number of 195 features.
 
@@ -15,9 +15,9 @@ In practice, a 'yes' for either GB022 and/or GB023 necessarily results in a 'yes
 
 ## Logical dependencies between Grambank and other databases
 
-At various stages in the project, we have tried to map out logical dependencies between Grambank features, features in the [databases that precede Grambank](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire), and other cross-linguistic databases. An overview of these mappings can be found [here](https://github.com/glottobank/Dependencies-and-mappings-in-cross-linguistic-databases-of-structural-features).
+At various stages in the project, we have tried to map logical dependencies between Grambank features, features in the [databases that precede Grambank](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire), and other cross-linguistic databases. An overview of these mappings can be found [here](https://github.com/glottobank/Dependencies-and-mappings-in-cross-linguistic-databases-of-structural-features).
 
-To note down the dependencies, we used a system of parenthesis and logical symbols. Each feature is represented by its feature ID followed by colons and the values that trigger the dependency. Here are the other symbols used.
+To formalize the dependencies, we used a system of parentheses and logical symbols. Each feature is represented by its feature ID followed by colons and the values that trigger the dependency. The following other symbols were used:
 
 * () = bracketing information
 * and = and (all feature values need to be met)
@@ -29,7 +29,7 @@ The following example can be read like this: 'if there is a value 0 in feature 8
 
 (83:0 and 84:0) -> 85:0
 
-Each dependency statement is directed, meaning that from the example above we _cannot_ assume that the following is true 85:0 -> (83:0 and 84:0).
+Each dependency statement is directed, meaning that from the example above we _cannot_ assume that the following is also true 85:0 -> (83:0 and 84:0).
 
 Furthermore, the *value* of each feature needs to be specified. From the example above we _cannot_ assume that the following is true: (83:1 and 84:1) -> 85:1
 
@@ -39,7 +39,7 @@ When mapping to other datasets, the feature ID also includes the necessary abbre
 
 [ARGEX5-1:1](http://sails.clld.org/parameters/ARGEX5-1#5/1.746/289.565) -> [GB070:1](http://grambank.clld.org/parameters/GB070)
 
-There are also more complex relationships, for example a, a combination of values in four different features could predict the value of a fifth feature:
+There are also more complex relationships. For example a, a combination of values in four different features could predict the value of a fifth feature:
 
 (GB030:1 and GB050:0 and GB197:0 and GB196:0) -> GB055:1
 
@@ -48,7 +48,7 @@ When writing more than one dependency relationship, we separate them with commas
 45:0 -> (205:na and 206:na), (205:1 or 206:1) -> 45:1
 
 When writing down dependencies, it is important:
-* to specify both directions if they're both logically relevant, i.e XX001:1 ->XX002:1 and XX002:1 -> XX001:1
+* to specify both directions if they're both logically relevant, i.e. XX001:1 ->XX002:1 and XX002:1 -> XX001:1
 * to specify all values of a feature that are dependent, i.e. both  XX001:1 ->XX002:1 and  XX001:0 ->XX002:0
 * to remember that 'or' is inclusive or ('and/or')
 * to remember that 'and' means that all conditions within the scope need to be met
