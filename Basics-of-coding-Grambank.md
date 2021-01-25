@@ -47,11 +47,11 @@ https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo2
 10. When encountering problems, contact node leaders and feature patrons, or post an issue in the GitHub repository. You can find more information about how to do this [here](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them).
 11. [Submit finished coding](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
 
-The source you are using should describe the language you are coding. You should not use inference from statements about the language family at large or about related languages.
-
-If we use inference in this manner we distort the data by introducing similarity where it may not be warranted.
+The source you are using should describe the language you are coding. You should not use inference from statements about the language family at large or about related languages. If we use inference in this manner we distort the data by introducing similarity where it may not be warranted.
 
 All datapoints must have a reference, including question marks.
+
+Once you've submitted the sheet you can indicate this in the to do list in the appropriate column. This isn't strictly necessary though, as we already know it's submitted through the PR and the to do list is culled via a script. Assigning of languages in the to do list is mainly done so that we don't accidentally work on the same languages and so that the languages that are prioritised are done first.
 
 **See also**
 
