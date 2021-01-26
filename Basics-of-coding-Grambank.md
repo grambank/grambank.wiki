@@ -16,7 +16,7 @@ For each language, three columns can be filled out: Value, Source, and Comment. 
 
 | feature number| feature question  | Value  | Source | Comment|
 | -------------| -----|-----|-----|-----|
-| GB071    | Are there morphological cases for pronominal core arguments (i.e. S/A/P)? | 1  | Dickinson 2002: 227-228 | By means of enclitics. |
+| GB071    | Are there morphological cases for phonologically independent personal pronominal core arguments (i.e. S/A/P)? | 1  | Dickinson 2002: 227-228 | By means of enclitics. |
 
 The source column can only be filled in with values that are valid for the feature. For binary features, that means only **0**, **1** or **?**. For the multistate features, **2**, **3** and **4** are also possible. Only one value is allowed. '1?', for example, is not a valid code.
 
