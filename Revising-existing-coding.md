@@ -1,11 +1,11 @@
-We sometimes need to revise existing data. Revisions are intended to correct errors from older coding, some of it automatically detected and some of it detected by coders, patrons or experts. Data for some languages is imported from other datasets which do not cover all domains of grammar that Grambank covers. In those cases, we complete the questionnaire after the data has been imported ("up-coding"). In this article, we explain how to correct errors and how to add coding to incomplete sheets.
+We sometimes need to revise existing data. Revisions are intended to correct errors from older coding, some of which are automatically detected and some of which are detected by coders, patrons or experts. Data for some languages is imported from other datasets which do not cover every domain of grammar that Grambank covers. In those cases, we complete the questionnaire after the data has been imported. We call this process 'up-coding'. In this article, we explain how to correct errors and how to add coding to incomplete sheets.
 
-For both changing of existing datapoints and addition of datapoints it is necessary to work of the most recent version of the file and to add your coder initials to the "Contributed_Datapoints" column. This includes all kinds of changes, including improving the referencing of the source. In cases where the value is changed, it is necessary that the comment is also updated. This is particularly important for imported datapoints.
+When updating existing datapoints or adding new data it is necessary to work with the most recent version of the file and to add your coder initials to the "Contributed_Datapoints" column. This applies to all kinds of changes, including improving the way the source is referenced. In cases where the feature value is changed, it is also necessary to update the comment field. This is particularly important when correcting imported datapoints.
 
-## Working of most recent sheet
-It is essentially that when you make changes to the coding you work of the most recent version of the coding available, i.e. the file in the master branch. Otherwise the file can get out of sync and errors can creep back in.
+## Working with the most recent sheet
+It is essentially that when you make changes to the coding you work with the most recent version of the coding sheet in the master branch. Otherwise the file can get out of sync and errors can creep back in.
 
-You can use the web browser interface entirely for this process, or the desktop client or command line. Here we will go through the necessary steps for using the web browser and desktop client.
+You can use the web browser interface, the desktop client or the command line for this. In the remainder of this article we go through the necessary steps for using the web browser and desktop client.
 
 ### Web browser
 When using the web browser, you will find the most recent version of the file by constructing a URL, or you can click your way to the file in the interface (or search by using "Go to file"). The URL path has these elements:
