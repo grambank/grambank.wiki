@@ -81,7 +81,7 @@ If you have not already cloned the Grambank repository, under the "File" menu, c
 
 1) In the top menu in the GitHub desktop app, click "Branch" menu and select "New branch". Name the branch with your Github username and a short representative title. Make sure that the "Current branch" tab in the interface lists your new branch.
 
-2) Move or copy the coding sheet to the folder called "original sheets" in the cloned repository on your machine. If you made changes to an existing sheet, save it in the "original sheets" folder.
+2) Move or copy the coding sheet to the folder called "original sheets" in the cloned repository on your machine. If you are making changes to an existing sheet, edit that file in the "original sheets" folder.
 
 3) Go back to GitHub desktop. The app will automatically detect any changes that were made to the local clone. Check whether the changes that are listed for the Grambank repos are indeed the changes you made in the sheets that you want to submit.
 
