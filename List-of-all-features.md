@@ -35,7 +35,7 @@ Active in the Grambank feature set:
 * GB068 [Do core adjectives (defined semantically as property concepts such as value, shape, age, dimension) act like verbs in predicative position?](https://github.com/grambank/Grambank/wiki/GB068)
 * GB069 [Do core adjectives (defined semantically as property concepts; value, shape, age, dimension) used attributively require the same morphological treatment as verbs?](https://github.com/grambank/Grambank/wiki/GB069)
 * GB070 [Are there morphological cases for non-pronominal core arguments (i.e. S/A/P)?](https://github.com/grambank/Grambank/wiki/GB070)
-* GB071 [Are there morphological cases for pronominal core arguments (i.e. S/A/P)?](https://github.com/grambank/Grambank/wiki/GB071)
+* GB071 [Are there morphological cases for phonologically independent personal pronominal core arguments (i.e. S/A/P)?](https://github.com/grambank/Grambank/wiki/GB071)
 * GB072 [Are there morphological cases for oblique non-pronominal NPs (i.e. not S/A/P)?](https://github.com/grambank/Grambank/wiki/GB072)
 * GB073 [Are there morphological cases for independent oblique personal pronouns (i.e. not S/A/P)?](https://github.com/grambank/Grambank/wiki/GB073)
 * GB074 [Are there prepositions?](https://github.com/grambank/Grambank/wiki/GB074)
