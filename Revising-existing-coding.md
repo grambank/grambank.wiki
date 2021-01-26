@@ -8,7 +8,7 @@ It is essentially that when you make changes to the coding you work of the most 
 You can use the web browser interface entirely for this process, or the desktop client or command line. Here we will go through the necessary steps for using the web browser and desktop client.
 
 ### Web browser
-When using the web browser, you will find the most recent version of the file by constructing a URL with these elements
+When using the web browser, you will find the most recent version of the file by constructing a URL, or you can click your way to the file in the interface (or search by using "Go to file"). The URL path has these elements:
 
 * https://github.com/glottobank/Grambank/blob/ (GitHub website, organisation (glottobank) and repos (Grambank))
 * master (master branch)
