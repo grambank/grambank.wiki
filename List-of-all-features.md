@@ -79,7 +79,7 @@ Active in the Grambank feature set:
 * GB124 [Is incorporation of nouns into verbs a productive intransitivizing process?](https://github.com/grambank/Grambank/wiki/GB124)
 * GB126 [Is there an existential verb?](https://github.com/grambank/Grambank/wiki/GB126)
 * GB127 [Are different posture verbs used obligatorily depending on an inanimate locatum's shape or position (e.g. 'to lie' vs. 'to stand')?](https://github.com/grambank/Grambank/wiki/GB127)
-* GB129 [Is there a notably small number, i.e. about 100 or less, of verb roots in the language?](https://github.com/grambank/Grambank/wiki/GB129)
+* GB129 [Is there a notably small number of verb roots in the language?](https://github.com/grambank/Grambank/wiki/GB129)
 * GB130 [What is the pragmatically unmarked order of S and V in intransitive clauses?](https://github.com/grambank/Grambank/wiki/GB130)
 * GB131 [Is a pragmatically unmarked constituent order verb-initial for transitive clauses?](https://github.com/grambank/Grambank/wiki/GB131)
 * GB132 [Is a pragmatically unmarked constituent order verb-medial for transitive clauses?](https://github.com/grambank/Grambank/wiki/GB132)
