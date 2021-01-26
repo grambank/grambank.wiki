@@ -18,7 +18,7 @@ The project is led by Harald Hammarström, Simon Greenhill, Russell Gray, Hedvig
 |Uppsala (inactive)|Uppsala, Sweden|Dept of Linguistics & Philology, Uppsala Univeristy|Harald Hammarström|Giada Falcone, Katerina Koti, Richard Kowali and Nora Lindvall|
 |Kiel|Kiel, Germany| Institute for Scandinavian Studies, Frisian and General Linguistics Department of General Linguistics Christian-Albrechts-Universität zu Kiel| Alena Witzlack-Makarevich & Tobias Weber|Nancy Bakker, Anina Bolls, Hans-Philipp Göbel, Leonard Heer, Nataliia Hübler, Jessica Ivani, Marilen Johns, Erika Just, Carolina Kipf, Janina Klingenberg, Nikita König, Mandy Lorenzen, Johanna Nickel, Cheryl Akinyi Oluoch, Jana Peter, Stephanie Petit, Sören Pieper, Linda Raabe, Eloisa Ruppert, Jill Sammet, Judith Voss, Jana Winkler and Tim Witte|
 |Leipzig|Leipzig, Germany|DLCE, MPI-EVA|Hedvig Skirgård|Daniel Auer, Sinoël Dohlen, Sinoël Dohlen, Victoria Gruner, Roberto Herrera, Michael Müller, Janis Reimringer, Kim Salmon and Jingting Ye|
-|Colorado|Colorado, Boulder||Hannah Haynie| Elizabeth Goodrich|
+|Colorado|Colorado, Boulder|Department of Linguistics, University of Colorado Boulder|Hannah Haynie| Elizabeth Goodrich|
 
 
 
