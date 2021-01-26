@@ -3,7 +3,7 @@ For the purpose of Grambank, we define *core arguments* as those arguments funct
 This definition of *core argument* and each type of core argument is relevant for the following Grambank features:
 
 * GB070 [Are there morphological cases for non-pronominal core arguments (i.e. S/A/P)?](https://github.com/grambank/Grambank/wiki/GB070)
-* GB071 [Are there morphological cases for pronominal core arguments (i.e. S/A/P)?](https://github.com/grambank/Grambank/wiki/GB071)
+* GB071 [Are there morphological cases for phonologically independent personal pronominal core arguments (i.e. S/A/P)?](https://github.com/grambank/Grambank/wiki/GB071)
 * GB089 [Can the S argument be indexed by a suffix/enclitic on the verb in the simple main clause?](https://github.com/grambank/Grambank/wiki/GB089)
 * GB090 [Can the S argument be indexed by a prefix/proclitic on the verb in the simple main clause?](https://github.com/grambank/Grambank/wiki/GB090)
 * GB091 [Can the A argument be indexed by a suffix/enclitic on the verb in the simple main clause?](https://github.com/grambank/Grambank/wiki/GB091)
