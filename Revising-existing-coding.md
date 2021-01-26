@@ -1,6 +1,29 @@
 We sometimes need to revise existing data. Revisions are intended to correct errors from older coding, some of it automatically detected and some of it detected by coders, patrons or experts. Data for some languages is imported from other datasets which do not cover all domains of grammar that Grambank covers. In those cases, we complete the questionnaire after the data has been imported ("up-coding"). In this article, we explain how to correct errors and how to add coding to incomplete sheets.
 
-For both changing of existing datapoints and addition of datapoints it is necessary to also add your coder initials to the "Contributed_Datapoints" column. This includes all kinds of changes, including improving the referencing of the source. In cases where the value is changed, it is necessary that the comment is also updated.
+For both changing of existing datapoints and addition of datapoints it is necessary to work of the most recent version of the file and to add your coder initials to the "Contributed_Datapoints" column. This includes all kinds of changes, including improving the referencing of the source. In cases where the value is changed, it is necessary that the comment is also updated. This is particularly important for imported datapoints.
+
+## Working of most recent sheet
+It is essentially that when you make changes to the coding you work of the most recent version of the coding available, i.e. the file in the master branch. Otherwise the file can get out of sync and errors can creep back in.
+
+You can use the web browser interface entirely for this process, or the desktop client or command line. Here we will go through the necessary steps for using the web browser and desktop client.
+
+### Web browser
+When using the web browser, you will find the most recent version of the file by constructing a URL with these elements
+
+* https://github.com/glottobank/Grambank/blob/ (GitHub website, organisation (glottobank) and repos (Grambank))
+* master (master branch)
+* /original_sheets/ (folder)
+* [name of sheet] (file)
+
+For example, this URL leads to the most up to date version of RSC_samo1303: [https://github.com/glottobank/Grambank/blob/master/original_sheets/RSC_samo1303.tsv](https://github.com/glottobank/Grambank/blob/master/original_sheets/RSC_samo1303.tsv)
+
+Once there, you can either edit directly by choosing the little pencil symbol, or download the file in its raw format to your machine, open in LibreOffice, make the necessary changes and upload again. Editing directly in the web browser is fine for very small edits, but for larger edits you do want to open in a separate spreadsheet program.
+
+In order to download the sheet, press "Raw" and then within your web browser File > Save as.. and save the file as Page Source. Your web browser may want to add ".txt" to the file, please delete this. Now you have the most up to date version of the file on your machine, you can edit to your hearts content and use [the existing steps to upload this sheet to the repos using the web browser interface.](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)#using-the-github-web-browser-interface)
+
+### Desktop client
+Using the desktop client for revision is very similar to [using it for adding files](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)#using-the-github-desktop-app). The key steps are that you make sure you have synced recently before starting editing (pull Origin) and that you make changes to the relevant file on your machine. The rest of the process of creating branch, committing etc is [the same as for adding files]((https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)#using-the-github-desktop-app) 
+).
 
 ## Correcting errors
 These are the types of errors that we automatically detect:
