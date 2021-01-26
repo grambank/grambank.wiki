@@ -37,7 +37,7 @@ Active in the Grambank feature set:
 * GB070 [Are there morphological cases for non-pronominal core arguments (i.e. S/A/P)?](https://github.com/grambank/Grambank/wiki/GB070)
 * GB071 [Are there morphological cases for phonologically independent personal pronominal core arguments (i.e. S/A/P)?](https://github.com/grambank/Grambank/wiki/GB071)
 * GB072 [Are there morphological cases for oblique non-pronominal NPs (i.e. not S/A/P)?](https://github.com/grambank/Grambank/wiki/GB072)
-* GB073 [Are there morphological cases for independent oblique personal pronouns (i.e. not S/A/P)?](https://github.com/grambank/Grambank/wiki/GB073)
+* GB073 [Are there morphological cases for phonologically independent oblique personal pronouns (i.e. not S/A/P)?](https://github.com/grambank/Grambank/wiki/GB073)
 * GB074 [Are there prepositions?](https://github.com/grambank/Grambank/wiki/GB074)
 * GB075 [Are there postpositions?](https://github.com/grambank/Grambank/wiki/GB075)
 * GB079 [Do verbs have prefixes/proclitics, other than those that ONLY mark A, S or O (do include portmanteau: A & S + TAM)?](https://github.com/grambank/Grambank/wiki/GB079)
