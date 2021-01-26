@@ -2,7 +2,7 @@ Indexing (also sometimes 'indexation') concerns [phonologically bound](https://g
 
 For a marker to be considered an index, it does not matter whether it can or cannot co-occur with nominals that have the same role and reference in the clause. In some grammar writing traditions, if a marker on the verb cannot co-occur with an overt coreferential noun phrase in the same clause, the respective marker on the verb is not considered to be an agreement marker, and might be called a pronoun or a pronominal. For the purposes of this questionnaire, this distinction does not matter: any person-number-etc. marking on the verb – no matter whether it underlies some co-occurrence restrictions and no matter how it is called in the grammar – is a case of indexing.
 
-Pronouns, on the other hand, are defined here as person forms that constitute phonologically independent words. If information about the phonological status of some person form cannot be found, orthography can be used as a proxy: person forms written as separate words can be considered pronouns. Again, note that some descriptions also use the term 'pronoun' for phonologically bound person forms, which are considered indexes here.
+Pronouns, on the other hand, are defined here as person forms that constitute [phonologically independent](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence) words. If information about the phonological status of some person form cannot be found, orthography can be used as a proxy: person forms written as separate words can be considered pronouns. Again, note that some descriptions also use the term 'pronoun' for phonologically bound person forms, which are considered indexes here.
 
 ## References
 
