@@ -11,12 +11,19 @@ The project is led by Harald Hammarström, Simon Greenhill, Russell Gray, Hedvig
 
 | Node | City | Institution | Leaders | Members| 
 | ---- |  ---- |----------- |  ----------- |  ----------- |  
+|Nijmegen (inactive)| Nijmegen, NL|MPI-Nijmegen|Harald Hammarström |Hedvig Skirgård, Hilário de Sousa, Hugo de Vos, Jakob Lesage, Jesse Peacock and Suzanne van der Meer|
+|Worldwide|||Harald Hammarström| Robert Borges, Luise Dorenbusch and Tessa Yuditha| 
 |SOAS  |London, UK| SOAS| Jay Latarche and Jeremy Collins |Karolin Abbas, Giulia Barbos, India Castro, Ella Dorn, Hannah Gibson, Jemima Goodall, Samuel Griggs, Andrew Harvey, Rebekah Hayes, Biu Huntington-Rainey, Aarifah Khoodoruth, Jay Latarche, Tânia Martins, Celia Mata German, India Pearey, Amna Raja, Sydney Rey, Julia Rizaew, Frederick Schmidt and Maisie Yong| 
 |ANU (inactive)|Canberra, Australia|ARC CoEDL & ANU|Hedvig Skirgård|Yustinus Ghanggo Ate, Eri Kashima, Saliha Muradoglu, Naomi Peck, Daniel Prestipino, Rhiannon Schembri, Henry Wu and Stephanie Yam|
 |Uppsala (inactive)|Uppsala, Sweden|Dept of Linguistics & Philology, Uppsala Univeristy|Harald Hammarström|Giada Falcone, Katerina Koti, Richard Kowali and Nora Lindvall|
 |Kiel|Kiel, Germany| Institute for Scandinavian Studies, Frisian and General Linguistics Department of General Linguistics Christian-Albrechts-Universität zu Kiel| Alena Witzlack-Makarevich & Tobias Weber|Nancy Bakker, Anina Bolls, Hans-Philipp Göbel, Leonard Heer, Nataliia Hübler, Jessica Ivani, Marilen Johns, Erika Just, Carolina Kipf, Janina Klingenberg, Nikita König, Mandy Lorenzen, Johanna Nickel, Cheryl Akinyi Oluoch, Jana Peter, Stephanie Petit, Sören Pieper, Linda Raabe, Eloisa Ruppert, Jill Sammet, Judith Voss, Jana Winkler and Tim Witte|
 |Leipzig|Leipzig, Germany|DLCE, MPI-EVA|Hedvig Skirgård|Daniel Auer, Sinoël Dohlen, Sinoël Dohlen, Victoria Gruner, Roberto Herrera, Michael Müller, Janis Reimringer, Kim Salmon and Jingting Ye|
 |Colorado|Colorado, Boulder||Hannah Haynie| Elizabeth Goodrich|
+
+
+
+
+
 
 ## Acknowledgements of contributions from scholars not employed as coders within the project
 
