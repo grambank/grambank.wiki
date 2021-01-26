@@ -1,4 +1,4 @@
-This is a wiki for the Grambank part of the Glottobank Project. It is used to store documentation of features, coding methodology, terminology and other information for coders and users.
+This is the Grambank wiki. It is used to store documentation of features, coding methodology, terminology and other information for coders and users.
 
 The wiki contains the following types of documentation:
 
@@ -7,7 +7,6 @@ The wiki contains the following types of documentation:
 3. Notes on the linguistic terminology and comparative concepts we adopt
 4. [Wiki articles about the individual Grambank features](https://github.com/grambank/grambank/wiki/List-of-all-features)
 5. Practical information for coders and patrons
-6. Acknowledgments
 
 You can find [a list of all articles for each feature here](https://github.com/grambank/Grambank/wiki/List-of-all-features). If you are a coder looking for a new language to code, there is a priority list of [languages to code](https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit#gid=0) and [languages that need updating and revision](https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit#gid=850227498).
 
@@ -82,8 +81,6 @@ You can search the individual articles alphabetically using the sidebar and by u
     5.7 [Encountering and solving coding problems](https://github.com/grambank/grambank/wiki/Encountering-coding-problems-and-solving-them)
 
     5.8 [FAQ (coders)](https://github.com/grambank/grambank/wiki/FAQ-(coders))
-
-6. [Acknowledgements](https://github.com/grambank/grambank/wiki/Acknowledgments)
 
 # Contributors
 
