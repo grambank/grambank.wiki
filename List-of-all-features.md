@@ -117,7 +117,7 @@ Active in the Grambank feature set:
 * GB188 [Is there any productive augmentative marking on the noun (exclude marking by system of nominal classification only)?](https://github.com/grambank/Grambank/wiki/GB188)
 * GB192 [Is there a noun class/gender system where a noun's phonological properties are a factor in class assignment?](https://github.com/grambank/Grambank/wiki/GB192)
 * GB193 [What is the order of adnominal property word and noun?](https://github.com/grambank/Grambank/wiki/GB193)
-* GB196 [Is there a masculine/feminine distinction in 2nd person independent pronouns?](https://github.com/grambank/Grambank/wiki/GB196)
+* GB196 [Is there a masculine/feminine distinction in 2nd person phonologically independent pronouns?](https://github.com/grambank/Grambank/wiki/GB196)
 * GB197 [Is there a masculine/feminine distinction in 1st person independent pronouns?](https://github.com/grambank/Grambank/wiki/GB197)
 * GB198 [Can an adnominal numeral agree with the noun in gender/noun class?](https://github.com/grambank/Grambank/wiki/GB198)
 * GB203 [What is the order of the adnominal collective universal quantifier ('all') and the noun?](https://github.com/grambank/Grambank/wiki/GB203)
