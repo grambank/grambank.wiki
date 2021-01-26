@@ -96,7 +96,7 @@ Active in the Grambank feature set:
 * GB148 [Is there a morphological antipassive marked on the lexical verb?](https://github.com/grambank/Grambank/wiki/GB148)
 * GB149 [Is there a morphologically marked inverse on verbs?](https://github.com/grambank/Grambank/wiki/GB149)
 * GB150 [Is there clause chaining?](https://github.com/grambank/Grambank/wiki/GB150)
-* GB151 [Is there an overt verb marker dedicated to signalling coreference or noncoreference between the subject of one clause and an argument of an adjacent clause ('switch reference')?](https://github.com/grambank/Grambank/wiki/GB151)
+* GB151 [Is there an overt verb marker dedicated to signaling coreference or noncoreference between the subject of one clause and an argument of an adjacent clause ('switch reference')?](https://github.com/grambank/Grambank/wiki/GB151)
 * GB152 [Is there a morphologically marked distinction between simultaneous and sequential clauses?](https://github.com/grambank/Grambank/wiki/GB152)
 * GB155 [Are causatives formed by affixes or clitics on verbs?](https://github.com/grambank/Grambank/wiki/GB155)
 * GB156 [Is there a causative construction involving an element that is unmistakably grammaticalized from a verb for 'to say'?](https://github.com/grambank/Grambank/wiki/GB156)
