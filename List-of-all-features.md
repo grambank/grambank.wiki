@@ -26,7 +26,7 @@ Active in the Grambank feature set:
 * GB049 [Is there a productive morphological pattern for deriving an object noun from a verb?](https://github.com/grambank/Grambank/wiki/GB049)
 * GB051 [Is there a noun class/gender system where masculine and feminine categories are a factor in class assignment?](https://github.com/grambank/Grambank/wiki/GB051)
 * GB052 [Is there a noun class/gender system where shape is a factor in class assignment?](https://github.com/grambank/Grambank/wiki/GB052)
-* GB053 [Is there a gender/noun class system where animacy is a factor in class assignment?](https://github.com/grambank/Grambank/wiki/GB053)
+* GB053 [Is there a noun class/gender system where animacy is a factor in class assignment?](https://github.com/grambank/Grambank/wiki/GB053)
 * GB054 [Is there a gender/noun class system where plant status is a factor in class assignment?](https://github.com/grambank/Grambank/wiki/GB054)
 * GB057 [Are there numeral classifiers?](https://github.com/grambank/Grambank/wiki/GB057)
 * GB058 [Are there possessive classifiers?](https://github.com/grambank/Grambank/wiki/GB058)
