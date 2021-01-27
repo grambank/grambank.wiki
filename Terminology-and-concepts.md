@@ -1,4 +1,4 @@
-Linguistic terminology can be a thorny issue. One person's serial verb construction is another person's verbal compound, and one person's adjective is another person's verb. Grambank has its own set of comparative concepts that are sometimes different from other conventions and established traditions. In the wiki article for each feature, we specify each comparative concept and we give examples to illustrate what each feature intends to capture.
+Linguistic terminology can be a thorny issue. One person's serial verb construction is another person's verbal compound, and one person's adjective is another person's verb. Grambank has its own set of comparative concepts (Haspelmath 2010) that are sometimes different from other conventions and established traditions. In the wiki article for each feature, we specify each comparative concept and we give examples to illustrate what each feature intends to capture.
 
 Some frequently recurrent concepts have their own page. These are cross-referenced in the feature articles.
 
@@ -14,3 +14,7 @@ Some frequently recurrent concepts have their own page. These are cross-referenc
 * [Dedicated marking](https://github.com/grambank/grambank/wiki/Dedicatory)
 * [Obligatory marking](https://github.com/grambank/grambank/wiki/Obligatoriness)
 * [Productivity](https://github.com/grambank/grambank/wiki/Productivity)
+
+**References**
+
+Haspelmath, Martin. 2010. Comparative concepts and descriptive categories in crosslinguistic studies. *Language* 86(3). 663–687.
