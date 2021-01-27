@@ -39,7 +39,7 @@ We keep track of these automatically detectable errors in our [to do lists](http
 ## Coding up: completing incomplete sheets
 We have inherited datapoints from other projects. In many instances, several questions in the Grambank questionnaire are left unanswered either because the questions did not exist in the other project or because the question in the other database [could not be translated](https://github.com/grambank/grambank/wiki/Logical-dependencies-between-features) into a Grambank question. The languages for which we have incomplete data have to be coded up, that is, completed. The procedure for this is very similar to that of error correction, with the difference that this also involves new coding.
 
-If you revisit a datapoint, in addition to adding a datapoint, you wish to re-evaluate the existing coding, you should indicate this in the comment section by typing '[PROJECT] import, checked by GB coder manually and value confirmed/changed to X because Y'. Insert the project name in the [PROJECT] field, e.g. HG for the Hunter-Gatherer project. This way we can clearly tell apart which data points have been confirmed by a GB coder and which have not been revisited since the original import.
+If you re-evaluate existing coding, you should indicate this in the comment section by typing a comment relating to the specific situation ("no mention of gender, "pronouns do not mark masc/fem" etc). If there is an "autotranslated" comment present and you have investigated the issue on your own, you should remove the "autotranslated" part and replace it with a comment of your own about the specific matter at hand. 
  
 ## Practical matters
 
