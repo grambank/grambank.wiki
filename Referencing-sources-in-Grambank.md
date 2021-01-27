@@ -1,11 +1,11 @@
 ## Basics
 
-All data-points in Grambank need a source, which is placed in the 'source' column of the sheet. This includes data points containing 1, 2, 3, 4, 0 and ?. Sources for ? data-points are all the sources that were consulted. If in the future another sources is published, we should know whether it was considered for this feature or not.
+All data-points in Grambank need a source, which is placed in the "source" column of the sheet. This includes data points containing 1, 2, 3, 4, 0 and ?. Sources for ? data-points are all the sources that were consulted. If in the future another sources is published, we should know whether it was considered for this feature or not.
 
 Sources used in Grambank should be formatted as follows:
 
 ```
-Author (and Author and Author) YEAR:page(s)
+Author and Author and Author YEAR:page(s)
 ```
 
 For example:
@@ -54,7 +54,7 @@ If you used multiple pages or page ranges that are not continuous, separate them
 Lichtenberk 1979:81, 97
 ```
 
-It can happen that your coding is not based on a page or a page range, but on a document as a whole. This may be the case because you did not find evidence of a certain phenomenon throughout a book. In those cases, please use the phrase 'in passim' instead of page numbers. For exaple:
+It can happen that your coding is not based on a page or a page range, but on a document as a whole. This may be the case because you did not find evidence of a certain phenomenon throughout a book. In those cases, use the phrase 'in passim' instead of page numbers. For example:
 
 ```
 Lichtenberk 1979:in passim
