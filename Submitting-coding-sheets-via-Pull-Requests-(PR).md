@@ -1,14 +1,14 @@
 ## Introduction
 
-Coders and node leaders submit sheets to Grambank via Git pull requests (PR). The coding sheet is then automatically checked to make sure it does not contain any formatting or referencing errors. If there are any errors, the coder receives a message in the PR thread and is asked to make the appropriate changes or supply additional information. Once these changes are made in the PR, it is approved and the sheet is incorporated into the dataset.
+Coders and node leaders submit sheets to Grambank via Git pull requests (PR). The coding sheet is then automatically checked to make sure it does not contain any formatting or referencing errors. If there are any errors, the coder receives a message in the PR thread and is asked to make the appropriate changes or supply additional information. Once these changes are made in the PR, they are approved and the sheet is incorporated into the dataset.
 
 In this article, coders can find some information on this process. It briefly introduces GitHub, how to create a pull request (PR), which checks we run on submitted sheets, and how you can make requested edits in the PR thread.
 
-If they have any questions, coders can email grambank@shh.mpg.de. Robert, Hedvig and/or Simon will respond to your questions.
+If you have any questions, you can email grambank@shh.mpg.de. Robert, Hedvig or Simon will respond to your questions.
 
 ## GitHub and Git
 
-GitHub is a platform for collaborative software development. It provides hosting and an interface for projects using Git. Git is a version control system that allows collaborators to efficiently track changes made to a project. Git works with **repositories**, also called **repos**, which are storage spaces where projects live and where all its files as well as metadata on the changes to the project over time are stored. Some of the central functions of Git are the ability to make **branches** of a repository, to **commit changes** to a branch and to create **Pull Requests (PR)** to **merge** a branch with the **main** (the main branch used to be called the **master**, [a term that has now been abandoned by GitHub](https://www.bbc.com/news/technology-53050955)).
+GitHub is a platform for collaborative software development. It provides hosting and an interface for projects using Git. Git is a version control system that allows collaborators to efficiently track changes made to a project. Git works with **repositories**, also called **repos**, which are storage spaces where projects live and where all of its files as well as metadata on the changes to the project over time are stored. Some of the central functions of Git are the ability to make **branches** of a repository, to **commit changes** to a branch and to create **Pull Requests (PR)** to **merge** a branch with the **main** (the main branch used to be called the **master**, [a term that has now been abandoned by GitHub](https://www.bbc.com/news/technology-53050955)).
 
 Git users can make **branches** within a repository, which allows them to make changes to the files independently of other users. After they changed a file, they commit these changes to their own branch. Once a user is satisfied with the content of their branch, they can merge their branch with the main branch. This is what **Pull Requests** are about: they request that the changes made in the user's branch are pulled into the main branch. 
 
@@ -16,7 +16,7 @@ In Grambank's repository, the main branch is protected. Merges are not automatic
 
 Git, the version control system, is often used with the command line. **GitHub** provides additional functionalities, including the ability to discuss [issues](https://github.com/glottobank/Grambank/issues), to add a [wiki](https://github.com/grambank/grambank/wiki) to a project, and to use the web interface or the GitHub desktop app to carry out actions that are usually done with the command line.
 
-For Grambank coders, it is good to know that PR can be submitted to GitHub in 3 different ways:
+For Grambank coders, it is good to know that PRs can be submitted to GitHub in 3 different ways:
 
 * Through the GitHub web browser interface
 * Through the GitHub desktop app
@@ -43,7 +43,7 @@ Before submitting a sheet, coders should make sure that
 * If there is more than one main coder, the acronyms should be separated with dashes. For example, "CB-PE_acha1250.tsv" is coded by CB and PE. 
 * In revised sheets, coders do not add their acronym to the file name. They add a new column "Contributed_Datapoints" and add their acronym in that column to each feature they contributed to. See [this page](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for more on revisions.
 
-**Some notes on file extenions**
+**Some notes on file extensions**
 
 * Coders can use any spreadsheet editing program (Numbers, Excel, Google Spreadsheets, OpenOffice, etc). However, **we recommend using the Open Source program [Libreoffice](http://www.libreoffice.org)**. It is similar in layout and functions to Excel, but it is ore explicit when it comes to saving and reading in files. This reduces the chance that something goes wrong with character encoding.
 * See [this guide](http://en.excel-excel-excel.com/1112/) on how to save as tsv or csv-files in **Excel**. 
@@ -79,7 +79,7 @@ If you have not already downloaded the GitHub desktop app, you can download it [
 
 If you have not already cloned the Grambank repository, under the "File" menu, click "Clone repository". Under the GitHub.com tab, search for the repos called "glottobank/Grambank". Make sure the "Local path" points somewhere that makes sense to you on your computer. You will now have a folder on your computer called "grambank" that will have all the contents of the Grambank repository, similar to  what you see under [the "Code" tab](https://github.com/glottobank/Grambank) in the web browser interface.
 
-1) In the top menu in the GitHub desktop app, click "Branch" menu and select "New branch". Name the branch with your Github username and a short representative title. Make sure that the "Current branch" tab in the interface lists your new branch.
+1) In the top menu in the GitHub desktop app, click the "Branch" menu and select "New branch". Name the branch with your GitHub username and a short representative title. Make sure that the "Current branch" tab in the interface lists your new branch.
 
 2) Move or copy the coding sheet to the folder called "original sheets" in the cloned repository on your machine. If you are making changes to an existing sheet, edit that file in the "original sheets" folder.
 
@@ -93,11 +93,9 @@ If you have not already cloned the Grambank repository, under the "File" menu, c
 
 7) Select @xrotwang, @HedvigS and @SimonGreenhill as reviewers.
 
-8) Reviewers will merge and delete branch as appropriate. If everything is alright, the PR will be reviewed and merged without request for revisions. If there is comment, please answer back in the thread. 
+8) Click "Create pull request". This will create a PR with an associated thread.
 
-9) Click "Create pull request". This will create a PR with an associated thread.
-
-10) The reviewers will merge and delete branches as appropriate. If everything is alright, the PR will be reviewed and merged without requests for revisions. If there are comments or additional requests by the reviewers, they will comment in the thread. Revisions can then be made in the thread.
+9) The reviewers will merge and delete branches as appropriate. If everything is alright, the PR will be reviewed and merged without requests for revisions. If there are comments or additional requests by the reviewers, they will comment in the thread. Revisions can then be made in the thread.
 
 ## Using the command line
 
