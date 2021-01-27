@@ -10,7 +10,7 @@
 
 * Perhaps you feel more comfortable coding some parts of grammars and less comfortable with others. Sections on numerals, counting systems, demonstratives, pronouns, may be more straightforward and less daunting than sections on tense, aspect and modality, or complex constructions. **Starting with the easier parts may help you to get a short overview of the grammar and get you prepared for the more difficult parts.**
 
-* If you chose to code from multiple sources, you could code them independently, for example in different columns in an excel sheet, and afterwards compare them. If there are contradictions, they may or may not be resolvable. Sometimes they indicate dialectal variation, sometimes they are caused by wrong analyses in one of the grammars. In other cases they are caused by two sources describing two different languages instead of the same one. If a contradiction is not resolvable, the question should be answered with ?, and a comment should be provided in the appropriate section.
+* If you chose to code from **multiple sources**, you could **code them independently**, for example **in different columns in a LibreOffice sheet**, and afterwards compare them. If there are **contradictions**, they may or may not be resolvable. Sometimes they indicate dialectal variation, sometimes they are caused by wrong analyses in one of the grammars. In other cases they are caused by two sources describing two different languages instead of the same one. If a contradiction is not resolvable, the question should be answered with ?, and a comment should be provided in the appropriate section.
 
 **After coding**
 
