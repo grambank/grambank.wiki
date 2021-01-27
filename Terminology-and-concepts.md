@@ -7,7 +7,7 @@ Some frequently recurrent concepts have their own page. These are cross-referenc
 * [Affixes and clitics](https://github.com/grambank/grambank/wiki/Affixes-and-clitics)
 * [Particles](https://github.com/grambank/grambank/wiki/Particles)
 * [Agreement](https://github.com/grambank/grambank/wiki/Agreement)
-* [Indexing](https://github.com/grambank/grambank/wiki/Indexing)
+* [Indexing vs. pronouns](https://github.com/grambank/grambank/wiki/Indexing-vs.-pronouns)
 * [Core arguments (S, A and P)](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P))
 * [Noun classifiers and noun classes](https://github.com/grambank/grambank/wiki/Noun-classifiers-and-noun-classes)
 * [Relative clauses](https://github.com/grambank/grambank/wiki/Relative-Clauses)
