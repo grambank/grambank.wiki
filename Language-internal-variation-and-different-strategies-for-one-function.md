@@ -1,4 +1,4 @@
-Languages can have multiple strategies for encoding the same function. The Grambank questionnaire allows us to code for all of the strategies present in a language, not just the one that is deemed dominant.
+Languages can have multiple strategies for encoding the same function. In such cases, the Grambank questionnaire allows us to code for multiple strategies present in a language, not just the one that is deemed dominant.
 
 An example of this is the feature set on polar questions. Some languages may have different strategies for forming polar questions, 
 including changing the intonation of a clause, adding a clause-final interrogative particle, or changing the tone of the final syllable of a clause. Such languages are coded 1 for GB257, for GB263 and GB291, even if one of the strategies is the dominant pattern.
@@ -13,14 +13,14 @@ including changing the intonation of a clause, adding a clause-final interrogati
 * GB291 [Can polar interrogation be marked by tone?](https://github.com/grambank/Grambank/wiki/GB291)
 * GB297 [Can polar interrogation be indicated by a V-not-V construction?](https://github.com/grambank/Grambank/wiki/GB297)
 
-Similarly, some word order features are multi-valued and have the option to code that more than one word order is possible:
+Similarly, some word order features are multi-valued and give the option to code that more than one word order is possible:
 
 | Feature number | Feature name | Possible Values |
 | --- | --- | --- |
 | GB130 | What is the pragmatically unmarked order of S and V in intransitive clauses? | (1 = SV, 2 = VS, 3 = both) |
 | GB056 | What is the pragmatically unmarked order of adnominal possessor noun and possessed noun? | (1 = possessor-possessed, 2 = possessed-possessee, 3 = both)
 
-In some cases, one of the competing strategies is the result of recent borrowing. Where a strategy has been borrowed recently, and the borrowing process is unmistakable, we are only interested in the more archaic strategies. The recently borrowed strategies can be mentioned in the comments, but should not be coded. For the features on numeral systems, for example, any clearly borrowed numeral system should be ignored. This means that in Island Carib [Glottolog: isla1278], for instance, there is no evidence of a decimal numeral system (GB333) or a vigesimal numeral system (GB335): all numerals above 4 are expressed "by using the words of the French patois of the country" (Rat 1898: 300).
+In some cases, one of the competing strategies is the result of recent borrowing. Where a strategy has been borrowed recently, and the borrowing process is unmistakable, we are only interested in the more archaic strategies. The recently borrowed strategies should be mentioned in the comments, but should not be coded. For the features on numeral systems, for example, any clearly borrowed numeral system should be ignored. This means that in Island Carib [Glottolog: isla1278], for instance, there is no evidence of a decimal numeral system (GB333) or a vigesimal numeral system (GB335): all numerals above 4 are expressed "by using the words of the French patois of the country" (Rat 1898: 300).
 
 **References**
 
