@@ -8,7 +8,7 @@ Grambank contains 195 features, phrased as questions about the grammatical struc
 | GB024      | What is the order of numeral and noun in the NP? | numeral-noun, noun-numeral, both, unknown |
 | GB203      | What is the order of the adnominal collective universal quantifier ('all') and the noun? | quantifier-noun, noun-quantifier, both, no universal quantifier, unknown |
 
-For each language we fill in one value per feature. For binary questions the value **1** means 'yes' and the value **0** means 'no'. The possible values for each feature are referred to as the 'value set'. It is also possible to answer **?**, either (a) if there is information on the feature for a language, but it is unclear what the coding should be, or if (b) there is no information on the feature at all.
+For each language we fill in one value per feature. The possible values for each feature are referred to as the 'value set'. For binary questions the value **1** means 'yes' and the value **0** means 'no'. It is also possible to answer **?**, either (a) if there is information on the feature for a language, but it is unclear what the coding should be, or if (b) there is no information on the feature at all.
 
 Many of the questions have to do with the existence of a marker or construction with a specific function. In these cases a 0 indicates an absence. It can be difficult to clearly confirm an absence when reading linguistic descriptions. That a construction is not mentioned does not always mean that it does not exist. In other words, absence of evidence is not the same as evidence of absence. It could be that an author did not investigate a certain topic because it was not their priority at the time. Or it could be that a feature is so rare in a language that it only comes up in a considerable corpus of natural language data, which we do not have for many languages. Negative responses and uncertainty are treated in further detail [here](https://github.com/grambank/Grambank/wiki/Absence-of-evidence).
 
@@ -20,13 +20,13 @@ For each language, three columns can be filled out: Value, Source, and Comment. 
 
 The source column can only be filled in with values that are valid for the feature. For binary features, that means only **0**, **1** or **?**. For the multistate features, **2**, **3** and **4** are also possible. Only one value is allowed. '1?', for example, is not a valid code.
 
-The source column contains information on the source consulted, with page numbers. If there are no specific page numbers to refer to, for example because a feature is judged absent because it is not mentioned in a grammar, this is indicated with 'in passim'.
+The source column contains information on the source consulted, with page numbers. If there are no specific page numbers to refer to, for example because a feature is not mentioned in a grammar, this is indicated with 'in passim' instead of the page numbers.
 
 **Information for coders**
 
 When you use a source that is not already indexed in Glottolog, let the reviewer team know when you submit the sheet. If you are familiar with bibTeX, you can add an entry for the reference in [gb.bib](https://github.com/glottobank/Grambank/blob/master/gb.bib). If not, include a basic APA citation for the reference [when you submit the sheet](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)). You can read more about referencing [here](https://github.com/grambank/Grambank/wiki/Referencing-sources-in-Grambank).
 
-The Grambank feature set covers a wide range of topics, including argument marking (flagging and indexing, alignment and inverse marking), number, gender/noun classes, attributive and predicative possession, counting, TAME, negation, derivation and valency change, predication, interrogation, comparison, relativization, verb classification and word order. Each feature has a unique ID. These numbers identify the order in which features were added and are not ideal for using to sort by if you want to get a thematic order. If you want a a thematic order, please see the file with "Jakob's categories" in [this folder](https://github.com/grambank/Grambank/tree/master/For_coders).
+The Grambank feature set covers a wide range of topics, including argument marking (flagging and indexing, alignment and inverse marking), number, gender/noun classes, attributive and predicative possession, counting, TAME, negation, derivation and valency change, predication, interrogation, comparison, relativization, verb classification and word order. Each feature has a unique ID. These numbers identify the order in which features were added and are not ideal for using to sort by if you want to get a thematic order. If you prefer to code using a thematic order, see [this folder](https://github.com/grambank/grambank/blob/master/docs/feature_groupings/feature_grouping_for_coding.csv).
 
 If you have any further problems, please consult [this procedure](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them).
 
@@ -47,11 +47,11 @@ https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo2
 10. When encountering problems, contact node leaders and feature patrons, or post an issue in the GitHub repository. You can find more information about how to do this [here](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them).
 11. [Submit finished coding](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
 
-The source you are using should describe the language you are coding. You should not use inference from statements about the language family at large or about related languages. If we use inference in this manner we distort the data by introducing similarity where it may not be warranted.
+The source you are using should describe the language you are coding. You should not use inference from statements about the language family or about related languages. If we use inference in this manner we distort the data by introducing similarity where it may not be warranted.
 
 All datapoints must have a reference, including question marks.
 
-Once you've submitted the sheet you can indicate this in the to do list in the appropriate column. This isn't strictly necessary though, as we already know it's submitted through the PR and the to do list is culled via a script. Assigning of languages in the to do list is mainly done so that we don't accidentally work on the same languages and so that the languages that are prioritised are done first.
+Once you have submitted the sheet, you can indicate this in the to do list in the appropriate column. This isn't strictly necessary though, as we already know it's submitted through the PR and the to do list is culled via a script. Assigning of languages in the to do list is mainly done so that we don't accidentally work on the same languages and so that the languages that are prioritized are done first.
 
 **See also**
 
