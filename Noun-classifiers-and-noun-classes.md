@@ -107,7 +107,7 @@ his solution:
 'My proposed solution:
 – define a new notion of nomifier
 – say how gender markers and (some) classifiers are special types of nomifiers
-– the whole domain is called nomification (= “nominal classification”)'
+– the whole domain is called nomification (= "nominal classification")'
 
 and the radical sounding suggestion of an arbitrary cut-off point such as 20:
 'gender system =
