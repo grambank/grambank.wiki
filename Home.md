@@ -2,6 +2,7 @@ This is the Grambank wiki. It is used to store documentation of features, coding
 
 The wiki contains the following types of documentation:
 
+0. A list of glosses used in this wiki
 1. Background information about the questionnaire
 2. Notes on coding methodology
 3. Notes on the linguistic terminology and comparative concepts we adopt
@@ -13,6 +14,8 @@ You can find [a list of all articles for each feature here](https://github.com/g
 # Contents by theme
 
 You can search the individual articles alphabetically using the sidebar and by using the search bar on the right side of this page. Alternatively, the following list presents each article by theme. This list is preliminary. More articles will be added and some will be removed by the time the wiki is finished.
+
+0. [Glossing abbreviations used in this wiki](https://github.com/grambank/grambank/wiki/Glossing-abbreviations-used-in-this-wiki)
 
 1. Background information about the questionnaire  
 
