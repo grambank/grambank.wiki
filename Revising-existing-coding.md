@@ -1,5 +1,9 @@
 Sometimes, we need to revise existing data. Revisions come in two forms. Some revisions correct errors detected by coders, patrons, experts or automatic checks. Other revisions involve what we call 'up-coding', that is, adding data to incomplete sheets. These incomplete sheets could contain data that is imported from other datasets which do not cover every domain of grammar that Grambank covers, or they could be based on a previous version of the questionnaire. In this article, we explain how to correct errors and how to add coding to incomplete sheets.
 
+There are two things that are the most important:
+* work on the most recent version of the file
+* respond in the PR conversation as soon as possible. Don't leave us hanging if we have follow-up questions.
+
 ## What to revise
 
 ### Types of errors
@@ -43,10 +47,10 @@ When using the web browser, you will **find the most recent version of the file*
 
 For example, this URL leads to the most up to date version of RSC_samo1303: [https://github.com/glottobank/Grambank/blob/master/original_sheets/RSC_samo1303.tsv](https://github.com/glottobank/Grambank/blob/master/original_sheets/RSC_samo1303.tsv)
 
-You can edit the file directly in the web browser interface by clicking the pencil symbol. We do _not_ recommend this. It is easy to make a mistake with the alignment of tabs when viewing the file in the interface. If you do use the web browser interface, only use it for very small edits. In all other cases, 
+You can edit the file directly in the web browser interface by clicking the pencil symbol. We do _not_ recommend this (except for very small edits which you know **precisely** where they are). It is easy to make a mistake with the alignment of tabs when viewing the file in the interface. If you do use the web browser interface, only use it for very small edits. In all other cases, download the file, make changes and commit it. These are the steps:
 
 1) **download the file** by pressing "Raw" and then, in your web browser, navigating to "File > Save as..". 
-2) **Save the file** as a tsv file. 
+2) **Save the file** as a tsv file. Make sure you are saving "Page source" and remove ".txt" if it has been appended to the file name.
 3) **Make changes** to the file in LibreOffice.
 4) **Upload** the file to the "original_sheets" folder. 
 
@@ -56,3 +60,7 @@ When uploading the file, it may seem like you are adding a file. In fact, you ar
 
 ### Desktop client
 Using the desktop client for revision is **very similar to [using it to add new files](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)#using-the-github-desktop-app)**. Make sure you **regularly Fetch and Pull the changes** from the origin/master branch. Make changes to the relevant file on your machine with LibreOffice. The rest of the process - creating a new branch, committing changes, etc. - is the same as for [adding files](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)#using-the-github-desktop-app).
+
+
+# After-math
+Once you have submitted the revised coding, there may be follow up questions. Be sure to check in with the PR conversation after you submit the coding to answer any questions that may arise.
