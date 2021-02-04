@@ -14,6 +14,7 @@ Some frequently recurrent concepts have their own page. These are cross-referenc
 * [Dedicated marking](https://github.com/grambank/grambank/wiki/Dedicatory)
 * [Obligatory marking](https://github.com/grambank/grambank/wiki/Obligatoriness)
 * [Productivity](https://github.com/grambank/grambank/wiki/Productivity)
+* [Grammatical gender and other notions of gender](https://github.com/grambank/grambank/wiki/Grammatical-gender-and-other-notions-of-gender)
 
 **References**
 
