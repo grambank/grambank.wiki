@@ -14,16 +14,19 @@ This is a list of glossing abbreviations used in the examples in this wiki. We f
 | ADD | additive |
 | ADESS | adessive |
 | ADR | addressee |
+| AFC | affective |
 | AFF | affirmative |
 | ALIEN | alienable |
 | ALL | allative |
 | ANIM | animate |
+| ANT | anterior |
 | ANTIP | antipassive |
 | AOR | aorist |
 | APL | associative plural |
 | APPL | applicative |
 | ART | article |
 | ASS | assertion |
+| AST | absential |
 | AUG | augmented, augmentative |
 | AUX | auxiliary |
 | AV | actor voice |
@@ -32,6 +35,8 @@ This is a list of glossing abbreviations used in the examples in this wiki. We f
 | CF | counterfactual |
 | CJ | conjoint |
 | CL | class or classifier |
+| CMPR | comparative |
+| CO | coordinator |
 | COM | comitative |
 | COMP | complementizer |
 | COMPL | completive |
@@ -57,6 +62,7 @@ This is a list of glossing abbreviations used in the examples in this wiki. We f
 | ERG | ergative |
 | EVID | evidential |
 | EXCL | exclusive |
+| EXH | exhaustive |
 | F | feminine |
 | FACT | factive |
 | FIN | finite |
@@ -64,10 +70,14 @@ This is a list of glossing abbreviations used in the examples in this wiki. We f
 | FUT | future |
 | FV | final vowel |
 | GEN | genitive |
+| GL | goal |
 | HAB | habitual |
 | HON | honorific |
 | HSY | hearsay |
+| HUM | human |
 | IMP | imperative |
+| INANIM | inanimate |
+| INCH | inchoative |
 | INCL | inclusive |
 | INCMPL | incompletive |
 | IND | indicative |
@@ -76,21 +86,28 @@ This is a list of glossing abbreviations used in the examples in this wiki. We f
 | INSTR | instrumental |
 | INTEN | intentional, intentive |
 | INTR | intransitive |
+| INTS | intensive |
 | INV | inverse |
 | INVIS | invisible |
 | IPFV | imperfective |
 | IRR | irrealis |
 | ITER | iterative |
+| JUSS | jussive |
 | LOC | locative |
 | LOCUT | locutor |
+| LOG | logophoric |
 | M | masculine |
+| MDIST | medial, mid distance |
 | MIN | minimal |
 | MOD | modifier |
+| N1 | non-first person |
+| N3 | non-third person |
 | NARR | narrative tense |
 | NEC | necessity |
 | NEG | negation |
 | NEUT | neuter |
 | NFUT | nonfuture |
+| NHUM | nonhuman |
 | NLOCUT | nonlocutor |
 | NM | non-masculine gender |
 | NMLZ | nominalizer |
@@ -110,36 +127,44 @@ This is a list of glossing abbreviations used in the examples in this wiki. We f
 | PERS | personalizer |
 | PFV | perfective |
 | PL | plural |
+| PLN | plain speech level (Korean) |
 | PM | predicate marker |
 | POSS | possessive |
 | POT | potential |
+| PREP | preposition |
 | PRF | perfect |
 | PROG | progressive |
-| PROX | proximal |
+| PROX | proximal, proximity |
 | PRS | present |
 | PRT | particle |
 | PST | past |
 | PT | potent |
+| PTCP | participle |
 | PUNCT | punctual |
 | PURP | purposive |
+| Q | question, question marker, interrogative |
+| QUOT | quotative |
 | REAL | realis |
 | RECP | reciprocal |
 | REDUP | reduplication |
 | REFL | reflexive |
-| REL | relative |
-| REL | relativizer |
+| REL | relative, relatvizer |
 | REMPST | remote past |
 | REP | repetitive |
+| RST | restrictive |
 | S | subject or only argument of a canonical intransitive verb |
 | SBJ | subject |
+| SENS | sensory evidential |
 | SEQ | sequential |
 | SG | singular |
 | SIM | simultaneous |
 | SO | SO-suffix (in Siwai) |
 | SPKR | speaker |
 | SRO | solid, roundish object |
+| SS | same subject |
 | STAT | stative |
 | SUBR | subordinate |
+| SUPL | superlative |
 | TAM | tense-aspect-mood/modality |
 | TAME | tense-aspect-mood/modality-evidentiality |
 | TEMP | temporal |
