@@ -35,7 +35,6 @@ This is a list of glossing abbreviations used in the examples in this wiki. We f
 | COM | comitative |
 | COMP | complementizer |
 | COMPL | completive |
-| COMPL | completive |
 | CON | connective |
 | CONJ | conjunction |
 | CONT | continuous |
@@ -47,8 +46,7 @@ This is a list of glossing abbreviations used in the examples in this wiki. We f
 | DEM | demonstrative |
 | DET | determiner |
 | DIM | diminutive |
-| DIR | direction |
-| DIR | directional |
+| DIR | direction, directional |
 | DIRC | direct |
 | DIST | distal, distant |
 | DISTR | distributive |
@@ -132,7 +130,7 @@ This is a list of glossing abbreviations used in the examples in this wiki. We f
 | REL | relativizer |
 | REMPST | remote past |
 | REP | repetitive |
-| S | subject (or: only argument of a canonical intransitive verb) |
+| S | subject or only argument of a canonical intransitive verb |
 | SBJ | subject |
 | SEQ | sequential |
 | SG | singular |
