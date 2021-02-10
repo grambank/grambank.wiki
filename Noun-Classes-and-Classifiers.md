@@ -6,7 +6,7 @@ Japanese (ISO 639-3: jpn, Glottolog: nucl1643) has numeral classifiers (Haspelma
 
 ```
 inu       san-biki
-dog(BIKI) three-CLF.BIKI
+dog(BIKI) three-CL.BIKI
 ‘three dogs’
 ```
 
@@ -14,7 +14,7 @@ Compare the above example with the following example from Cicipu (ISO 639-3: awc
 
 ```
 kà-bárá      ká-mpà   kà-yápù
-NC1-old.man  AG1-this AG1-two
+CL1-old.man  CL1-this CL1-two
 'These two old men'
 ```
 
@@ -22,10 +22,10 @@ These two phenomena look similar, but are described as numeral classifiers in th
 
 # Grambank’s General Procedure
 
-Grambank utilises the following criteria in distinguishing gender/noun classes from classifiers:
+Grambank utilizes the following criteria in distinguishing gender/noun classes from classifiers:
 1. Is there a system of nominal classification where some marker varies based on the category of the noun?
-2. If the relevant markers are used only or primarily with numerals, demonstratives and possessors (or some subset of those), that is not sufficient to count as gender. Consider whether these markers meet our criteria for classifiers.
-3. If these elements systematically co-occur with some other element in the noun phrase or with indexing on the predicate, then they should be considered noun class/gender markers.
+2. If the relevant markers are used only or primarily with numerals, demonstratives and possessors (or some subset of those), this is not sufficient to count as gender marking. Consider whether these markers meet our criteria for numeral, demonstrative or possessive classifiers.
+3. If these elements systematically co-occur with some other element in the noun phrase or with indexing on the predicate, they should be considered noun class/gender markers.
 4. If there are nominal classification markers which do not systematically co-occur with other constituents in the noun phrase or with indexing, then consider whether these markers meet our criteria for classifiers.
 
 ## Types of Classifiers Included in Grambank
@@ -46,7 +46,7 @@ The information below may help you distinguish between noun class/gender and cla
 
 ## Haspelmath
 Grambank’s criteria are inspired largely by Haspelmath's discussion of the problem of distinguishing classifiers from noun class/gender (2018).
-Haspelmath (2018: 5) proposes that both classifiers and noun class markers are types of ‘nomification’. A 'nomifier system' is a unified term that includes systems traditionally called ‘gender’ as well as those traditionally labeled ‘classifiers’, defined as a paradigm of grammatical markers which occur on noun-associated forms and each of which reflects a broad property of the corresponding noun other than person and number’.
+Haspelmath (2018: 5) proposes that both classifiers and noun class markers are types of 'nomification'. A 'nomifier system' is a unified term that includes systems traditionally called 'gender' as well as those traditionally labeled 'classifiers', defined as "a paradigm of grammatical markers which occur on noun-associated forms and each of which reflects a broad property of the corresponding noun other than person and number".
 Regarding the traditional notion of gender/noun class, Haspelmath argues that ‘nomification’ systems with up to 20 categories, whose grammatical markers are not restricted to occurring with specific elements that include numerals and possessors, can be considered as potential noun class/gender systems.
 
 ## Aikhenvald 
@@ -65,7 +65,7 @@ Noun classifiers are discussed along the following lines:
 
 Regarding numeral classifiers in particular, she proposes the following definition:
 
-1. ‘Numeral classifiers are morphemes that only appear next to a numeral, or a quantifier; they may categorize the referent of a noun in terms of its animacy, shape, and other inherent properties.’
+1. "Numeral classifiers are morphemes that only appear next to a numeral, or a quantifier; they may categorize the referent of a noun in terms of its animacy, shape, and other inherent properties."
 
 Possessive classifiers are described by Aikhenvald as follows:
 
@@ -75,7 +75,7 @@ Possessive classifiers are described by Aikhenvald as follows:
 
 # References
 
-Aikhenvald, Alexandra Y. 2006. Classifiers and noun classes: semantics. In: Brown, Keith, (ed.) Encyclopedia of languages and linguistics. Elsevier, Oxford, UK, pp. 463-471
+Aikhenvald, Alexandra Y. 2006. Classifiers and noun classes: semantics. In: Brown, Keith, (ed.) *Encyclopedia of languages and linguistics*. Elsevier, Oxford, UK, pp. 463-471
 
 Haspelmath, Martin. 2018. Toward a new conceptual framework for comparing gender systems and some so-called classifier systems. Talk presented at Stockholm University, Department of Linguistics on April 13, 2018.
 
