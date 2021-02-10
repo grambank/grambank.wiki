@@ -23,7 +23,7 @@ These two phenomena look similar, but are described as numeral classifiers in th
 # Grambank’s General Procedure
 
 Grambank utilizes the following criteria in distinguishing gender/noun classes from classifiers:
-1. Is there a system of nominal classification where some marker varies based on the category of the noun?
+1. Is there a system of nominal classification where some markers vary based on the category of the noun?
 2. If the relevant markers are used only or primarily with numerals, demonstratives and possessors (or some subset of those), this is not sufficient to count as gender marking. Consider whether these markers meet our criteria for numeral, demonstrative or possessive classifiers.
 3. If these elements systematically co-occur with some other element in the noun phrase or with indexing on the predicate, they should be considered noun class/gender markers.
 4. If there are nominal classification markers which do not systematically co-occur with other constituents in the noun phrase or with indexing, then consider whether these markers meet our criteria for classifiers.
