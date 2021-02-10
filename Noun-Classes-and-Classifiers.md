@@ -2,7 +2,7 @@
 
 A number of features in Grambank concern systems of nominal classification such as gender/noun classes and classifiers. For example, [GB198](https://github.com/grambank/grambank/wiki/GB198) (Can an adnominal numeral agree with the noun in gender/noun class?) asks whether the numeral agrees with the gender/noun class of the noun, and [GB057](https://github.com/grambank/grambank/wiki/GB057) (Are there numeral classifiers?) asks whether there are numeral classifiers. Languages which answer 1 for either of these look similar, in that either type will have a morpheme used with the numeral that varies depending on the noun.
 
-Japanese (ISO 639-3: jpn, Glottolog: nucl1643) has numeral classifiers (Haspelmath 2018:4). In the following example, -biki is a numeral classifier, and inu 'dog' belongs to the class of nouns that -biki is used with. Japanese has been coded 1 for GB057.
+Japanese (ISO 639-3: jpn, Glottolog: nucl1643) has numeral classifiers (Haspelmath 2018:4). In the following example, _-biki_ is a numeral classifier, and _inu_ 'dog' belongs to the class of nouns that _-biki_ is used with. Japanese has been coded 1 for GB057.
 
 ```
 inu       san-biki
@@ -10,7 +10,7 @@ dog(BIKI) three-CLF.BIKI
 ‘three dogs’
 ```
 
-Compare the above example with the following example from Cicipu (ISO 639-3: awc, Glottolog: cici1237), where kà- is the noun class prefix used with numerals that modify nouns such as kà-bárá 'old man' (McGill 2009:285-286). Cicipu has been coded 1 for GB198. 
+Compare the above example with the following example from Cicipu (ISO 639-3: awc, Glottolog: cici1237), where _kà-_ is the noun class prefix used with numerals that modify nouns such as _kà-bárá_ 'old man' (McGill 2009:285-286). Cicipu has been coded 1 for GB198. 
 
 ```
 kà-bárá      ká-mpà   kà-yápù
