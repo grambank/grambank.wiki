@@ -51,27 +51,27 @@ Regarding the traditional notion of gender/noun class, Haspelmath argues that �
 
 ## Aikhenvald 
 Aikhenvald (2006), on the other hand, proposes criteria that more or less distinguish noun class/gender systems from classifiers.
-Her proposed criteria for noun class/gender systems are:
+Her proposed criteria (2006:4) for noun class/gender systems are:
 
-1. There is a limited, countable number of classes.
-2. Each noun in the language belongs to one (or sometimes more than one) class.
-3. There is always some semantic basis to the grouping of nouns into gender classes, but languages vary in how much semantic basis there is. This usually includes animacy, humanness and sex, and sometimes also shape and size.
-4. Some constituents outside the noun itself must agree in gender with a noun. Agreement can be with other words in the noun phrase (adjectives, numbers, demonstratives, articles, etc.) and/or with the predicate of the clause, or an adverb.
+1. "There is a limited, countable number of classes."
+2. "Each noun in the language belongs to one (or sometimes more than one) class."
+3. "There is always some semantic basis to the grouping of nouns into gender classes, but languages vary in how much semantic basis there is. This usually includes animacy, humanness and sex, and sometimes also shape and size."
+4. "Some constituents outside the noun itself must agree in gender with a noun. Agreement can be with other words in the noun phrase (adjectives, numbers, demonstratives, articles, etc.) and/or with the predicate of the clause, or an adverb."
 
-Noun classifiers are discussed along the following lines: 
+Noun classifiers are discussed along the following lines (2006:9): 
 
-1. Noun classifiers categorize the noun with which they co-occur and are independent of any other element in a noun phrase or in a clause. They are often independent words with generic semantics. Thus, in Yidiny, an Australian language, one would not generally say: ‘the girl dug up the yam’; it is more felicitous to include generics and say ‘the person girl dug up the vegetable yam’.
-2. Every noun in a language does not necessarily take a noun classifier. And a noun may occur with more than one classifier.
+1. "Noun classifiers categorize the noun with which they co-occur and are independent of any other element in a noun phrase or in a clause. They are often independent words with generic semantics. Thus, in Yidiny, an Australian language, one would not generally say: ‘the girl dug up the yam’; it is more felicitous to include generics and say ‘the person girl dug up the vegetable yam’."
+2. "Every noun in a language does not necessarily take a noun classifier. And a noun may occur with more than one classifier."
 
-Regarding numeral classifiers in particular, she proposes the following definition:
+Regarding numeral classifiers, in particular, she proposes the following definition:
 
 1. "Numeral classifiers are morphemes that only appear next to a numeral, or a quantifier; they may categorize the referent of a noun in terms of its animacy, shape, and other inherent properties."
 
-Possessive classifiers are described by Aikhenvald as follows:
+Possessive classifiers are described by Aikhenvald (2006:14) as follows:
 
-1. Relational classifiers categorize the ways in which noun referents relate to, or can be manipulated by, the possessor – whether they are to be eaten, drunk, worn, etc.
-2. Possessed classifiers characterize a possessed noun itself, based on the physical properties (shape, form, consistency, function) or animacy of its referent.
-3. Possessor classifiers characterizing the possessor in possessive constructions in terms of animacy.
+1. "Relational classifiers categorize the ways in which noun referents relate to, or can be manipulated by, the possessor – whether they are to be eaten, drunk, worn, etc."
+2. "Possessed classifiers characterize a possessed noun itself, based on the physical properties (shape, form, consistency, function) or animacy of its referent."
+3. Possessor classifiers are conditioned by the properties of the possessor. 
 
 # References
 
