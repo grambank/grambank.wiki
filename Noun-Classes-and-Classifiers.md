@@ -38,7 +38,7 @@ A system of nominal classification in which classifiers appear only within posse
 A system of nominal classification in which cardinal numerals occur with a marker that varies depending on the modified noun. These markers are not the same as a marker of a gender system used also on noun modifiers other than cardinal numerals, demonstratives, possessives or on predicates. 
 
 [Demonstrative classifiers:](https://github.com/grambank/Grambank/wiki/GB038) 
-A system of nominal classification in which classifiers appear with demonstratives to classify the noun. This classifier system can be symmetrical with numeral, possessive or verbal classifiers. It is sufficient if they sometimes occur. 
+A system of nominal classification in which classifiers appear with demonstratives to classify the noun. Demonstrative classifiers can have the same form as numeral, possessive or verbal classifiers.
 
 # Other Helpful Information
 
