@@ -55,7 +55,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     3.8 [Core arguments (S, A and P)](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P))
 
-    3.9 [Noun Classes and Classifiers](https://github.com/grambank/grambank/wiki/Noun-classifiers-and-noun-classes)
+    3.9 [Noun Classes and Classifiers](https://github.com/grambank/grambank/wiki/Noun-Classes-and-Classifiers)
 
     3.10 [Relative clauses](https://github.com/grambank/grambank/wiki/Relative-Clauses)
 
