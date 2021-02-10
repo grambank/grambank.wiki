@@ -35,10 +35,13 @@ Grambank utilizes the following criteria in distinguishing gender/noun classes f
 A system of nominal classification in which classifiers appear only within possessive constructions and are not related to other nominal classification systems such as the gender/noun class of the language, numeral classifiers or demonstrative classifiers. 
 
 [Numeral Classifiers:](https://github.com/grambank/Grambank/wiki/GB057)
-A system of nominal classification in which cardinal numerals occur with a marker that varies depending on the modified noun. These markers are not the same as a marker of a gender system used also on noun modifiers other than cardinal numerals, demonstratives, possessives or on predicates. 
+A system of nominal classification in which cardinal numerals occur with markers that vary depending on the modified noun. These markers are not the same as markers of a gender system used also on noun modifiers other than cardinal numerals, demonstratives, possessives or on predicates. 
 
-[Demonstrative classifiers:](https://github.com/grambank/Grambank/wiki/GB038) 
-A system of nominal classification in which classifiers appear with demonstratives to classify the noun. Demonstrative classifiers can have the same form as numeral, possessive or verbal classifiers.
+[Demonstrative Classifiers:](https://github.com/grambank/Grambank/wiki/GB038) 
+A system of nominal classification in which demonstratives occur with markers to classify the noun. Demonstrative classifiers can have the same form as numeral, possessive or verbal classifiers. These markers are not the same as the markers of a gender system used also on noun modifiers other than cardinal numerals, demonstratives, possessives or on predicates. 
+
+[Verbal Classifiers:](https://github.com/grambank/Grambank/wiki/GB116)
+A system of nominal classification in which verbal classifiers appear on the verb and classify a noun. Incorporated nouns or suppletive verb stems are subtypes of verbal classifiers. Verbal classifiers can be identical or very similar to demonstrative classifier systems. These markers are not the same as the markers of a gender system.
 
 # Other Helpful Information
 
