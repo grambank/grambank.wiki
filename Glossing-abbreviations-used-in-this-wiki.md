@@ -44,6 +44,8 @@ This is a list of glossing abbreviations used in the examples in this wiki. We f
 | CONJ | conjunction |
 | CONT | continuous |
 | COP | copula |
+| CoR | copula |
+| CVB | converb |
 | DAT | dative |
 | DECL | declarative |
 | DEF | definite |
@@ -100,6 +102,7 @@ This is a list of glossing abbreviations used in the examples in this wiki. We f
 | MDIST | medial, mid distance |
 | MIN | minimal |
 | MOD | modifier |
+| MOT | motion |
 | N1 | non-first person |
 | N3 | non-third person |
 | NARR | narrative tense |
@@ -124,6 +127,7 @@ This is a list of glossing abbreviations used in the examples in this wiki. We f
 | OC | open container |
 | P | patient-like argument |
 | PASS | passive |
+| PAU | paucal |
 | PERS | personalizer |
 | PFV | perfective |
 | PL | plural |
@@ -159,7 +163,9 @@ This is a list of glossing abbreviations used in the examples in this wiki. We f
 | SG | singular |
 | SIM | simultaneous |
 | SO | SO-suffix (in Siwai) |
+| SPEC | specific |
 | SPKR | speaker |
+| SR | switched reference |
 | SRO | solid, roundish object |
 | SS | same subject |
 | STAT | stative |
@@ -169,9 +175,11 @@ This is a list of glossing abbreviations used in the examples in this wiki. We f
 | TAME | tense-aspect-mood/modality-evidentiality |
 | TEMP | temporal |
 | TERM | terminative |
+| TNS | tense |
 | TOP | topic |
 | TPR | temporary |
 | TR | transitive |
+| TRL | trial |
 | V | verb |
 | VAR | various |
 | VE | vegetation class |
