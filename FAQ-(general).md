@@ -8,7 +8,6 @@ Grambank aims to provide a large amount of typological data on languages, as rec
 
 **What kind of research is Grambank suitable for?**
 
-**What kind of research is Grambank not suitable for?**
 
 **Who is funding it?**
 
