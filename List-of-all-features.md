@@ -126,7 +126,7 @@ Active in the Grambank feature set:
 * GB252 [Can predicative possession be expressed with an S-like possessum and a locative-coded possessor?](https://github.com/grambank/Grambank/wiki/GB252)
 * GB253 [Can predicative possession be expressed with an S-like possessum and a dative-coded possessor?](https://github.com/grambank/Grambank/wiki/GB253)
 * GB254 [Can predicative possession be expressed with an S-like possessum and a possessor that is coded like an adnominal possessor?](https://github.com/grambank/Grambank/wiki/GB254)
-* GB256 [Can predicative possession be expressed with an S-like possessor and a possessum that is coded like a comitative argument?](https://github.com/grambank/Grambank/wiki/GB256)
+* GB256 [Can predicative possession be expressed with a comitative/conjunctional construction?](https://github.com/grambank/Grambank/wiki/GB256)
 * GB257 [Can polar interrogation be marked by intonation only?](https://github.com/grambank/Grambank/wiki/GB257)
 * GB260 [Can polar interrogation be indicated by a special word order?](https://github.com/grambank/Grambank/wiki/GB260)
 * GB262 [Is there a clause-initial polar interrogative particle?](https://github.com/grambank/Grambank/wiki/GB262)
