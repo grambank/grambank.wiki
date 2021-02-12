@@ -33,6 +33,8 @@ We would also like to thank J. A. Brindle and Martine Vanhove for aiding with th
 
 The Grambank dataset also contains imported data from two related databases: South American Indigenous Language Structures (SAILS) and the Hunter Gatherer's database (HG). 2,017 datapoints were imported from Swintha Danielsens's part of SAILS and 8,086 datapoints from HG. Imported datapoints are marked as such in the comment field of the dataset. The SAILS data was easy to import because Danielsen had used the same underlying questionnaire as Grambank. The HG dataset took more effort to import. Judith Voss, Thiago Chacon, Claire Bowern, Harald Hammarström and Hedvig Skirgård oversaw the mapping of HG features to Grambank features and the import of the data.
 
+Besides all the scholars and speakers who were generous enough to contribute to our project, we also acknowledge that we benefit from the time and energy donated by communities to grammar writes worldwide and the authors of the descriptions themselves. Describing a language is a very difficult task, and we are grateful to the authors and to the communities for sharing their knowledge and labour with us.
+
 ## The aim of Grambank
 
 Grambank aims to provide a large amount of typological data on languages, as recorded in grammars and grammar sketches, that can be used to investigate deep language prehistory, geographical and historical grammatical patterns, language universals and the functional interaction of grammatical features.
