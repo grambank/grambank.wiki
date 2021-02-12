@@ -1,7 +1,7 @@
 Active in the Grambank feature set:
 
 * GB020 [Are there definite or specific articles?](https://github.com/grambank/Grambank/wiki/GB020)
-* GB021 [Do indefinite nominals commonly have indefinite articles?](https://github.com/grambank/Grambank/wiki/GB021)
+* GB021 [Are there indefinite nominals](https://github.com/grambank/Grambank/wiki/GB021)
 * GB022 [Are there prenominal articles?](https://github.com/grambank/Grambank/wiki/GB022)
 * GB023 [Are there postnominal articles?](https://github.com/grambank/Grambank/wiki/GB023)
 * GB024 [What is the order of numeral and noun in the NP?](https://github.com/grambank/Grambank/wiki/GB024)
