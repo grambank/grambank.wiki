@@ -4,7 +4,7 @@ Grambank contains 195 features, phrased as questions about the grammatical struc
 | feature number | feature question | possible answers |
 | ------------- | ----- | --- | 
 | G0B74      | Are there prepositions? | yes, no, unknown |
-| GB196      | Is there a masculine/feminine distinction in 2nd person independent pronouns? | yes, no, unknown |
+| GB196      | Is there a masculine/feminine distinction in second person independent pronouns? | yes, no, unknown |
 | GB024      | What is the order of numeral and noun in the NP? | numeral-noun, noun-numeral, both, unknown |
 | GB203      | What is the order of the adnominal collective universal quantifier ('all') and the noun? | quantifier-noun, noun-quantifier, both, no universal quantifier, unknown |
 
