@@ -11,7 +11,7 @@ Some frequently recurrent concepts have their own page. These are cross-referenc
 * [Core arguments (S, A and P)](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P))
 * [Noun classifiers and noun classes](https://github.com/grambank/grambank/wiki/Noun-classifiers-and-noun-classes)
 * [Relative clauses](https://github.com/grambank/grambank/wiki/Relative-Clauses)
-* [Dedicated marking](https://github.com/grambank/grambank/wiki/Dedicatory)
+* [Dedicated marking](https://github.com/grambank/grambank/wiki/Dedicated-marking)
 * [Obligatory marking](https://github.com/grambank/grambank/wiki/Obligatoriness)
 * [Productivity](https://github.com/grambank/grambank/wiki/Productivity)
 * [Grammatical gender and other notions of gender](https://github.com/grambank/grambank/wiki/Grammatical-gender-and-other-notions-of-gender)
