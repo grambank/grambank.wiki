@@ -59,7 +59,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     3.10 [Relative clauses](https://github.com/grambank/grambank/wiki/Relative-Clauses)
 
-    3.11 [Dedicated marking](https://github.com/grambank/grambank/wiki/Dedicatory)
+    3.11 [Dedicated marking](https://github.com/grambank/grambank/wiki/Dedicated-marking)
 
     3.12 [Obligatory marking](https://github.com/grambank/grambank/wiki/Obligatoriness)
 
