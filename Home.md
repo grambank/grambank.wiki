@@ -1,4 +1,4 @@
-This is the Grambank wiki. It is used to store documentation of features, coding methodology, terminology and other information for coders and users.
+This is the Grambank wiki. It is used to store documentation of features, coding methodology, terminology and other information for coders and users. If you are interested in making a contribution, please see [this article](https://github.com/grambank/grambank/wiki/Contribute).
 
 The wiki contains the following types of documentation:
 
