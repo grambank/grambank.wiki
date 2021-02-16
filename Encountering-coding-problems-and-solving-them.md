@@ -1,4 +1,4 @@
-This text outlines the workflow what to do when encountering coding problems.
+This text outlines the workflow what to do when coders encountering coding problems.
 
 As you are coding, you will undoubtedly encounter an issue that is difficult to resolve. This wiki was created to resolve most of the issues encountered by coders. If you struggle with a particular feature, consult [the wiki page for that feature](https://github.com/grambank/grambank/wiki/List-of-all-features). If the wiki page does not resolve your issue, please contact your node leader or the patron of the feature. The patron of the feature is mentioned at the bottom of each feature article. You can contact the patrons by posting an issue on the [issues](https://github.com/glottobank/Grambank/issues) page of the GitHub repository. If you feel uncomfortable asking your question in public, you can always contact the patrons or node leaders via e-mail. The node leaders and Hedvig and Jakob are happy to take any kind of question and can help direct you to the right person if they do not know an immediate answer to your question.
 
