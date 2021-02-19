@@ -43,7 +43,7 @@ A system of nominal classification in which demonstratives occur with markers to
 [Verbal Classifiers:](https://github.com/grambank/Grambank/wiki/GB116)
 A system of nominal classification in which verbal classifiers appear on the verb and classify a noun. Incorporated nouns or suppletive verb stems are subtypes of verbal classifiers. Verbal classifiers can be identical or very similar to demonstrative classifier systems. These markers are not the same as the markers of a gender system.
 
-# Other Helpful Information
+# Other Information
 
 The information below may help you distinguish between noun class/gender and classifiers but does not supersede Grambank’s working definition above for the purposes of feature coding.
 
