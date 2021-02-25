@@ -9,7 +9,7 @@ Some frequently recurrent concepts have their own page. These are cross-referenc
 * [Agreement](https://github.com/grambank/grambank/wiki/Agreement)
 * [Indexing vs. pronouns](https://github.com/grambank/grambank/wiki/Indexing-vs.-pronouns)
 * [Core arguments (S, A and P)](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P))
-* [Noun classifiers and noun classes](https://github.com/grambank/grambank/wiki/Noun-classifiers-and-noun-classes)
+* [Noun classifiers and noun classes](https://github.com/grambank/grambank/wiki/Noun-classes-and-classifiers)
 * [Relative clauses](https://github.com/grambank/grambank/wiki/Relative-Clauses)
 * [Dedicated marking](https://github.com/grambank/grambank/wiki/Dedicated-marking)
 * [Obligatory marking](https://github.com/grambank/grambank/wiki/Obligatoriness)
