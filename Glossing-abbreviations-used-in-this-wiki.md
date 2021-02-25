@@ -58,6 +58,7 @@ This is a list of glossing abbreviations used in the examples in this wiki. We f
 | DIST | distal, distant |
 | DISTR | distributive |
 | DS | different subject |
+| DSO | dissociative |
 | DU | dual number |
 | DUR | durative |
 | EMPH | emphasis |
