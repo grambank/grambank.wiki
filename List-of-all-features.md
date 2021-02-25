@@ -86,7 +86,7 @@ Active in the Grambank feature set:
 * GB133 [Is a pragmatically unmarked constituent order verb-final for transitive clauses?](https://github.com/grambank/Grambank/wiki/GB133)
 * GB134 [Is the order of constituents the same in main and subordinate clauses?](https://github.com/grambank/Grambank/wiki/GB134)
 * GB135 [Do clausal objects usually occur in the same position as nominal objects?](https://github.com/grambank/Grambank/wiki/GB135)
-* GB136 [Is the order of core argument (i.e. S/A/P) constituents fixed?](https://github.com/grambank/Grambank/wiki/GB136)
+* GB136 [Is the order of core argument (i.e. S, A and P) constituents fixed?](https://github.com/grambank/Grambank/wiki/GB136)
 * GB137 [Can standard negation be marked clause-finally?](https://github.com/grambank/Grambank/wiki/GB137)
 * GB138 [Can standard negation be marked clause-initially?](https://github.com/grambank/Grambank/wiki/GB138)
 * GB139 [Is there a difference between imperative (prohibitive) and declarative negation constructions?](https://github.com/grambank/Grambank/wiki/GB139)
