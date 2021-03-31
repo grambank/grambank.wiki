@@ -20,6 +20,8 @@ Similarly, some word order features are multi-valued and give the option to code
 | GB130 | What is the pragmatically unmarked order of S and V in intransitive clauses? | (1 = SV, 2 = VS, 3 = both) |
 | GB056 | What is the pragmatically unmarked order of adnominal possessor noun and possessed noun? | (1 = possessor-possessed, 2 = possessed-possessee, 3 = both)
 
+### Borrowings
+
 In some cases, one of the competing strategies is the result of recent borrowing. Where a strategy has been borrowed recently, and the borrowing process is unmistakable, we are only interested in the more archaic strategies. The recently borrowed strategies should be mentioned in the comments, but should not be coded. For the features on numeral systems, for example, any clearly borrowed numeral system should be ignored. This means that in Island Carib [Glottolog: isla1278], for instance, there is no evidence of a decimal numeral system (GB333) or a vigesimal numeral system (GB335): all numerals above 4 are expressed "by using the words of the French patois of the country" (Rat 1898: 300).
 
 **References**
