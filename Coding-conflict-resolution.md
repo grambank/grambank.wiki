@@ -63,3 +63,9 @@ GB020	|1|	True	|feature interpretation	|	|RSC_fiji1243	|Dixon 1988:32, 35-36, 11
 GB020	|?|	True	|	|	True |RSC_fiji1243	|Dixon 1988:32, 35-36, 114-115	|	HS| It is not clear from the grammar what the exact semantics is of 'na'
 GB021	|0|	False	|	|	|MD-GR-RSI_fiji1243|	Dixon 1988:114	|		
 GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
+
+### to do for this wiki page (Hedvig)
+
+* resolve what to do with the warnings-datapoint since they are currently also in the to do list for warning-solving reviews
+* clarify with Simon and Robert that the instructions for what to do when neither coding sheet is correct)
+* run reasons for conflicts by Jakob
