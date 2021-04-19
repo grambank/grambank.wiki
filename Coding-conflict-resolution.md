@@ -46,6 +46,8 @@ GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 
 ### Example of outcome (one coder is correct)
 
+After reviewing the case, it is determined that the appropriate coding for GB020 for this language is indeed "1", like RSC had coded. The correct row is marked with `True` for `Select` and `Classification of conflict` and `Contributed_Datapoint` are also filled out. Optionally, `Comment` is also filled out.
+
 Feature_ID	|Value|	Conflict|	Classification of conflict	|Select|	Sheet	|Source	|Contributed_Datapoint	|Comment|	Warnings|
 | ---- |  ---- |----------- |  ----------- |  ----------- |  ------ |  ------ |  ------ |  ------ |  ------ |  
 GB020	|0|	True	|feature interpretation	|	|MD-GR-RSI_fiji1243	|Dixon 1988:114		|
@@ -56,11 +58,13 @@ GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 
 ### Example of outcome (neither coder is correct)
 
+After reviewing the case, it is determined that the appropriate coding for GB020 for this language is "?", which none of the other coders had selected. A row is added, with "?" as Value and is marked with `True` for `Select` and `Contributed_Datapoint` are also filled out.  `Classification of conflict` is filled out. Optionally, `Comment` is also filled out.
+
 Feature_ID	|Value|	Conflict|	Classification of conflict	|Select|	Sheet	|Source	|Contributed_Datapoint	|Comment|	Warnings|
 | ---- |  ---- |----------- |  ----------- |  ----------- |  ------ |  ------ |  ------ |  ------ |  ------ |  
 GB020	|0|	True	|feature interpretation	|	|MD-GR-RSI_fiji1243	|Dixon 1988:114		|	
 GB020	|1|	True	|feature interpretation	|	|RSC_fiji1243	|Dixon 1988:32, 35-36, 114-115	|	
-GB020	|?|	True	|	|	True |RSC_fiji1243	|Dixon 1988:32, 35-36, 114-115	|	HS| It is not clear from the grammar what the exact semantics is of 'na'
+GB020	|?|	True	|feature interpretation		|	True |RSC_fiji1243	|Dixon 1988:32, 35-36, 114-115	|	HS| It is not clear from the grammar what the exact semantics is of 'na'
 GB021	|0|	False	|	|	|MD-GR-RSI_fiji1243|	Dixon 1988:114	|		
 GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 
@@ -68,4 +72,5 @@ GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 
 * resolve what to do with the warnings-datapoint since they are currently also in the to do list for warning-solving reviews
 * clarify with Simon and Robert that the instructions for what to do when neither coding sheet is correct)
-* run reasons for conflicts by Jakob
+* run reasons for conflicts by Jakob 
+* does `Classification of conflict` need to be marked for every row with a datapoint involved in the same conflict?
