@@ -1,6 +1,6 @@
 Due to data imports from other databases and rare mishaps, we sometimes have more than 1 coding sheet for one language. Most of the time, the different coding sheets agree on the same value for the same feature, but sometimes they don't - these are the 'coding conflicts'. In order to better understand the coding process, we want to go through all conflicts and (a) classify them into different types of conflicts and (b) resolve them to the best of our abilities (i.e. decide which is the appropriate coding).
 
-In order to do this, we have merged all sheets for the same languoid where there is at least 1 conflict into 1 sheet. In the merged sheet for each languoid, there is one row per unique value. That means that if there is a conflict, there is more than 1 row for one feature. 
+In order to do this, we have merged all sheets for the same languoid where there is at least 1 conflict into 1 sheet. In the merged sheet for each languoid, there is one row per unique value. That means that if there is a conflict, there is more than 1 row for one feature, see example below for illustration.
 
 ### Columns
 This sheet has some new columns which are relevant for the workflow. Below is a list of all columns in these merged sheets and a description.
@@ -43,3 +43,23 @@ GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 * missed - some coders have missed a section in a source
 * very thorough coding - some coders have been particularly thorough and spotted something that could easily have been missed
 * unclear - it is not clear why there is a conflict
+
+### Example of outcome (one coder is correct)
+
+Feature_ID	|Value|	Conflict|	Classification of conflict	|Select|	Sheet	|Source	|Contributed_Datapoint	|Comment|	Warnings|
+| ---- |  ---- |----------- |  ----------- |  ----------- |  ------ |  ------ |  ------ |  ------ |  ------ |  
+GB020	|0|	True	|feature interpretation	|	|MD-GR-RSI_fiji1243	|Dixon 1988:114		|
+GB020	|1|	True	|feature interpretation	|	True |RSC_fiji1243	|Dixon 1988:32, 35-36, 114-115	| HS| The article 'na' qualifies as a specific article	
+GB021	|0|	False	|	|	|MD-GR-RSI_fiji1243|	Dixon 1988:114	|		
+GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
+
+
+### Example of outcome (neither coder is correct)
+
+Feature_ID	|Value|	Conflict|	Classification of conflict	|Select|	Sheet	|Source	|Contributed_Datapoint	|Comment|	Warnings|
+| ---- |  ---- |----------- |  ----------- |  ----------- |  ------ |  ------ |  ------ |  ------ |  ------ |  
+GB020	|0|	True	|feature interpretation	|	|MD-GR-RSI_fiji1243	|Dixon 1988:114		|	
+GB020	|1|	True	|feature interpretation	|	|RSC_fiji1243	|Dixon 1988:32, 35-36, 114-115	|	
+GB020	|?|	True	|	|	True |RSC_fiji1243	|Dixon 1988:32, 35-36, 114-115	|	HS| It is not clear from the grammar what the exact semantics is of 'na'
+GB021	|0|	False	|	|	|MD-GR-RSI_fiji1243|	Dixon 1988:114	|		
+GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
