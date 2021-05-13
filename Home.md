@@ -5,7 +5,7 @@ The wiki contains the following types of documentation:
 0. [A list of glosses used in this wiki](https://github.com/grambank/grambank/wiki/Glossing-abbreviations-used-in-this-wiki)
 1. [Background information about the questionnaire](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire)
 2. [Notes on coding methodology](https://github.com/grambank/grambank/wiki/Basics-of-coding-Grambank)
-3. Notes on the linguistic terminology and comparative concepts we adopt
+3. [Notes on the linguistic terminology and comparative concepts we adopt](https://github.com/grambank/grambank/wiki/Terminology-and-concepts)
 4. [Wiki articles about the individual Grambank features](https://github.com/grambank/grambank/wiki/List-of-all-features)
 5. Practical information for coders and patrons
 
