@@ -64,7 +64,7 @@ Feature_ID	|Value|	Conflict|	Classification of conflict	|Select|	Sheet	|Source	|
 | ---- |  ---- |----------- |  ----------- |  ----------- |  ------ |  ------ |  ------ |  ------ |  ------ |  
 GB020	|0|	True	|feature interpretation	|	|MD-GR-RSI_fiji1243	|Dixon 1988:114		|	
 GB020	|1|	True	|feature interpretation	|	|RSC_fiji1243	|Dixon 1988:32, 35-36, 114-115	|	
-GB020	|?|	True	|feature interpretation		|	True |RSC_fiji1243	|Dixon 1988:32, 35-36, 114-115	|	HS| It is not clear from the grammar what the exact semantics is of 'na'
+GB020	|?|	True	|feature interpretation		|	True |	|Dixon 1988:32, 35-36, 114-115	|	HS| It is not clear from the grammar what the exact semantics is of 'na'
 GB021	|0|	False	|	|	|MD-GR-RSI_fiji1243|	Dixon 1988:114	|		
 GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 
