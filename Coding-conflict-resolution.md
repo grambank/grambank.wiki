@@ -1,13 +1,15 @@
 Due to data imports from other databases and rare mishaps, we sometimes have more than 1 coding sheet for one language. Most of the time, the different coding sheets agree on the same value for the same feature, but sometimes they don't - these are the 'coding conflicts'. In order to better understand the coding process, we want to go through all conflicts and (a) classify them into different types of conflicts and (b) resolve them to the best of our abilities (i.e. decide which is the appropriate coding).
 
-In order to do this, we have merged all sheets for the same languoid where there is at least 1 conflict into 1 sheet. In the merged sheet for each languoid, there is one row per unique value. That means that if there is a conflict, there is more than 1 row for one feature, see example below for illustration.
+In order to do this, we have merged all sheets for the same languoid where there is at least 1 conflict into 1 sheet. In the merged sheet for each languoid, there is one row per unique value. That means that if there is a conflict, there is more than 1 row for one feature, see the example below for illustration. 
+
+All rows with conflicts are marked by True in the Conflict column. Please disregard completely all rows with False in the conflict column.
 
 ### Columns
 This sheet has some new columns which are relevant for the workflow. Below is a list of all columns in these merged sheets and a description.
 
 * Feature_ID	- Feature ID as usual
 * Value		- Value as usual
-* Conflict	- This is set to True or False depending on whether the feature has conflicting values
+* Conflict	- This is set to True or False depending on whether the feature has conflicting values. Disregard any row with False.
 * Classification of conflict	- This is to be filled in by the coder reviewing the conflicts from a set or pre-determined categories
 * Select - This is to be filled in by the coder reviewing the conflicts. The value that is the best coding received a "True" in this column.
 * Sheet	- Specification of from which sheet the coding was taken
