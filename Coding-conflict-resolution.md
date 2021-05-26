@@ -42,6 +42,7 @@ GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 * caution - some of the people coding were more cautious and some were less cautious (typical for conflicts of "0" and "?")
 * feature interpretation - the different coders have interpreted the feature differently (some perhaps coded outside of the project and weren't in the loop with the specifics)
 * source interpretation - the  different coders have interpreted the source(s) differently
+* sources disagree
 * missed - some coders have missed a section in a source
 * very thorough coding - some coders have been particularly thorough and spotted something that could easily have been missed
 * the language phenomena is difficult to neatly fit into the questionnaire and took considerable discussion to resolve
