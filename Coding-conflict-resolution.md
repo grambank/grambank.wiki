@@ -44,6 +44,7 @@ GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 * source interpretation - the  different coders have interpreted the source(s) differently
 * missed - some coders have missed a section in a source
 * very thorough coding - some coders have been particularly thorough and spotted something that could easily have been missed
+* the language phenomena is difficult to neatly fit into the questionnaire and took considerable discussion to resolve
 * unclear - it is not clear why there is a conflict
 
 ### Example of outcome (one coder is correct)
