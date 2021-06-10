@@ -39,7 +39,8 @@ GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 ### Reasons for conflicts
 
 * typo - there is no apparent reason, given the source(s) and the comment the inaccurate coding appears to be a typo
-* caution - some of the people coding were more cautious and some were less cautious (typical for conflicts of "0" and "?")
+* overcautious
+* overconfident
 * feature interpretation - the different coders have interpreted the feature differently (some perhaps coded outside of the project and weren't in the loop with the specifics)
 * source interpretation - the  different coders have interpreted the source(s) differently
 * sources disagree
