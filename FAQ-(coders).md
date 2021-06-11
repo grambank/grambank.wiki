@@ -4,7 +4,9 @@ Yes. You can send in several coding sheets for the same language.
 
 **How long does it take to fill in the questionnaire for one language?**
 
-Two student assistants at the MA level coding over a year took approximately 10 hours per language. However, they had access to language experts for many languages and used the better end of the spectrum of grammars. Getting used to the questionnaire is the most important factor. Coding will be much slower than this in the beginning. This is ok. It is more important to understand the questionnaire thoroughly than to finish coding within a short amount of time.
+Two student assistants at the MA level coding over a year took approximately 10 hours per language. However, they had access to language experts for many languages and used the better end of the spectrum of grammars. A more realistic estimation of coding more generally is between 10-18 hours. Getting used to the questionnaire is the most important factor. Coding will be much slower than this in the beginning. This is ok. It is more important to understand the questionnaire thoroughly than to finish coding within a short amount of time.
+
+If a feature is taking you longer than 20 minutes to code once you've found the relevant sections in the description, write it down, raise it at your next node meeting and move on in the meantime.
 
 **I do not understand this feature/I'm having trouble applying it to a specific language.**
 
@@ -23,6 +25,8 @@ There are many coders and many are new. Grambank coding is not easy. It is norma
 When posting an issue to the group, make sure to state enough context so that others can help out efficiently. Type out the feature number and question in full and describe the language-specific situation with examples, if possible.
 
 If your issue is a question for clarification of a feature, tell us if there are any particular terms you do not understand. Ask for general clarification or for examples.
+
+More is more.
 
 3) Post one issue thread per issue.
 
