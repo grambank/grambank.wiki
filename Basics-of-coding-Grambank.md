@@ -3,10 +3,10 @@ Grambank contains 195 features, phrased as questions about the grammatical struc
 
 | feature number | feature question | possible answers |
 | ------------- | ----- | --- | 
-| G0B74      | Are there prepositions? | yes, no, unknown |
-| GB196      | Is there a masculine/feminine distinction in second person independent pronouns? | yes, no, unknown |
-| GB024      | What is the order of numeral and noun in the NP? | numeral-noun, noun-numeral, both, unknown |
-| GB203      | What is the order of the adnominal collective universal quantifier ('all') and the noun? | quantifier-noun, noun-quantifier, both, no universal quantifier, unknown |
+| G0B74      | Are there prepositions? | (1) yes, (0) no, (?) unclear/unknown |
+| GB196      | Is there a masculine/feminine distinction in second person independent pronouns? | (1) yes, (0) no, (?) unclear/unknown  |
+| GB024      | What is the order of numeral and noun in the NP? | (1) numeral-noun, (2) noun-numeral, (3) both, (?) unclear/unknown |
+| GB203      | What is the order of the adnominal collective universal quantifier ('all') and the noun? | (1) quantifier-noun, (2) noun-quantifier, (3) both, (0) no universal quantifier, (?) unclear/unknown|
 
 For each language we fill in one value per feature. The possible values for each feature are referred to as the 'value set'. For binary questions the value **1** means 'yes' and the value **0** means 'no'. It is also possible to answer **?**, either (a) if there is information on the feature for a language, but it is unclear what the coding should be, or if (b) there is no information on the feature at all.
 
