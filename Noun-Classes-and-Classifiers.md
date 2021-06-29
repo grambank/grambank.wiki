@@ -2,7 +2,7 @@
 
 Several features in Grambank concern systems of nominal classification such as gender/noun classes and classifiers. For example, [GB198](https://github.com/grambank/grambank/wiki/GB198) (Can an adnominal numeral agree with the noun in gender/noun class?) asks whether the numeral agrees with the gender/noun class of the noun, and [GB057](https://github.com/grambank/grambank/wiki/GB057) (Are there numeral classifiers?) asks whether there are numeral classifiers. Languages which answer 1 for either of these look similar, in that either type will have a morpheme used with the numeral that varies depending on the noun.
 
-Japanese (ISO 639-3: jpn, Glottolog: nucl1643) has numeral classifiers (Haspelmath 2018:4). In the following example, _-biki_ is a numeral classifier, and _inu_ 'dog' belongs to the class of nouns that _-biki_ is used with. Japanese has been coded 1 for GB057.
+Japanese (ISO 639-3: jpn, Glottolog: nucl1643) has numeral classifiers (Haspelmath 2018:4). In the following example, _-biki_ is a numeral classifier, and _inu_ 'dog’ belongs to the class of nouns that _-biki_ is used with. Japanese has been coded 1 for GB057.
 
 ```
 inu       san-biki
@@ -10,12 +10,12 @@ dog(BIKI) three-CL.BIKI
 ‘three dogs’
 ```
 
-Compare the above example with the following example from Cicipu (ISO 639-3: awc, Glottolog: cici1237), where _kà-_ is the noun class prefix used with numerals that modify nouns such as _kà-bárá_ 'old man' (McGill 2009:285-286). Cicipu has been coded 1 for GB198. 
+Compare the above example with the following example from Cicipu (ISO 639-3: awc, Glottolog: cici1237), where _kà-_ is the noun class prefix used with numerals that modify nouns such as _kà-bárá_ 'old man’ (McGill 2009:285-286). Cicipu has been coded 1 for GB198. 
 
 ```
 kà-bárá      ká-mpà   kà-yápù
 CL1-old.man  CL1-this CL1-two
-'These two old men'
+‘these two old men’
 ```
 
 These two phenomena look similar, but are described as numeral classifiers in the case of Japanese and as a gender system in the case of Cicipu, where the numeral can agree with the noun.
@@ -78,7 +78,7 @@ Possessive classifiers are described by Aikhenvald (2006:14) as follows:
 
 # References
 
-Aikhenvald, Alexandra Y. 2006. Classifiers and noun classes: semantics. In: Brown, Keith, (ed.) *Encyclopedia of languages and linguistics*. Elsevier, Oxford, UK, pp. 463-471
+Aikhenvald, Alexandra Y. 2006. Classifiers and noun classes: semantics. In Keith Brown (ed.) *Encyclopedia of languages and linguistics*, 463-471. Oxford: Elsevier.
 
 Haspelmath, Martin. 2018. Toward a new conceptual framework for comparing gender systems and some so-called classifier systems. Talk presented at Stockholm University, Department of Linguistics on April 13, 2018.
 
