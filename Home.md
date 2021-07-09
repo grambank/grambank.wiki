@@ -1,6 +1,6 @@
 This is the Grambank wiki. It is used to store documentation of features, coding methodology, terminology and other information for coders and users. If you are interested in making a contribution, please see [this article](https://github.com/grambank/grambank/wiki/Contribute).
 
-The wiki contains the following types of documentation:
+The wiki contains the following types of documentation of the project:
 
 0. [A list of glosses used in this wiki](https://github.com/grambank/grambank/wiki/Glossing-abbreviations-used-in-this-wiki)
 1. [Background information about the questionnaire](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire)
@@ -9,6 +9,8 @@ The wiki contains the following types of documentation:
 4. [Wiki articles about the individual Grambank features](https://github.com/grambank/grambank/wiki/List-of-all-features)
 
 You can find [a list of all articles for each feature here](https://github.com/grambank/Grambank/wiki/List-of-all-features). If you are a coder looking for a new language to code, there is a priority list of [languages to code](https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit#gid=0) and [languages that need updating and revision](https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit#gid=850227498).
+
+If you are not a project member but want to contribute,[please see this page](https://github.com/grambank/grambank/wiki/Contribute)
 
 # Contents by theme
 
