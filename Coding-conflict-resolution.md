@@ -48,7 +48,7 @@ For each value that you determine is incorrect, you need to select a possible re
 * sources disagree
 * missed - some coders have missed a section in a source
 * less thorough coding - the other coder(s) were particularly thorough and spotted something that could easily have been missed or contacted expert(s)
-* the language phenomena is difficult to neatly fit into the questionnaire and took considerable discussion to resolve
+* hard to code - the language phenomena is difficult to neatly fit into the questionnaire and took considerable discussion to resolve
 * unclear - it is not clear why there is a conflict
 
 ### Example of outcome (one, or more, coder is correct)
