@@ -79,7 +79,7 @@ GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 If one (or more) coder is correct and you find that you can improve on the data by adding page numbers, more references or commentary - please do so. Add this content to a row which you have tagged as True for the `Select`-column.
 
 ### More than one correct data row
-If you are comparing coding of more than 2 sheets, you may find that more than one row is correct and should be marked as selected. In these cases, mark True for `Select` for the coding that has the best `Source` and `Comment `fields. If there are several that are good, mark all of them as True for the `Select`-column. If there is remaining coding which is also correct, but has less good `Source` and `Comment`-fields, we can always retrieve that this is correct by comparing the `Value` with the other datapoints for the same feature.
+If you are comparing coding of more than 2 sheets, you may find that more than one row is correct and should be marked as selected. In these cases, mark True for `Select` for the coding that has the best `Source` and `Comment `fields. If there are several that are good, mark all of them as True for the `Select`-column. Mark all correct values as "correct" in classification of conflict, include those you may not "select" as the best datapoint.
 
 ### Other
 Ignore any rows where the "Value" field is blank.
