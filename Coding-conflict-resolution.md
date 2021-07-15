@@ -38,7 +38,7 @@ GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 
 ### Reasons for conflicts
 
-For each value that you determine is incorrect, you need to select a possible reason for the erroneous coding. Do not give a reason for the selected true coding.
+For each value that you determine is incorrect, you need to select a possible reason for the erroneous coding. For correct coding, just write "correct" in this column "classification of conflict".
 
 * typo - there is no apparent reason, given the source(s) and the comment the inaccurate coding appears to be a typo
 * overcautious
