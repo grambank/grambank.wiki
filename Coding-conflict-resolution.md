@@ -38,7 +38,7 @@ GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 
 ### Reasons for conflicts
 
-For each value that you determine is incorrect, you need to select a possible reason for the erroneous coding. For correct coding, just write "correct" in this column "classification of conflict".
+For each value that you determine is incorrect, you need to select a possible reason for the erroneous coding. For correct coding, just write "correct" in the column "classification of conflict".
 
 * typo - there is no apparent reason, given the source(s) and the comment the inaccurate coding appears to be a typo
 * overcautious
@@ -82,5 +82,5 @@ If one (or more) coder is correct and you find that you can improve on the data 
 If you are comparing coding of more than 2 sheets, you may find that more than one row is correct and should be marked as selected. In these cases, mark True for `Select` for the coding that has the best `Source` and `Comment `fields. If there are several that are good, mark all of them as True for the `Select`-column. Mark all correct values as "correct" in classification of conflict, include those you may not "select" as the best datapoint.
 
 ### Other
-Ignore any rows where the "Value" field is blank.
+Ignore any rows where the "Value" field is blank. Also ignore any features that are inactive. Inactive features can be flagged for conflicts, but they are marked as "True (inactive feature)" in the column "Conflict". You can use this to filter them out.
 
