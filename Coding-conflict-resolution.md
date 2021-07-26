@@ -40,6 +40,7 @@ GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 
 For each value that you determine is incorrect, you need to select a possible reason for the erroneous coding. For correct coding, just write "correct" in the column "classification of conflict".
 
+* correct - this is the correct value for this datapoint
 * typo - there is no apparent reason, given the source(s) and the comment the inaccurate coding appears to be a typo
 * overcautious
 * overconfident
