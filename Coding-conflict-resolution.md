@@ -40,17 +40,17 @@ GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 
 For each value that you determine is incorrect, you need to select a possible reason for the erroneous coding. For correct coding, just write "correct" in the column "classification of conflict".
 
-* correct - this is the correct value for this datapoint
-* typo - there is no apparent reason, given the source(s) and the comment the inaccurate coding appears to be a typo
-* overcautious
-* overconfident
-* feature interpretation - the different coders have interpreted the feature differently (some perhaps coded outside of the project and weren't in the loop with the specifics)
-* source interpretation - the  different coders have interpreted the source(s) differently
-* sources disagree
-* missed - some coders have missed a section in a source
-* less thorough coding - the other coder(s) were particularly thorough and spotted something that could easily have been missed or contacted expert(s)
-* hard to code - the language phenomena is difficult to neatly fit into the questionnaire and took considerable discussion to resolve
-* unclear - it is not clear why there is a conflict
+* `correct` - this is the correct value for this datapoint
+* `typo` - there is no apparent reason, given the source(s) and the comment the inaccurate coding appears to be a typo
+* `overcautious`
+* `overconfident`
+* `feature interpretation` - the different coders have interpreted the feature differently (some perhaps coded outside of the project and weren't in the loop with the specifics)
+* `source interpretation` - the  different coders have interpreted the source(s) differently
+* `sources disagree`
+* `missed` - some coders have missed a section in a source
+* `less thorough coding` - the other coder(s) were particularly thorough and spotted something that could easily have been missed or contacted expert(s)
+* `hard to code` - the language phenomena is difficult to neatly fit into the questionnaire and took considerable discussion to resolve
+* `unclear` - it is not clear why there is a conflict
 
 ### Example of outcome (one, or more, coder is correct)
 
