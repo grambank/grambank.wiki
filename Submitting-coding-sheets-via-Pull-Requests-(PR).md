@@ -67,7 +67,7 @@ If you are using a source that is not indexed by Glottolog, please provide as mu
 
 6) click "Commit changes". 
 
-8) In the right sidebar, select @xrotwang, @HedvigS and @SimonGreenhill as reviewers.
+8) In the right sidebar, select @xrotwang and @HedvigS as reviewers.
 
 9) Click "Create pull request". This will create a PR with an associated thread.
 
