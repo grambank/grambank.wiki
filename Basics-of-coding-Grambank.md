@@ -56,6 +56,7 @@ Once you have submitted the sheet, you can indicate this in the to do list in th
 **See also**
 
 * [Responsibilities for parties involved in GramBank](https://github.com/grambank/Grambank/wiki/Responsibilities-for-parties-involved-in-GramBank)
+* [Submitting coding for new languages](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
 * [Referencing source in Grambank](https://github.com/grambank/Grambank/wiki/Referencing-sources-in-Grambank)
 * [Revising coding/coding up](https://github.com/grambank/grambank/wiki/Revising-existing-coding)
 * [Encountering coding problems and solving them](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them)
