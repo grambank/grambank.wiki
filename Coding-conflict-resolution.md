@@ -47,6 +47,7 @@ For each value that you determine is incorrect, you need to select a possible re
 * `feature interpretation` - the different coders have interpreted the feature differently (some perhaps coded outside of the project and weren't in the loop with the specifics)
 * `source interpretation` - the  different coders have interpreted the source(s) differently
 * `sources disagree`
+* `new source was consulted in other coding`
 * `missed` - some coders have missed a section in a source
 * `less thorough coding` - the other coder(s) were particularly thorough and spotted something that could easily have been missed or contacted expert(s)
 * `hard to code` - the language phenomena is difficult to neatly fit into the questionnaire and took considerable discussion to resolve
