@@ -23,6 +23,9 @@ Similarly, some word order features are multi-valued and give the option to code
 ### Dialectal variation
 If there is variation between dialects that result in different coding for a given feature, you should split that coding up into two separate sheets each assigned to a dialect-level glottocode. If you are unsure of what glottocodes to assign, raise an issue and we'll help you. We want to avoid coding a language and also a dialect of that language, we would rather want two dialect coding sheets of the same language.
 
+### Changes in progress
+In cases where there is a variation that arises because of a change in progress, code for the older state.
+
 ### Borrowings
 
 In some cases, one of the competing strategies is the result of recent borrowing. Where a strategy has been borrowed recently, and the borrowing process is unmistakable, we are only interested in the more archaic strategies. The recently borrowed strategies should be mentioned in the comments, but should not be coded. For the features on numeral systems, for example, any clearly borrowed numeral system should be ignored. This means that in Island Carib [Glottolog: isla1278], for instance, there is no evidence of a decimal numeral system (GB333) or a vigesimal numeral system (GB335): all numerals above 4 are expressed "by using the words of the French patois of the country" (Rat 1898: 300).
