@@ -15,7 +15,7 @@ These are the types of errors that we automatically detect:
 * An illegal answer is given, i.e. an answer other than 0, 1, ? and sometimes 3 or 4, is given.
 * A datapoint is duplicated.
 
-We keep track of these automatically detectable errors in our [to do lists](https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit#gid=850227498). Coders can reserve languages by adding their name in the column "Reserved by (person)".
+We keep track of these automatically detectable errors in our to do lists. Coders can reserve languages by adding their name in the column "Reserved by (person)".
 
 ### Coding up: completing incomplete sheets
 We inherited datapoints from other projects. Usually, in these sheets, several questions in the Grambank questionnaire were left unanswered, either because the questions did not exist in the other project or because the question in the other database [could not be translated](https://github.com/grambank/grambank/wiki/Logical-dependencies-between-features) into a Grambank question. The languages for which we have incomplete data have to be coded up. The procedure for this is very similar to that of error correction, with the difference that this also involves new coding.
@@ -26,7 +26,7 @@ We inherited datapoints from other projects. Usually, in these sheets, several q
 
 Make sure that you **work with the latest version of the sheet** found in the ["original_sheets" folder](https://github.com/glottobank/Grambank/tree/master/original_sheets) in the main branch of the Grambank repository. If you work with GitHub Desktop, make sure you regularly Fetch and Pull the changes from the origin/master branch.
 
-If there is more than one tsv-file with the relevant glottocode in the "original_sheets" folder, only concern yourself with the one that is indicated in the sheet-column in the [to-do spreadsheet](https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit#gid=850227498). The other files are either the result of double coding or imported from another database. When there is more than one sheet per language, we pick the one with the least missing values for the final dataset.
+If there is more than one tsv-file with the relevant glottocode in the "original_sheets" folder, only concern yourself with the one that is indicated in the sheet-column in the to-do spreadsheet. The other files are either the result of double coding or imported from another database. When there is more than one sheet per language, we pick the one with the least missing values for the final dataset.
 
 We recommend that you **make changes to sheets with [LibreOffice Calc](https://www.libreoffice.org/discover/calc/)**. 
 
