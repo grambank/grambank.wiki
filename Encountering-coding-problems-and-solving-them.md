@@ -2,12 +2,12 @@ This text outlines the workflow what to do when coders encountering coding probl
 
 As you are coding, you will undoubtedly encounter an issue that is difficult to resolve. This wiki was created to resolve most of the issues encountered by coders. If you struggle with a particular feature, consult [the wiki page for that feature](https://github.com/grambank/grambank/wiki/List-of-all-features). If the wiki page does not resolve your issue, please contact your node leader or the patron of the feature. The patron of the feature is mentioned at the bottom of each feature article. You can contact the patrons by posting an issue on the [issues](https://github.com/glottobank/Grambank/issues) page of the GitHub repository. If you feel uncomfortable asking your question in public, you can always contact the patrons or node leaders via e-mail. The node leaders and Hedvig and Jakob are happy to take any kind of question and can help direct you to the right person if they do not know an immediate answer to your question.
 
-Sometimes, an issue will come up during a meeting. Every meeting is recorded with meeting notes. You can find and search the meeting notes of previous and current meetings [here](https://drive.google.com/drive/folders/0B-lVFHmduY1WQ1UxZXhmZWo5SUU).
+Sometimes, an issue will come up during a meeting. Every meeting is recorded with meeting notes. You can find and search the meeting notes of previous and current meetings in our shared Google drive folder.
 
 # A quick guide what to do when encountering coding problem
 
 1. Read the [feature description](https://github.com/grambank/Grambank/wiki/List-of-all-features) thoroughly.
-2. If possible, do a quick search of the internet and of your university library for existing literature on the subject. We also have [old discussions at the mailing list](https://groups.google.com/forum/#!forum/grambank-and-nts-coders-discussion), [old meeting notes](https://drive.google.com/open?id=0B-lVFHmduY1Wb3FURnhTVkJvakE) and [GitHub-issue threads](https://github.com/grambank/Grambank/issues/) that you can search through. Do not stop here, this is just to help you orient yourself and to improve the following discussions. It is better if future discussions build on previous ones rather than re-starting.
+2. If possible, do a quick search of the internet and of your university library for existing literature on the subject. We also have old meeting notes (see shared Google Drive folder) and [GitHub-issue threads](https://github.com/grambank/Grambank/issues/) that you can search through. Do not stop here, this is just to help you orient yourself and to improve the following discussions. It is better if future discussions build on previous ones rather than re-starting.
 3. Talk to your node leader and fellow coders.
 4. [Bring up the issue as a GitHub-issue](https://github.com/grambank/Grambank/issues/new), tagging the relevant patron and clearly stating which feature(s) you have trouble with. Give some context, mentioning the language, the source you are using and quotes or examples from the source. Use the tag 'coding problem'. Please limit each thread to one problem, which may be relevant to several features or to just one. Do not mix different separate topics in one thread.
 5. The patron will respond and discuss the issue with you. Other coders and associated people are also welcome to partake in the discussion, but are not required to follow all twists and turns. The patron is responsible for leading the discussion, keeping it from derailing and for closing the issue and making a clear statement about what has been decided. 
@@ -42,10 +42,3 @@ It is important that we are consistent, and this is a very hard task. Therefore,
 5) If not solved
 
 If the issue is not solved in an issue, it may be discussed at the next meeting. The final coding could still be a ?, for example if it is not clear what the best interpretation of a language specific situation is for Grambank.
-
-# Mailing list
-We have a Grambank [mailing list](https://groups.google.com/forum/#!forum/grambank-and-nts-coders-discussion). You can use it like a regular mailing list by emailing **GramBank-and-NTS-coders-discussion@googlegroups.com** and you can access its own page [here](hhttps://groups.google.com/forum/#!forum/grambank-and-nts-coders-discussion).
-
-Please make sure that you are subscribed to this mailing list with your preferred address. We have added you all to the group with the addresses we currently have for you, but this might not be the one you prefer. 
-
-The mailing list is not used for detailed discussion of specific features and coding. We use GitHub issues for those. The list is used for announcements to all coders. 
