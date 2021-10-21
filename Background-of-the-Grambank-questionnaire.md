@@ -119,7 +119,7 @@ We have strived to keep the meaning of the legacy features unchanged in Grambank
 
 Dryer, Matthew S. & Haspelmath, Martin (eds.) 2013. *[The World Atlas of Language Structures Online](https://wals.info/)*. Leipzig: Max Planck Institute for Evolutionary Anthropology.
 
-Dunn, Michael, Angela Terrill, Ger Reesink, Robert A. Foley & Stephen C. Levinson. 2005. [Structural phylogenetics and the reconstruction of ancient language history](https://www.academia.edu/login?email_was_taken=true&login=jakob.lesage%40gmail.com&provider=Google). *Science* 309. 2072–2075.
+Dunn, Michael, Angela Terrill, Ger Reesink, Robert A. Foley & Stephen C. Levinson. 2005. Structural phylogenetics and the reconstruction of ancient language history. *Science* 309. 2072–2075.
 
 Dunn, Michael, Stephen C. Levinson, Eva Lindström, Ger Reesink, & Angela Terrill. 2008. [Structural phylogeny in historical linguistics: Methodological explorations applied in Island Melanesia](https://repository.ubn.ru.nl/bitstream/handle/2066/67851/67851.pdf?sequence=1). *Language* 84(4). 710-759
 
