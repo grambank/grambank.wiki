@@ -8,7 +8,7 @@ The wiki contains the following types of documentation of the project:
 3. [Notes on the linguistic terminology and comparative concepts we adopt](https://github.com/grambank/grambank/wiki/Terminology-and-concepts)
 4. [Wiki articles about the individual Grambank features](https://github.com/grambank/grambank/wiki/List-of-all-features)
 
-You can find [a list of all articles for each feature here](https://github.com/grambank/Grambank/wiki/List-of-all-features). If you are a coder looking for a new language to code, there is a priority list of [languages to code](https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit#gid=0) and [languages that need updating and revision](https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit#gid=850227498).
+You can find [a list of all articles for each feature here](https://github.com/grambank/Grambank/wiki/List-of-all-features). If you are a coder looking for new tasks, there is a priority list of in our shared Google Spreadsheet that includes both new languages and revision tasks.
 
 If you are not a project member but want to contribute, [please see this page](https://github.com/grambank/grambank/wiki/Contribute)
 
