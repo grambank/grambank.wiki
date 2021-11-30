@@ -4,7 +4,7 @@ Coders and node leaders submit sheets to Grambank via Git pull requests (PR). Th
 
 In this article, coders can find some information on this process. It briefly introduces GitHub, how to create a pull request (PR), which checks we run on submitted sheets, and how you can make requested edits in the PR thread.
 
-If you have any questions, you can email grambank@shh.mpg.de. Robert, Hedvig or Simon will respond to your questions.
+If you have any questions, you can email grambank@shh.mpg.de. Robert or Hedvig will respond to your questions.
 
 ## GitHub and Git
 
@@ -91,7 +91,7 @@ If you have not already cloned the Grambank repository, under the "File" menu, c
 
 6) Click "Create pull request". This will open a browser window and a pull request thread on GitHub.
 
-7) Select @xrotwang, @HedvigS and @SimonGreenhill as reviewers.
+7) Select @xrotwang and @HedvigS as reviewers.
 
 8) Click "Create pull request". This will create a PR with an associated thread.
 
@@ -134,7 +134,7 @@ remote: Create a pull request for 'BRANCH_NAME' on GitHub by visiting:
 remote:      https://github.com/glottobank/Grambank/pull/new/BRANCH_NAME
 ```
 
-8) Create the PR, selecting @xrotwang and @HedvigS and @SimonGreenhill as reviewers.
+8) Create the PR, selecting @xrotwang and @HedvigS as reviewers.
 
 9) The reviewers will merge and delete branches as appropriate. If everything is alright, the PR will be reviewed and merged without requests for revisions. If there are comments or additional requests by the reviewers, they will comment in the thread. Revisions can then be made in the thread. 
 
