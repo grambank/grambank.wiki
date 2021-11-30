@@ -29,7 +29,7 @@ The remainder of this page outlines how to make PR with each of these methods. C
 Before submitting a sheet, coders should make sure that
 
 1. The **file is correctly named**. It should be named as follows: '**ACRONYM_glottocode**'. For example, if Alena Witzlack-Makarevich has coded Amkoe, her acronym is AWM, and the glottocode for Amkoe is hoaa1235, the file should be called "AWM_hoaa1235.tsv". 
-2. The **file extension should be .tsv or .csv**, not .xlsx, .odt or something else.
+2. The **file extension should be .tsv or .csv**, not .xlsx, .odt or something else. The file should also be tab-separated.
 3. In **every row where there is something in the "Value" column, there should be something in the "Source" column** and vice versa.
 4. In **every row where there is something in the "Comment" column, there should be something in the "Value" column**.
 4. There are **no columns that have missing headers**.
@@ -77,9 +77,11 @@ If you are using a source that is not indexed by Glottolog, please provide as mu
 
 If you have not already downloaded the GitHub desktop app, you can download it [here](https://desktop.github.com). 
 
-If you have not already cloned the Grambank repository, under the "File" menu, click "Clone repository". Under the GitHub.com tab, search for the repos called "glottobank/Grambank". Make sure the "Local path" points somewhere that makes sense to you on your computer. You will now have a folder on your computer called "grambank" that will have all the contents of the Grambank repository, similar to  what you see under [the "Code" tab](https://github.com/glottobank/Grambank) in the web browser interface.
+### Cloning in GitHub desktop
+If you have not already cloned the Grambank repository, under the "File" menu, click "Clone repository". Under the GitHub.com tab, search for the repos called "glottobank/Grambank". Make sure the "Local path" points somewhere that makes sense to you on your computer. You will now have a folder on your computer called "grambank" that will have all the contents of the Grambank repository, similar to what you see under [the "Code" tab](https://github.com/glottobank/Grambank) in the web browser interface.
 
-1) In the top menu in the GitHub desktop app, click the "Branch" menu and select "New branch". Name the branch with your GitHub username and a short representative title. Make sure that the "Current branch" tab in the interface lists your new branch.
+### Adding new files via the GitHub desktop app
+1) In the top menu in the GitHub desktop app, click the "Branch" menu and select "New branch". Name the branch with your GitHub username and a short representative title, i.e. "HS submit hoaa1235". Make sure that the "Current branch" tab in the interface lists your new branch.
 
 2) Move or copy the coding sheet to the folder called "original sheets" in the cloned repository on your machine. If you are making changes to an existing sheet, edit that file in the "original sheets" folder.
 
