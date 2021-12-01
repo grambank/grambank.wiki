@@ -7,7 +7,7 @@ Logical dependencies limit the types of statistical analyses that can be applied
 Four features concerning articles in our dataset are not fully independent of each other:
 
 * GB020 [Are there definite or specific articles?](https://github.com/grambank/Grambank/wiki/GB020)
-* GB021 [Do indefinite nominals commonly have indefinite articles?](https://github.com/grambank/Grambank/wiki/GB021)
+* GB021 [Do indefinite/non-specific nominals commonly have indefinite/non-specific articles?](https://github.com/grambank/Grambank/wiki/GB021)
 * GB022 [Are there prenominal articles?](https://github.com/grambank/Grambank/wiki/GB022)
 * GB023 [Are there postnominal articles?](https://github.com/grambank/Grambank/wiki/GB023)
 
