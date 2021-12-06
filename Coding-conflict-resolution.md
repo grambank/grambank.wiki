@@ -29,7 +29,7 @@ GB021	|0|	False	|	|	|MD-GR-RSI_fiji1243|	Dixon 1988:114	|
 GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 
 ### Steps
-1. Assign yourself to a languoid to review (see sheet "Revision (conflicts)" in [the general GB to do workbook](https://docs.google.com/spreadsheets/d/1cCz3JmiMdLzuINffxjdkPeGy0RjUCOI1inwfwlo23Dk/edit?usp=sharing)
+1. Assign yourself to a languoid to review (see sheet "Revision (conflicts)" in the general GB to do workbook)
 2. Find the relevant sources listed in the merged sheet
 3. Evaluate if the sources are indeed describing the same variety, or if this is an instance where the coding sheets should be assigned to different dialect glottocodes
 4. Review the coding conflict and determine what is the best coding
