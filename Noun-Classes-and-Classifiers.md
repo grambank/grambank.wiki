@@ -1,6 +1,6 @@
 # Overview
 
-Several features in Grambank concern systems of nominal classification such as gender/noun classes and classifiers. For example, [GB198](https://github.com/grambank/grambank/wiki/GB198) (Can an adnominal numeral agree with the noun in gender/noun class?) asks whether the numeral agrees with the gender/noun class of the noun, and [GB057](https://github.com/grambank/grambank/wiki/GB057) (Are there numeral classifiers?) asks whether there are numeral classifiers. Languages which answer 1 for either of these look similar, in that either type will have a morpheme used with the numeral that varies depending on the noun.
+Several features in Grambank concern systems of nominal classification such as noun classe/gender and classifiers. For example, [GB198](https://github.com/grambank/grambank/wiki/GB198) (Can an adnominal numeral agree with the noun in noun class/gender?) asks whether the numeral agrees with the noun class/gender of the noun, and [GB057](https://github.com/grambank/grambank/wiki/GB057) (Are there numeral classifiers?) asks whether there are numeral classifiers. Languages which answer 1 for either of these look similar, in that either type will have a morpheme used with the numeral that varies depending on the noun.
 
 Japanese (ISO 639-3: jpn, Glottolog: nucl1643) has numeral classifiers (Haspelmath 2018:4). In the following example, _-biki_ is a numeral classifier, and _inu_ 'dog’ belongs to the class of nouns that _-biki_ is used with. Japanese has been coded 1 for GB057.
 
