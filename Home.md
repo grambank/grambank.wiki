@@ -88,6 +88,8 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     5.8 [FAQ (coders)](https://github.com/grambank/grambank/wiki/FAQ-(coders))
 
+    5.9 [Leaving the Grambank team](https://github.com/grambank/grambank/wiki/Leaving-grambank-as-a-coder)
+
 # Contributors
 
 The following people wrote this wiki:
