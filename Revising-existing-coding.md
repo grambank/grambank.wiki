@@ -30,7 +30,7 @@ If there is more than one tsv-file with the relevant glottocode in the "original
 
 We recommend that you **make changes to sheets with [LibreOffice Calc](https://www.libreoffice.org/discover/calc/)**. 
 
-Do not edit the file name of the sheet. Instead, for every row you edit, you should **add your [coder initials](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) to the "Contributed_Datapoints" column**. This applies to all kinds of changes, including improving the way a source is referenced and correcting typos. In cases where a feature value is changed, it is also necessary to update the comment field. This is particularly important when correcting imported datapoints.
+Do not edit the file name of the sheet. Instead, for every row you edit, you should **add your [coder initials](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) to the "Contributed_Datapoints" column**. This applies to all kinds of changes, including improving the way a source is referenced and correcting typos. In cases where a feature value is changed, it is also necessary to update the comment field. This is particularly important when correcting imported datapoints. If someone elses initals are already there, just tack your abbreviation on after a space: "MM" -> "MM HS".
 
 If you re-evaluate existing coding, **indicate this in the comment section** by typing a comment relating to the specific situation (for example, "no mention of gender" or "pronouns do not mark masc/fem"). If there is an "autotranslated" comment and you have investigated the issue on your own, **remove the "autotranslated" part** and replace it with a new comment. 
 
