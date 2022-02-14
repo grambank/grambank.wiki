@@ -1,8 +1,8 @@
 ## Logical dependencies in Grambank
 
-A logical dependency is a situation where the presence of on phenomenon necessarily predicts the presence of another. For example, we could define two features (a) and (b), where (a) encodes the presence of a noun class system (1 means that it is present; 0 means that it is absent), and (b) encodes whether there is a noun class for plants (1 means that such a feature exists; 0 means that it does not exist). If (a) is coded 0, then (b) is also necessarily coded 0: if there is no noun class system, there logically cannot be a noun class for plants. 
+A logical dependency is a situation where the presence of one phenomenon necessarily predicts the presence of another. For example, we could define two features (a) and (b), where (a) encodes the presence of a noun class system (1 means that it is present; 0 means that it is absent), and (b) encodes whether there is a noun class for plants (1 means that such a feature exists; 0 means that it does not exist). If (a) is coded 0, then (b) is also necessarily coded 0: if there is no noun class system, there logically cannot be a noun class for plants. 
 
-Logical dependencies limit the types of statistical analyses that can be applied to a dataset. For this reason, we try to avoid logical dependencies in Grambank. The Grambank questionnaire has inherited features from [a number of earlier questionnaires](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire). Some of these questionnaires included logically dependent features. From a set of over 400 features from these other surveys, we selected only logically independent features. Adding a number of new questions, we arrived at a smaller number of 195 features.
+Logical dependencies limit the types of statistical analyses that can be applied to a dataset. For this reason, we try to avoid logical dependencies in Grambank. The Grambank questionnaire has inherited features from [a number of earlier questionnaires](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire). Some of these questionnaires included logically dependent features. From a set of over 400 features from these other surveys, we pruned away logically dependent features. We then also added a number of new questions and finally we arrived at 195 features.
 
 Four features concerning articles in our dataset are not fully independent of each other:
 
@@ -12,6 +12,18 @@ Four features concerning articles in our dataset are not fully independent of ea
 * GB023 [Are there postnominal articles?](https://github.com/grambank/Grambank/wiki/GB023)
 
 In practice, a 'yes' for either GB022 and/or GB023 necessarily results in a 'yes' for either GB020 or GB021. If there are prenominal or postnominal articles, then there are also definite or indefinite articles. In theory, however, this depends on one's understanding what an 'indefinite article' is. A language could have an indefinite article that is not commonly used, one that is for example equivalent to the English existential quantifiers *any* or *some*. In this case, the indefinite article would trigger a 1 in GB022 or GB023, but not in GB022.
+
+There are also two sets, outlined below, where it is impossible for a language to be coded as 0 for all features. It is not possible to have no word order whatsoever, and to not have at least one alignment system. For more on the specifics of this, visit the respective articles.
+
+**Transitive verb-order set**
+* [GB131 Is a pragmatically unmarked constituent order verb-initial for transitive clauses?](https://github.com/grambank/Grambank/wiki/GB131)
+* [GB132 Is a pragmatically unmarked constituent order verb-medial for transitive clauses?](https://github.com/grambank/Grambank/wiki/GB132)
+* [GB133 Is a pragmatically unmarked constituent order verb-final for transitive clauses?](https://github.com/grambank/Grambank/wiki/GB133)
+
+**Alingment set**
+* [GB408 Is there any accusative alignment of flagging?](https://github.com/grambank/Grambank/wiki/GB408)
+* [GB409 Is there any ergative alignment of flagging?](https://github.com/grambank/Grambank/wiki/GB409)
+* [GB410 Is there any neutral alignment of flagging?](https://github.com/grambank/Grambank/wiki/GB410)
 
 ## Logical dependencies between Grambank and other databases
 
