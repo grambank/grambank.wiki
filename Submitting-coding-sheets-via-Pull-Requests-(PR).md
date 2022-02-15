@@ -59,8 +59,7 @@ We use basic utf-8 character encoding. If you use Libreoffice, you will see this
 
 UTF-8 can accommodate essentially all non-ASCII characters (basically letters besides A-z) you may want to use. However, if you save it in non-UTF-8 it is possible that problems arise when converting to UTF-8.
 
-If you can avoid it, please don't use smart quotes.
-
+If you can avoid it, please don't use smart quotes. And please do not use line breaks inside cells.
 
 **A note on sources**
 
