@@ -35,6 +35,7 @@ Before submitting a sheet, coders should make sure that
 4. There are **no columns that have missing headers**.
 5. The **allowable characters** in the Value column are either **0, 1, ?, 2, 3 and 4**. '1?' and other combinations are _not_ allowed.
 6. Citations are in line with [this format](https://github.com/grambank/Grambank/wiki/Referencing-sources-in-Grambank).
+7. The encoding of the file is in utf-8
 
 **Some notes on file naming**:
 
@@ -43,11 +44,23 @@ Before submitting a sheet, coders should make sure that
 * If there is more than one main coder, the acronyms should be separated with dashes. For example, "CB-PE_acha1250.tsv" is coded by CB and PE. 
 * In revised sheets, coders do not add their acronym to the file name. They add a new column "Contributed_Datapoints" and add their acronym in that column to each feature they contributed to. See [this page](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for more on revisions.
 
-**Some notes on file extensions**
+**Some notes spreadsheet programs**
 
-* Coders can use any spreadsheet editing program (Numbers, Excel, Google Spreadsheets, OpenOffice, etc). However, **we recommend using the Open Source program [Libreoffice](http://www.libreoffice.org)**. It is similar in layout and functions to Excel, but it is ore explicit when it comes to saving and reading in files. This reduces the chance that something goes wrong with character encoding.
+* Coders can use any spreadsheet editing program (Numbers, Excel, Google Spreadsheets, OpenOffice, etc). However, **we recommend using the Open Source program [Libreoffice](http://www.libreoffice.org)**. It is similar in layout and functions to Excel, but it is more explicit when it comes to saving and reading in files. This reduces the chance that something goes wrong with character encoding.
 * See [this guide](http://en.excel-excel-excel.com/1112/) on how to save as tsv or csv-files in **Excel**. 
 * If the file is saved as .csv, it will be converted to .tsv before it is merged.
+
+If you use excel and have for example french as the default language on your machine, it will save csv-files with semi-colons instead of commas. This introduces problems when we use semi-colons elsewhere. Tabs on the other hand, which is what tsv-files use, are not as easily mixed up with other characters.
+
+The _easiest_ way to conform to the technical specifications is to use Libreoffice and open the [the blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv) as a tsv-file and save it as a tsv-file. If you make it into a csv, excel or ods-file in between you can introduce complications. You can still filter and hide columns when you open tsv-files in Libreoffice, it just won't remember it next them you open it.
+
+**Some notes on encoding**
+We use basic utf-8 character encoding. If you use Libreoffice, you will see this when you open a sheet and when you set specifications when you first save a sheet. 
+
+UTF-8 can accommodate essentially all non-ASCII characters (basically letters besides A-z) you may want to use. However, if you save it in non-UTF-8 it is possible that problems arise when converting to UTF-8.
+
+If you can avoid it, please don't use smart quotes.
+
 
 **A note on sources**
 
