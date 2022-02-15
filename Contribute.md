@@ -4,6 +4,8 @@ We are open to contributions of languages currently not included, or suggestions
 
 The questionnaire and project involves particular terminology and procedures that require training to fully understand. This wiki outlines most of the material, but we recognize that this can be a lot to take in for an outsider. We have trained coders who can communicate with you and take you through the questionnaire and procedures.
 
-File an [issue here](https://github.com/grambank/grambank/issues/new/choose) or contact us at grambank@shh.mpg.de to discuss further.
+To get in touch with us concerning contributing, please file an [issue here](https://github.com/grambank/grambank/issues/new/choose) or contact us at [grambank_admin@eva.mpg.de](mailto:grambank_admin@eva.mpg.de) to discuss further.
 
-If you want to file or discuss more than 10 data-points, we strongly encourage you to first fill out your suggestions in a spreadsheet form. We have [a blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv)that you can use. 
+**If you want to file or discuss more than 10 data-points,** we strongly encourage you to first fill out your suggestions in a spreadsheet form. We have [a blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv)that you can use. 
+
+Thank you for your interest in our database and the generosity you show us by contributing!
