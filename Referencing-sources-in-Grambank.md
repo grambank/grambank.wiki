@@ -39,7 +39,7 @@ Jeremy Collins (p.c. 2017)
 ```
 
 ## More than one author
-If there is more than one author, their last names should be separated by 'and'. If there is a great number of authors, copy paste the list of their names as represented in the 'Name' column on [Glottolog](https://glottolog.org/langdoc).
+If there is more than one author, their last names should be separated by 'and'. If there is a great number of authors, copy-paste the list of their names as represented in the 'Name' column on [Glottolog](https://glottolog.org/langdoc). It is also possible to use commas for separating multiple authors.
 
 ## Page numbers
 The page is the page number as represented inside the publication, not the page of a PDF-document. If more than one page is relevant and the page range is continuous, use a dash '-' to indicate the range. For example:
