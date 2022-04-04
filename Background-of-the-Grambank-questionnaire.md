@@ -69,7 +69,7 @@ Grambank largely consists of features adapted from other surveys.
 
 The first survey was designed in 2005, by Terrill, Dunn, Levinson, Lindström and Reesink, for the Eurocores OMLL project *Pioneers of Island Melanesia* (Dunn et al. 2005). The features made up the questionnaire that is sometimes called the **"Pioneers Questionnaire"**. The features were selected to investigate common characteristics of various Austronesian and Papuan lineages. The set was improved for a second version of the questionnaire (Dunn et al. 2008). Later, in Reesink et al. (2009), the questionnaire was overhauled and the database expanded to include Australian and Andamanese languages. The new questionnaire was called the **Sahul** questionnaire (cf. Reesink & Dunn 2012: 40).
 
-The following people advised during the creation of the Pioneers and Sahul questionnaires: Sjef Barbiers, Milly Crevels, Nick Evans, Rob Goedemans, Eva Lindström, Pieter Muysken, Gunter Senft, Leon Stassen and Hein van der Voort.
+The following people advised during the creation of the Pioneers and Sahul questionnaires: Sjef Barbiers, Mily Crevels, Nick Evans, Rob Goedemans, Eva Lindström, Pieter Muysken, Gunter Senft, Leon Stassen and Hein van der Voort.
 
 Later, plans were made to expand the Sahul questionnaire, both adding new features and expanding the scope of the database to include African languages. The resulting project, the **Nijmegen Typological Survey**, was the direct predecessor of Grambank, which now has a global scope and has the additional ambition to only include logically independent grammatical features.
 
