@@ -77,7 +77,7 @@ If you are using a source that is not indexed by Glottolog, please provide as mu
 
 5) Under the text boxes, tick the option "Create a new branch for this commit and start a pull request." Leave the branch name as it is.
 
-6) click "Commit changes". 
+6) click "Propose changes". 
 
 8) In the right sidebar, select @xrotwang and @HedvigS as reviewers.
 
