@@ -32,10 +32,11 @@ GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 1. Assign yourself to a languoid to review (see sheet "Revision (conflicts)" in the general GB to do workbook)
 2. Find the relevant sources listed in the merged sheet
 3. Evaluate if the sources are indeed describing the same variety, or if this is an instance where the coding sheets should be assigned to different dialect glottocodes
-4. Review the coding conflict and determine what is the best coding
+4. Review the coding conflict and determine what is the best coding. Follow the same principles as [revisions](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for Git workflow, i.e.: don't move the file, don't reorder the file, make PR and tag reviewers.
 5a. If the best coding is one that exists in the sheet, mark that as "True" in the select column, mark your initials in "Contributed_Datapoint"
 5b. If the best coding is not one that is already in the sheet, make a new row, leave Sheet empty and mark that row as "True" in the select column, mark your initials in `Contributed_Datapoint`
-6. Determine the reason for the conflict. See list of pre-determined reasons below
+6. Determine the reason for the conflict. See list of pre-determined reasons below.
+7. Make a PR.
 
 ### Reasons for conflicts
 
