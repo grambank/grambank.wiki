@@ -76,7 +76,7 @@ Lichtenberk 1979:in passim; Shaver_relaciones 1982:25; Hovdhaugen and Mosel 1992
 ```
 
 ## Citing someone who is citing someone
-If you are citing someone who is in their turn getting the information from somewhere else, please cite the source you are reading and put the other information in the comment. For example, if Chan (2019) has information on the numeral system of a certain language and this comes from Mead (2020) you are to put `"Chan 2019"` as the source and `"Mead 2020 via Chan 2019"`.
+If you are citing someone who is in their turn getting the information from somewhere else, please cite the source you are reading and put the other information in the comment. For example, if Chan (2019) has information on the numeral system of a certain language and this comes from Mead (2020) you are to put `"Chan 2019"` as the source and `"Mead 2020 via Chan 2019"` in the comment field.
 
 If you can locate the secondary source and cite that instead, that is preferable. I.e. in the example above it would be good to locate Mead (2020).
 
