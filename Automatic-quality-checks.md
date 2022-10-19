@@ -1,6 +1,6 @@
 ## Description of conditions [pygrambank](https://github.com/grambank/pygrambank) commands check Grambank language coding sheets for
 
-There are two pygrambank commands that are run on language coding sheets upon submission to do a basic quality check: `sourcelookup` and `describe` (which calls `check`).
+When coders submit language sheets to Grambank (new or old) we run some python on them to check for some basic quality conditions. If there are errors or warnings, this is relayed back to the coder and we work to resolve it before merging into the database. There are two pygrambank commands that are run on language coding sheets upon submission to do a basic quality check: `sourcelookup` and `describe` (which calls `check`).
 
 ### describe
 The coding sheet need to satisfy the following conditions:
