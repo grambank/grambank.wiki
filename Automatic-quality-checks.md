@@ -6,6 +6,7 @@ You can also read more about our workflow here:
 * [Basics of coding](https://github.com/grambank/grambank/wiki/Basics-of-coding-Grambank)
 * [Submitting via GitHub Pull Requests](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
 * [Referencing sources](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank)
+* [CLDf and git reposes](https://github.com/grambank/grambank/wiki/CLDF-and-Git-reposes#grambank-cldf)
 
 ### describe (check of Value and Comment)
 The coding sheet need to satisfy the following conditions:
