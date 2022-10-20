@@ -8,6 +8,7 @@ Based on Grambank, here are some principles for the construction of typological 
 * assign each feature a unique ID. It does not need to meaningful or follow in a neat sequential order with other features. It needs to be unique and stable
 * Order of features and datapoints is irrelevant. No description or data point comment should contain "as above". Users may reorder or subset data.
 * specify valid values for each feature clearly
+* release your data as CLDF (possible in addition to other formats). [You don't need to curate your CLDF as data from the start.](https://github.com/grambank/grambank/wiki/CLDF-and-Git-reposes)
 * nominate an expert for each feature who has the final say on definitions and applications 
 * code languages/dialects/doculects in separate sheets with at least these columns: Feature_ID, Value, Comment, Source
 * keep track of who did what by assigning everyone an abbreviation and use this explicitly directly in sheets rows or filenames to indicate who did what
