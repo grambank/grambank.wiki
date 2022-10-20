@@ -3,7 +3,7 @@ Grambank is released as  CLDF-dataset. This means that the published released ve
 
 Not all data in the full raw Grambank dataset is in the released CLDF-version. For example, we exclude a) non-active features (i.e. [old inherited features](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire#questionnaire-history) that aren't in the 195-feature set) and b) invalid datapoints (incorrect feature values like "1?" or with incorrect sources). 
 
-The CLDF-dataset is found [here](https://github.com/grambank/grambank). - *NOTE: NOT RELEASED YET*
+The CLDF-dataset is found [here](https://github.com/grambank/grambank). - *NOTE: NOT RELEASED YET [2022-10-20]*
 
 ## Raw Grambank
 The full raw Grambank dataset is what we work with on a daily basis, adding new data points, revising data points etc. It is not public. Coders and collaborators can access it [here](https://github.com/glottobank/Grambank). This is the direct basis for the grambank-cldf dataset.
