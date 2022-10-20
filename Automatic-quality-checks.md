@@ -2,14 +2,23 @@
 
 When coders submit language sheets to Grambank (new or old) we run some python on them to check for some basic quality conditions. If there are errors or warnings, this is relayed back to the coder and we work to resolve them before merging the coding into the database. There are two pygrambank commands that are run on language coding sheets upon submission to do a basic quality check: `sourcelookup` and `describe` (which calls `check`). The first pertains to the Sources referenced in the sheet and the second to the Value and Comment columns.
 
+We do these checks to ensure that basic small errors that sometimes creep in simply due to human nature are avoided. We value our coders for their expertise in linguistics literature, grammatical jargon, analytical capabilities etc. We understand that typos and errors happen, and this is how we avoid a lot of them in an easy fashion. You can also read more about our workflow here:
+
+* [Basics of coding](https://github.com/grambank/grambank/wiki/Basics-of-coding-Grambank)
+* [Submitting via GitHub Pull Requests](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
+* [Referencing sources](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank)
+
 ### describe (check of Value and Comment)
 The coding sheet need to satisfy the following conditions:
 
 * the filename is correct (valid coder abbreivation + underscore + valid glottocode .tsv)
 * the coding sheet is separated by tabs (not commas)
+* the character encoding is UTF8
 * there are (at least) three columns named: Value, Comment and Source
 * the values are valid (i.e. 1, 0, ?, 2, 3 depending on feature)
 * if the column "Contributed_datapoint" is filled out, it contains valid coder abbreviations
+* there are no columns with missing headers
+* there are no instances of a Value without a Source, or a Source without a Value
 
 Some combinations of codings are deemed impossible or rare and are flagged as such:
 
@@ -20,7 +29,7 @@ Some combinations of codings are deemed impossible or rare and are flagged as su
 - A value of 1 for GB026, GB303, GB320, GB166, GB197, GB129, GB285, GB336, GB260, GB165 or GB319 requires a comment
 
 ### sourcelookup (check of Source)
-Each coding sheet should have a column called "Source". The pygrambank sourcelookup command takes the content in this field (split by semi-colons if more than our source is listed) and attempts to match each source to a bibtex entry in either [gb.bib](https://github.com/glottobank/Grambank/blob/master/gb.bib) or [hh.bib](https://github.com/glottolog/glottolog/blob/master/references/bibtex/hh.bib) (one of glottolog's bibliographies). The match is depedent on author (or editor) name(s) and year. For the match to be successful there needs to be a field in the bibtex-entry called `lgcode` which contains a glottocode or ISO 639-3 code that matches to the glottocode in the filename of the coding sheet.
+Each coding sheet should have a column called "Source". The pygrambank sourcelookup command takes the content in this field (split by semi-colons if more than our source is listed) and attempts to match each source to a bibtex entry in either [gb.bib](https://github.com/glottobank/Grambank/blob/master/gb.bib) or [hh.bib](https://github.com/glottolog/glottolog/blob/master/references/bibtex/hh.bib) (one of glottolog's bibliographies). The match is dependent on author (or editor) name(s) and year. For the match to be successful there needs to be a field in the bibtex-entry called `lgcode` which contains a glottocode or ISO 639-3 code that matches to the glottocode in the filename of the coding sheet.
 
 If there is more than one publication with the same author(s), year and lgcode we differentiate them by using a unique word from the title. This is done by author_UNIQUE WORD YEAR, for example: `Shaver_relaciones 1982`. 
 
