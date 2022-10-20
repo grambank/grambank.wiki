@@ -1,8 +1,8 @@
 ## Description of conditions [pygrambank](https://github.com/grambank/pygrambank) commands check Grambank language coding sheets for
 
-When coders submit language sheets to Grambank (new or old) we run some python on them to check for some basic quality conditions. If there are errors or warnings, this is relayed back to the coder and we work to resolve it before merging into the database. There are two pygrambank commands that are run on language coding sheets upon submission to do a basic quality check: `sourcelookup` and `describe` (which calls `check`).
+When coders submit language sheets to Grambank (new or old) we run some python on them to check for some basic quality conditions. If there are errors or warnings, this is relayed back to the coder and we work to resolve them before merging the coding into the database. There are two pygrambank commands that are run on language coding sheets upon submission to do a basic quality check: `sourcelookup` and `describe` (which calls `check`). The first pertains to the Sources referenced in the sheet and the second to the Value and Comment columns.
 
-### describe
+### describe (check of Value and Comment)
 The coding sheet need to satisfy the following conditions:
 
 * the filename is correct (valid coder abbreivation + underscore + valid glottocode .tsv)
@@ -19,7 +19,7 @@ Some combinations of codings are deemed impossible or rare and are flagged as su
 - if GB333, GB334, GB335, and GB336 are all 0, these value rows require a comment
 - A value of 1 for GB026, GB303, GB320, GB166, GB197, GB129, GB285, GB336, GB260, GB165 or GB319 requires a comment
 
-### sourcelookup
+### sourcelookup (check of Source)
 Each coding sheet should have a column called "Source". The pygrambank sourcelookup command takes the content in this field (split by semi-colons if more than our source is listed) and attempts to match each source to a bibtex entry in either [gb.bib](https://github.com/glottobank/Grambank/blob/master/gb.bib) or [hh.bib](https://github.com/glottolog/glottolog/blob/master/references/bibtex/hh.bib) (one of glottolog's bibliographies). The match is depedent on author (or editor) name(s) and year. For the match to be successful there needs to be a field in the bibtex-entry called `lgcode` which contains a glottocode or ISO 639-3 code that matches to the glottocode in the filename of the coding sheet.
 
 If there is more than one publication with the same author(s), year and lgcode we differentiate them by using a unique word from the title. This is done by author_UNIQUE WORD YEAR, for example: `Shaver_relaciones 1982`. 
