@@ -12,7 +12,7 @@ Based on Grambank, here are some principles for the construction of typological 
 * nominate an expert for each feature who has the final say on definitions and applications 
 * code languages/dialects/doculects in separate sheets with at least these columns: Feature_ID, Value, Comment, Source
 * keep track of who did what by assigning everyone an abbreviation and use this explicitly directly in sheets rows or filenames to indicate who did what
-* supply a bibliography file for additional sources consulted that aren’t in hh.bib or gb.bib
+* have a bibTeX-file with all references cited. You can use hh.bib and/or gb.bib in addition if that is useful
 * for each datapoint, specify the source used (including page). avoid using personal correspondence-referencing when possible
 * do basic sanity checks at every submission of new coding ([see our automatic checks here](https://github.com/grambank/grambank/wiki/Automatic-quality-checks))
    - can every source be mapped to a reference in a bibliography? [more guidelines on referencing here](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank)
