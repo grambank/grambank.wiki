@@ -11,6 +11,14 @@ The coding sheet need to satisfy the following conditions:
 * the values are valid (i.e. 1, 0, ?, 2, 3 depending on feature)
 * if the column "Contributed_datapoint" is filled out, it contains valid coder abbreviations
 
+Some combinations of codings are deemed impossible or rare and are flagged as such:
+
+- GB408, GB409, and GB410 can't all be 0
+- GB131, GB132, and GB133 can't all be 0
+- GB309 can't be 1 if GB083, GB084, GB121 and GB521 are all 0
+- if GB333, GB334, GB335, and GB336 are all 0, these value rows require a comment
+- A value of 1 for GB026, GB303, GB320, GB166, GB197, GB129, GB285, GB336, GB260, GB165 or GB319 requires a comment
+
 ### sourcelookup
 Each coding sheet should have a column called "Source". The pygrambank sourcelookup command takes the content in this field (split by semi-colons if more than our source is listed) and attempts to match each source to a bibtex entry in either [gb.bib](https://github.com/glottobank/Grambank/blob/master/gb.bib) or [hh.bib](https://github.com/glottolog/glottolog/blob/master/references/bibtex/hh.bib) (one of glottolog's bibliographies). The match is depedent on author (or editor) name(s) and year. For the match to be successful there needs to be a field in the bibtex-entry called `lgcode` which contains a glottocode or ISO 639-3 code that matches to the glottocode in the filename of the coding sheet.
 
