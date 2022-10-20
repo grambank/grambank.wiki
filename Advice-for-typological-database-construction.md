@@ -1,10 +1,11 @@
 Based on Grambank, here are some principles for the construction of typological databases that we recommend other projects consider:
 
 * consider the specific research questions you want to address *first* before designing features
-* write a short and a medium length descriptions for each feature that is practically oriented. Review our Grambank feature wiki  articles as a suggestion for format
+* write a short and a medium length descriptions for each feature that is practically oriented and continuously updated. Review our [Grambank feature wiki  articles](https://github.com/grambank/grambank/wiki/List-of-all-features) as a suggestion for format
 * when you can, opt for aggregating data later. For example, have a set of several binary features instead of one asking for what the "major" strategy is
 * avoid features or feature values that capture "other" options
 * assign each feature a unique ID. It does not need to meaningful or follow in a neat sequential order with other features. It needs to be unique and stable
+* Order of features and datapoints is irrelevant. No description or data point comment should contain "as above". Users may reorder or subset data.
 * specify valid values for each feature clearly
 * nominate an expert for each feature who has the final say on definitions and applications 
 * code languages/dialects/doculects in separate sheets with at least these columns: Feature_ID, Value, Comment, Source
