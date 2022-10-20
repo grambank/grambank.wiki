@@ -12,7 +12,7 @@ The coding sheet need to satisfy the following conditions:
 * if the column "Contributed_datapoint" is filled out, it contains valid coder abbreviations
 
 ### sourcelookup
-Each coding sheet should have a column called "Source". The pygrambank sourcelookup command takes the content in this field (split by semi-colons if more than our source is listed) and attempts to match each source to a bibtex entry in either gb.bib or hh.bib (one of glottolog's bibliographies). The match is depedant on author name(s) and year. For the match to be succesful there needs to be a field in the bibtecx-entry called `lgcode` which contains a glottocode or ISO 639-3 code that matches to the glottocode in the filename of the coding sheet.
+Each coding sheet should have a column called "Source". The pygrambank sourcelookup command takes the content in this field (split by semi-colons if more than our source is listed) and attempts to match each source to a bibtex entry in either [gb.bib](https://github.com/glottobank/Grambank/blob/master/gb.bib) or [hh.bib](https://github.com/glottolog/glottolog/blob/master/references/bibtex/hh.bib) (one of glottolog's bibliographies). The match is depedent on author (or editor) name(s) and year. For the match to be successful there needs to be a field in the bibtex-entry called `lgcode` which contains a glottocode or ISO 639-3 code that matches to the glottocode in the filename of the coding sheet.
 
 If there is more than one publication with the same author(s), year and lgcode we differentiate them by using a unique word from the title. This is done by author_UNIQUE WORD YEAR, for example: `Shaver_relaciones 1982`. 
 
