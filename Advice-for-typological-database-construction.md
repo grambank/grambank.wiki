@@ -13,11 +13,10 @@ Based on Grambank, here are some principles for the construction of typological 
 * supply a bibliography file for additional sources consulted that aren’t in hh.bib or gb.bib
 * for each datapoint, specify the source used (including page). avoid using personal correspondence-referencing when possible
 * do basic sanity checks at every submission of new coding ([see our automatic checks here](https://github.com/grambank/grambank/wiki/Automatic-quality-checks))
-   - does every source referenced exist in either a bib-file of yours or hh.bib?
-   - does that reference describe that language?
-   - [more guidelines on referencing here](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank)
-   - all are values valid
-* outline a clear workflow for who does what in terms of coding, quality control and curation - including potentially setting an end-point for when the dataset isn’t curated anymore
+   - can every source be mapped to a reference in a bibliography? [more guidelines on referencing here](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank)
+   - all are values valid?
+   - does every value have a source?
+* outline a clear workflow for who does what in terms of coding, quality control, project mangement and curation - including potentially setting an end-point for when the dataset isn’t curated anymore
 * have regular meetings for everyone involved in data collection where people can discuss difficulties in coding
    - don't discuss problems immediately when they occur in person or over email, make dedicated time for it in everyone's schedule
    - have one document with an agenda that everyone can edit where people add issues they have
