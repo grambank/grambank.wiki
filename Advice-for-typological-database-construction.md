@@ -4,6 +4,7 @@ Based on Grambank, here are some principles for the construction of typological 
 * do a pilot of the questionnaire before taking on the full sample you want to cover. make a smaller language sample, go through all of the features for that set and revisit anywhere you need to change definitions, tighten up documentation etc.
 * write a short and a medium length descriptions for each feature that is practically oriented and continuously updated. Review our [Grambank feature wiki  articles](https://github.com/grambank/grambank/wiki/List-of-all-features) as a suggestion for format
 * when you can, opt for aggregating data later. For example, have a set of several binary features instead of one asking for what the "major" strategy is
+* consider incorporating coding of form as well as pattern, i.e. when you ask "is there a past tense suffix?" also have a space to type in what the actual suffix looks like
 * consider if you can incorporate confidence in coding or proportion of variation as an extra variable for each data point (see APiCS section on relative importance [here](https://apics-online.info/about))
 * avoid features or feature values that capture "other" options
 * assign each feature a unique ID. It does not need to meaningful or follow in a neat sequential order with other features. It needs to be unique and stable
