@@ -6,6 +6,6 @@ The questionnaire and project involves particular terminology and procedures tha
 
 To get in touch with us concerning contributing, please file an [issue here](https://github.com/grambank/grambank/issues/new/choose) or contact us at [grambank_admin@eva.mpg.de](mailto:grambank_admin@eva.mpg.de) to discuss further. Please note that we want to refer to specific sources for our coding, so make explicit what references you are using.
 
-**If you want to file or discuss more than 10 data-points,** we strongly encourage you to first fill out your suggestions in a spreadsheet form. We have [a blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv) that you can use. 
+**If you want to file or discuss more than 5 data-points,** we strongly encourage you to first fill out your suggestions in a spreadsheet form. We have [a blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv) that you can use. Use the columns Value (for the new proposed value), Source (for the source you used) and Comment (for any comments you want to give to the datapoint).
 
 Thank you for your interest in our database and the generosity you show us by contributing!
