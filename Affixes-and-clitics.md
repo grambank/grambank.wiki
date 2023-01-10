@@ -5,3 +5,5 @@ Many features are concerned with affixes and clitics. Both affixes and clitics a
 - Clitics may occur with different types of host categories (e.g. with a noun or with an adjective, depending on which comes last in the noun phrase). In practice, one could say that affixes mark individual words, while clitics mark whole phrases or even whole clauses. Proclitics precede their host constituent; enclitics follow their host constituent.
 
 Many features in Grambank concern both affixes and clitics. The features on prepositions and postpositions are special in this regard: proclitics count as prepositions and enclitics count as postpositions. Since affixes generally mark individual words and not whole phrases, they do not count as adpositions.
+
+In Grambank, circumfixes are counted as combinations of affixes. If one of the elements of a circumfix precedes the host it attaches to, we treat it as a prefix. If one of the elements of a circumfix precedes the host it attaches to, we treat it as a suffix.
