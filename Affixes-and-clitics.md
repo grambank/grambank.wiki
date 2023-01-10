@@ -6,4 +6,4 @@ Many features are concerned with affixes and clitics. Both affixes and clitics a
 
 Many features in Grambank concern both affixes and clitics. The features on prepositions and postpositions are special in this regard: proclitics count as prepositions and enclitics count as postpositions. Since affixes generally mark individual words and not whole phrases, they do not count as adpositions.
 
-Grambank the separate elements of circumfixes as affixes. If one of the elements of a circumfix precedes the host it attaches to, we treat it as a prefix. If one of the elements of a circumfix precedes the host it attaches to, we treat it as a suffix.
+Grambank counts the separate elements of circumfixes as affixes. If one of the elements of a circumfix precedes the host it attaches to, we treat it as a prefix. If one of the elements of a circumfix precedes the host it attaches to, we treat it as a suffix.
