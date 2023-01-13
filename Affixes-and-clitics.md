@@ -1,4 +1,4 @@
-Many features are concerned with affixes and clitics. Both affixes and clitics are [phonologically bound](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence) to a neighboring element. The difference between affixes and clitics lies in the different types of items they can attach to:
+Many features are concerned with affixes and clitics. Both affixes and clitics are [phonologically bound](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence) to a neighbouring element. The difference between affixes and clitics lies in the different types of items they can attach to:
 
 - Affixes combine with hosts belonging to just one grammatical category (e.g. only with nouns or only with verbs). Prefixes precede their host; suffixes follow their host.
 
@@ -8,4 +8,4 @@ Many features in Grambank concern both affixes and clitics. The features on prep
 
 Grambank counts the separate elements of circumfixes as affixes. If one of the elements of a circumfix precedes the host it attaches to, we treat it as a prefix. If one of the elements of a circumfix follows the host it attaches to, we treat it as a suffix.
 
-
+Grambank does not count nonconcatenative morphology (e.g., ablaut) as affixation.
