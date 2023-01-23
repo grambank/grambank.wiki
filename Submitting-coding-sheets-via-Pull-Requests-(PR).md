@@ -49,15 +49,15 @@ All submitted coding sheets are evaluated by pygrambank commands, [see more here
 **Some notes spreadsheet programs**
 
 * Coders can use any spreadsheet editing program (Numbers, Excel, Google Spreadsheets, OpenOffice, etc). However, **we recommend using the Open Source program [Libreoffice](http://www.libreoffice.org)**. It is similar in layout and functions to Excel, but it is more explicit when it comes to saving and reading in files. This reduces the chance that something goes wrong with character encoding.
-* See [this guide](http://en.excel-excel-excel.com/1112/) on how to save as tsv or csv-files in **Excel**. 
+* See [this guide](https://support.microsoft.com/en-us/office/save-a-workbook-to-text-format-txt-or-csv-3e9a9d6c-70da-4255-aa28-fcacf1f081e6) on how to save as tsv or csv-files in **Excel**. 
 * If the file is saved as .csv, it will be converted to .tsv before it is merged.
 
-If you use excel and have for example french as the default language on your machine, it will save csv-files with semi-colons instead of commas. This introduces problems when we use semi-colons elsewhere. Tabs on the other hand, which is what tsv-files use, are not as easily mixed up with other characters.
+If you use Excel and have for example French as the default language on your machine, it will save csv-files with semi-colons instead of commas. This introduces problems when we use semi-colons elsewhere. Tabs on the other hand, which is what tsv-files use, are not as easily mixed up with other characters.
 
-The _easiest_ way to conform to the technical specifications is to use Libreoffice and open the [the blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv) as a tsv-file and save it as a tsv-file. If you make it into a csv, excel or ods-file in between you can introduce complications. You can still filter and hide columns when you open tsv-files in Libreoffice, it just won't remember it next them you open it.
+The _easiest_ way to conform to the technical specifications is to use Libreoffice and open the [the blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv) as a tsv-file and save it as a tsv-file. If you make it into a csv, Excel or ods-file in between you can introduce complications. You can still filter and hide columns when you open tsv-files in Libreoffice, it just won't remember it next them you open it.
 
 **Some notes on encoding**
-We use basic utf-8 character encoding. If you use Libreoffice, you will see this when you open a sheet and when you set specifications when you first save a sheet. 
+We use basic utf-8 character encoding. If you use Libreoffice, you will see this when you open a sheet and set specifications when you first save a sheet. 
 
 UTF-8 can accommodate essentially all non-ASCII characters (basically letters besides A-z) you may want to use. However, if you save it in non-UTF-8 it is possible that problems arise when converting to UTF-8.
 
