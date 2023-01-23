@@ -1,4 +1,4 @@
-In the grambank project we have lots of coders. There comes a time where people transition out of the project, maybe to work outside academia, do a PhD or to pursue something else. We're very happy that you were a part of the project for as long as you were, and we wish you the best on your onwards travels!
+In the Grambank project we have lots of coders. There comes a time where people transition out of the project, maybe to work outside academia, do a PhD or to pursue something else. We're very happy that you were a part of the project for as long as you were, and we wish you the best on your onwards travels!
 
 Here is a check-list of what to do as you're leaving the project:
 
