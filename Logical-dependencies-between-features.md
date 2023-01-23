@@ -27,7 +27,7 @@ There are also two sets, outlined below, where it is impossible for a language t
 
 ## Logical dependencies between Grambank and other databases
 
-At various stages in the project, we have tried to map logical dependencies between Grambank features, features in the [databases that precede Grambank](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire), and other cross-linguistic databases. An overview of these mappings can be found [here](https://github.com/glottobank/Dependencies-and-mappings-in-cross-linguistic-databases-of-structural-features).
+At various stages in the project, we have tried to map logical dependencies between Grambank features, features in the [databases that precede Grambank](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire), and other cross-linguistic databases.
 
 To formalize the dependencies, we used a system of parentheses and logical symbols. Each feature is represented by its feature ID followed by colons and the values that trigger the dependency. The following other symbols were used:
 
