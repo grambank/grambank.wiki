@@ -21,7 +21,7 @@ A Grambank node is an place or institute that hosts or supports a group of coder
 
 | Node | City | Institution | Leader | 
 | ---- |  ---- |----------- |  ----------- | 
-|SOAS  |London, UK| SOAS| Jay Latarche, Jeremy Collins (formerly) |
+|SOAS/ELDP  |London, UK| SOAS & ELDP| Jay Latarche, Jeremy Collins (formerly) |
 |Kiel|Kiel| Institute for Scandinavian Studies, Frisian and General Linguistics Department of General Linguistics Christian-Albrechts-Universität zu Kiel| Alena Witzlack-Makarevich & Tobias Weber|
 |Leipzig|Leipzig|DLCE, MPI-EVA|Hedvig Skirgård|
 |Colorado|Boulder|University of Colorado Boulder | Hannah Haynie|
