@@ -14,7 +14,7 @@ Git users can make **branches** within a repository, which allows them to make c
 
 In Grambank's repository, the main branch is protected. Merges are not automatically carried out and have to be approved after a PR is made. If a PR is approved in Grambank, the reviewers also delete the sub-branch a coder made.
 
-Git, the version control system, is often used with the command line. **GitHub** provides additional functionalities, including the ability to discuss [issues](https://github.com/glottobank/Grambank/issues), to add a [wiki](https://github.com/grambank/grambank/wiki) to a project, and to use the web interface or the GitHub desktop app to carry out actions that are usually done with the command line.
+Git, the version control system, is often used with the command line. **GitHub** provides additional functionalities, including the ability to discuss [issues](https://github.com/glottobank/Grambank/issues), to add a [wiki](https://github.com/grambank/grambank/wiki) to a project, and to use the web interface or the GitHub desktop app to carry out actions that are otherwise done with the command line.
 
 For Grambank coders, it is good to know that PRs can be submitted to GitHub in 3 different ways:
 
@@ -22,7 +22,7 @@ For Grambank coders, it is good to know that PRs can be submitted to GitHub in 3
 * Through the GitHub desktop app
 * Via the command line
 
-The remainder of this page outlines how to make PR with each of these methods. Coders are advised to select the one that is the most convenient to them. Common to all workflows is that that the submitted files should be correctly named and formatted. We recommend coders to use either the web browser interface or the GitHub desktop app.
+The remainder of this page outlines how to make PR with each of these methods. Coders are advised to select the one that is the most convenient to them. Common to all workflows is that the submitted files should be correctly named and formatted. We recommend coders to use either the web browser interface or the GitHub desktop app.
 
 ## Before submitting a sheet: basic checks
 
@@ -77,7 +77,7 @@ If you are using a source that is not indexed by Glottolog, please provide as mu
 
 4) In the "Commit changes" box, provide a brief but informative description of the changes, for example "fixed typo in source", "submitting coding for Kam", or "corrected coding for GB123 from 0 to 1".
 
-5) Under the text boxes, tick the option "Create a new branch for this commit and start a pull request." Leave the branch name as it is.
+5) Under the text boxes, tick the option "Create a new branch for this commit and start a pull request." Change the branch name to something unique and descriptive.
 
 6) click "Propose changes". 
 
