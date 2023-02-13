@@ -4,7 +4,7 @@ Coders and node leaders submit coding sheets to Grambank via Git pull requests (
 
 In this article, coders can find some information on this process. It briefly introduces GitHub, how to create a pull request (PR), which checks we run on submitted sheets, and how you can make requested edits in the PR thread.
 
-If you have any questions, you can email grambank@shh.mpg.de. Robert or Hedvig will respond to your questions.
+If you have any questions, you can email gbc_support@eva.mpg.de. Johannes or Hedvig will respond to your questions.
 
 ## GitHub and Git
 
