@@ -22,6 +22,8 @@ Similarly, some word order features are multi-valued and give the option to code
 ### Dialectal variation
 If there is variation between dialects that result in different coding for a given feature, you should split that coding up into two separate sheets each assigned to a dialect-level glottocode. If you are unsure of what glottocodes to assign, raise an issue and we'll help you. We want to avoid coding a language and also a dialect of that language, we would rather want two dialect coding sheets of the same language.
 
+Keep in mind that we want evidence for each data point as it relates to each languoid, i.e. there may be a lot of missing data for each dialect if the descriptions are spotty. That is okay.
+
 ### Author disagreements
 If you encounter a situation where there are multiple authors who have described the same language and they disagree on the analysis of a language phenomenon we have some principles you should apply
 
