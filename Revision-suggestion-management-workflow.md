@@ -10,3 +10,4 @@ People may suggest changes to our dataset. The instructions for this are [here](
 8) the assigned coder goes through [our revision workflow](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for the changes
 9) the assigned coder informs the submitter of the decisions and wraps up
 
+For all coders in our project, keep in mind to be courteous and respectful of the time and effort of experts outside of our project, [see more here](https://github.com/grambank/grambank/wiki/Interacting-with-experts).
