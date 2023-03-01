@@ -84,11 +84,13 @@ You can search the individual articles alphabetically using the sidebar and by u
 
     5.6 [Revising existing coding](https://github.com/grambank/grambank/wiki/Revising-existing-coding)
 
-    5.7 [Encountering and solving coding problems](https://github.com/grambank/grambank/wiki/Encountering-coding-problems-and-solving-them)
+    5.7 [Revision suggestion workflow](https://github.com/grambank/grambank/wiki/Revision-suggestion-management-workflow)
 
-    5.8 [FAQ (coders)](https://github.com/grambank/grambank/wiki/FAQ-(coders))
+    5.8 [Encountering and solving coding problems](https://github.com/grambank/grambank/wiki/Encountering-coding-problems-and-solving-them)
 
-    5.9 [Leaving the Grambank team](https://github.com/grambank/grambank/wiki/Leaving-grambank-as-a-coder)
+    5.9 [FAQ (coders)](https://github.com/grambank/grambank/wiki/FAQ-(coders))
+
+    5.10 [Leaving the Grambank team](https://github.com/grambank/grambank/wiki/Leaving-grambank-as-a-coder)
 
 # Contributors
 
