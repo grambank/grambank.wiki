@@ -30,4 +30,4 @@ A Grambank node is an place or institute that hosts or supports a group of coder
 
 **Database coordinators**
 
-Database coordinators oversee the practical implementation of the project as a database, both collaboratively maintained continuously at GitHub and as a released dataset for publication in CLDF-format. The main database coordinator is Robert Forkel, with additional input from Simon Greenhill and Hedvig Skirgård. Harald Hammarström was the main database coordinator before Forkel.
+Database coordinators oversee the practical implementation of the project as a database, both collaboratively maintained continuously at GitHub and as a released dataset for publication in CLDF-format. The main database coordinators are Robert Forkel and Johannes Englisch, with additional input from Simon Greenhill and Hedvig Skirgård. Harald Hammarström was the main database coordinator before Forkel.
