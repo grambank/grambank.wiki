@@ -11,7 +11,7 @@ Sometimes, an issue will come up during a meeting. Every meeting is recorded wit
 3. Talk to your node leader and fellow coders at the scheduled node meetings. Submit a description of your problem in advance in the meeting agenda.
 4. [Bring up the issue as a GitHub-issue](https://github.com/grambank/Grambank/issues/new), tagging the relevant patron and clearly stating which feature(s) you have trouble with. Give some context, mentioning the language, the source you are using and quotes or examples from the source. Use the tag 'coding problem'. Please limit each thread to one problem, which may be relevant to several features or to just one. Do not mix different separate topics in one thread.
 5. The patron will respond and discuss the issue with you. Other coders and associated people are also welcome to partake in the discussion, but are not required to follow all twists and turns. The patron is responsible for leading the discussion, keeping it from derailing and for closing the issue and making a clear statement about what has been decided. 
-6. If the patron does not respond in reasonable time, give them a poke or send them an e-mail, or ask Hedvig or Jakob to contact the patron.
+6. If the patron does not respond in reasonable time, give them a poke or send them an e-mail to gbc_support@eva.mpg.de.
 7. The final conclusion is stated by the patron in the GitHub-issue thread. The patron is responsible for updating the wiki article if necessary.
 8. If needed, go through your previous coding and update so that it is in line with the new information the discussion has revealed.
 
