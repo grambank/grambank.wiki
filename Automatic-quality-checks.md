@@ -25,6 +25,7 @@ Some combinations of codings are deemed impossible or rare and are flagged as su
 - GB408, GB409, and GB410 can't all be 0
 - GB131, GB132, and GB133 can't all be 0
 - GB309 can't be 1 if GB083, GB084, GB121 and GB521 are all 0
+- if GB022 and GB023 are both 1, these value rows require a comment
 - if GB333, GB334, GB335, and GB336 are all 0, these value rows require a comment
 - A value of 1 for GB026, GB303, GB320, GB166, GB197, GB129, GB285, GB336, GB260, GB165 or GB319 requires a comment
 
