@@ -10,7 +10,7 @@ To get in touch with us concerning contributing, please file an [issue here](htt
 
 1) **download the file** by pressing "Raw" and then, in your web browser, navigating to "File > Save as..". 
 2) **Save the file** as a tsv file. Make sure you are saving "Page source" and remove ".txt" if it has been appended to the file name.
-3) **Make changes** to the file in LibreOffice (we strongly encourage LibreOffice over microsoft excel)
+3) **Make changes** to the file in a spreadsheet program, preferably LibreOffice (we strongly encourage LibreOffice over Microsoft Excel)
 4) **Upload** the file to your email or GitHub issue
 
 Thank you for your interest in our database and the generosity you show us by contributing!
