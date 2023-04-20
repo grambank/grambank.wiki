@@ -4,7 +4,7 @@ People may suggest changes to our dataset. The instructions for this are [here](
 2) if the suggestion came in via email, a GitHub issue is started [here](https://github.com/grambank/grambank/issues) regardless
 3) a coder is assigned explicitly to the GitHub issue and in our to-do-lists (see tab "Revision from outside")
 4) the assigned coder lets the submitter know we're on the case, either via GitHub issues or email
-5) the assigned coder goes through all the suggestions
+5) the assigned coder goes through all the suggestions, including checking if we have in fact already corrected the data-point
 6) the assigned coder corresponds with the submitter, either via email or GitHub issues, as necessary
 7) the assigned coder makes the final call on any changes to the data-points
 8) the assigned coder goes through [our revision workflow](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for the changes
