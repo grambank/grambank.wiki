@@ -7,7 +7,7 @@ People may suggest changes to our dataset. The instructions for this are [here](
 5) the assigned coder goes through all the suggestions, including checking if we have in fact already corrected the data-point
 6) the assigned coder corresponds with the submitter, either via email or GitHub issues, as necessary
 7) the assigned coder makes the final call on any changes to the data-points
-8) if the submitter is correct, add them to the source column as "p.c." along with the published sources, and add their name to ]our acknowledgements](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire#acknowledgements-of-contributions-from-scholars)
+8) if the submitter is correct, add them to the source column as "p.c." along with the published sources, and add their name to [our acknowledgements](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire#acknowledgements-of-contributions-from-scholars)
 9) the assigned coder goes through [our revision workflow](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for the changes
 10) the assigned coder informs the submitter of the decisions and wraps up
 
