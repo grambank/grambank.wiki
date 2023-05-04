@@ -32,10 +32,10 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
 
 In different projects, we often have to do the same tasks. For example:
 
-·    reducing dialects
-·    binarise mutlistate features correctly
-·    prune EDGE-tree or other phylogenies appropriately
-·    render theoretical metrics (fusion, informativity etc)
+* reducing dialects
+* binarise mutlistate features correctly
+* prune EDGE-tree or other phylogenies appropriately
+* render theoretical metrics (fusion, informativity etc)
 
 So far we have used ad-hoc solutions, mainly by either copy-pasting scripts from grambank-analysed or using grambank-analysed as a submodule. We want to streamline this by creating an R-package instead. Simon is coordinating this.
 
