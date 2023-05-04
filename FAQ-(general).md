@@ -19,3 +19,12 @@ Yes. As we learn more about the languages in our dataset, either by quality-cont
 If you want to contribute to improving our database by giving us feedback, please go to [here](https://github.com/grambank/grambank/wiki/Contribute).
 
 Grambank is a part of the Cross-Linguistic Linked Data-project (CLLD). As such, there will continuously be new versions released. As with all CLLD-databases, it is important that you note down what version you have used in any analysis of the dataset.
+
+**What is the relationship between the World Atlas of Language Structures and Grambank**
+The World Atlas of Language Structures was a project between 2000-2013 at the Department of Linguistics at the Max Planck Institute for Evolutionary Anthropology in Leipzig. It consisted of many different scholars who collaborated on a joint database. Each chapter concerns different concepts and was coded by the authors of that chapter for a minimal set of 100 languages, and often many more.
+
+Grambank is a project at the Department of Linguistic and Cultural Evolution at the Max Planck Institute for Evolutionary Anthropology in Leipzig. The project design consist of a questionnaire that is filled in as much as possible one language at a time by a set of trained student and research assitants.
+
+The features in WALS and Grambank share similarities, but cannot be translated one-to-one. For example, Grambank contains several binary features asking for strategies for polar interrogation whereas WALS chapter 116 asks what the dominant strategy is.
+
+There are many more similarities and differences between WALS and Grambank, but they can be considered "sister-databases" both in origin and spirit. Read the WALS chapters and Grambank feature descriptions to learn more.
