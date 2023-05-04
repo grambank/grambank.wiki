@@ -15,15 +15,13 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
 
 2) Document clearly what version you are using - for example in a Makefile, README or other document easily available to a reader/user
 
-Recommended: 
+3) run pycldf's "cldf createdb grambank-grambank-7ae000c/cldf grambank.sqlite" on the unzipped directory, to create an (94MB) SQLlite file "grambank.sqlite". (Accessing the data via SQLite will help unifying the interface for functions in a Grambank R package - see below. Since manipulating (e.g. joining or filtering) data using SQL is very efficient, this will also make it possible to run analyses without the need write/read intermediate data representations to/from files.)
 
-Consider running pycldf's "cldf createdb grambank-grambank-7ae000c/cldf grambank.sqlite" on the unzipped directory, to create an (94MB) SQLlite file "grambank.sqlite". (Accessing the data via SQLite will help unifying the interface for functions in a Grambank R package - see below. Since manipulating (e.g. joining or filtering) data using SQL is very efficient, this will also make it possible to run analyses without the need write/read intermediate data representations to/from files.)
+4) Commit the resulting sqllite file (possibly after zipping if it's above GitHub's 100MB file size limit for later versions of Grambank).
 
-Commit the resulting sqllite file (possibly after zipping if it's above GitHub's 100MB file size limit for later versions of Grambank).
+5) Read in the sqllite into R with RSQLite (see https://github.com/cldf/cookbook/tree/master/recipes/cldf_r#working-with-cldf-via-sqlite)
 
-Read in the sqllite into R with RSQLite (see https://github.com/cldf/cookbook/tree/master/recipes/cldf_r#working-with-cldf-via-sqlite)
-
-Continue with analysis as you please
+6) Continue with analysis as you please
 
 **Doing common actions**
 
