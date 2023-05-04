@@ -13,8 +13,9 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
 
 1) Fetch the grambank CLDF data from zenodo. Examples include: 
 
- a)  "curl -o grambank-v1.0.3.zip https://zenodo.org/record/7844558/files/grambank/grambank-v1.0.3.zip?download=1" and unzip or use the python package cldfzenodo
- b)https://github.com/OlenaShcherbakova/Sociodemographic_factors_complexity/blob/main/get_external_data.R#L11 )
+      a)  "curl -o grambank-v1.0.3.zip https://zenodo.org/record/7844558/files/grambank/grambank-v1.0.3.zip?download=1" and unzip or use the python package cldfzenodo
+
+      b)  https://github.com/OlenaShcherbakova/Sociodemographic_factors_complexity/blob/main/get_external_data.R#L11 )
 
 2) Document clearly what version you are using - for example in a Makefile, README or other document easily available to a reader/user
 
@@ -40,4 +41,3 @@ In different projects, we often have to do the same tasks. For example:
 So far we have used ad-hoc solutions, mainly by either copy-pasting scripts from grambank-analysed or using grambank-analysed as a submodule. We want to streamline this by creating an R-package instead. Simon is coordinating this.
 
 Next time you need to do a task like this, file an issue at ! insert link ! to create a function in the package. The functions need to be things we are doing repeatedly in different projects.
-
