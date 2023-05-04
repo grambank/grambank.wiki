@@ -7,11 +7,14 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
 * you work on analysis project-wise in dedicated private GitHub reposes, preferably under [Glottobank](https://github.com/glottobank)
 * preferably: make the main branch "[protected](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)" to avoid major disruptions
 
+***
+
 **Fetching data for R-users**
 
 1) Fetch the grambank CLDF data from zenodo. Examples include: 
-> a)  "curl -o grambank-v1.0.3.zip https://zenodo.org/record/7844558/files/grambank/grambank-v1.0.3.zip?download=1" and unzip or use the python package cldfzenodo
-> b)https://github.com/OlenaShcherbakova/Sociodemographic_factors_complexity/blob/main/get_external_data.R#L11 )
+
+ a)  "curl -o grambank-v1.0.3.zip https://zenodo.org/record/7844558/files/grambank/grambank-v1.0.3.zip?download=1" and unzip or use the python package cldfzenodo
+ b)https://github.com/OlenaShcherbakova/Sociodemographic_factors_complexity/blob/main/get_external_data.R#L11 )
 
 2) Document clearly what version you are using - for example in a Makefile, README or other document easily available to a reader/user
 
@@ -22,6 +25,8 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
 5) Read in the sqllite into R with RSQLite (see https://github.com/cldf/cookbook/tree/master/recipes/cldf_r#working-with-cldf-via-sqlite)
 
 6) Continue with analysis as you please
+
+***
 
 **Doing common actions**
 
