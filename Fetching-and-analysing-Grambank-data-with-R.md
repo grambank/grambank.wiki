@@ -1,0 +1,40 @@
+We are doing a lot of analysis with the Grambank data. 
+
+To streamline the workflow and prevent mishaps, the DLCE programmers, Russell and Simon have decided on the following recommendations for DLCE-colleagues. They can also be used by outsiders.
+
+**Assumptions:**
+
+* you work on analysis project-wise in dedicated private GitHub reposes, preferably under [Glottobank](https://github.com/glottobank)
+* preferably: make the main branch "[protected](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)" to avoid major disruptions
+
+**Fetching data for R-users**
+
+1) Fetch the grambank CLDF data from zenodo. Examples include: 
+> a)  "curl -o grambank-v1.0.3.zip https://zenodo.org/record/7844558/files/grambank/grambank-v1.0.3.zip?download=1" and unzip or use the python package cldfzenodo
+> b)https://github.com/OlenaShcherbakova/Sociodemographic_factors_complexity/blob/main/get_external_data.R#L11 )
+
+2) Document clearly what version you are using - for example in a Makefile, README or other document easily available to a reader/user
+
+Recommended: 
+
+Consider running pycldf's "cldf createdb grambank-grambank-7ae000c/cldf grambank.sqlite" on the unzipped directory, to create an (94MB) SQLlite file "grambank.sqlite". (Accessing the data via SQLite will help unifying the interface for functions in a Grambank R package - see below. Since manipulating (e.g. joining or filtering) data using SQL is very efficient, this will also make it possible to run analyses without the need write/read intermediate data representations to/from files.)
+
+Commit the resulting sqllite file (possibly after zipping if it's above GitHub's 100MB file size limit for later versions of Grambank).
+
+Read in the sqllite into R with RSQLite (see https://github.com/cldf/cookbook/tree/master/recipes/cldf_r#working-with-cldf-via-sqlite)
+
+Continue with analysis as you please
+
+**Doing common actions**
+
+In different projects, we often have to do the same tasks. For example:
+
+·    reducing dialects
+·    binarise mutlistate features correctly
+·    prune EDGE-tree or other phylogenies appropriately
+·    render theoretical metrics (fusion, informativity etc)
+
+So far we have used ad-hoc solutions, mainly by either copy-pasting scripts from grambank-analysed or using grambank-analysed as a submodule. We want to streamline this by creating an R-package instead. Simon is coordinating this.
+
+Next time you need to do a task like this, file an issue at <insert link> to create a function in the package. The functions need to be things we are doing repeatedly in different projects.
+
