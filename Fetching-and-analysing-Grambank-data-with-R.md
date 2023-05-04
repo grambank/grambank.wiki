@@ -9,7 +9,7 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
 
 ***
 
-**Fetching data for R-users**
+**Fetching published data for R-users**
 
 1) Fetch the grambank CLDF data from zenodo. Examples include: 
 
