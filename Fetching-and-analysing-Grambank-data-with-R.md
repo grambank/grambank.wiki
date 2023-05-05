@@ -20,7 +20,7 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
 
 3) Either 
 * read in the CLDF-table files by just assuming that "languages.csv" is the LanguageTable
-* use some approach to go through the json file ([example](https://github.com/HedvigS/personal-cookbook/blob/main/R/get_cldf_tables_heti_hacky_script.R))
+* use some approach to go through the json file to find which CLDF-table has which filename ([example](https://github.com/HedvigS/personal-cookbook/blob/main/R/get_cldf_tables_heti_hacky_script.R))
 * use SQL (see below)
 
 
