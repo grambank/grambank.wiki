@@ -12,20 +12,22 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
 
 1) Fetch the grambank CLDF data from zenodo. Examples include: 
 
-      a)  "curl -o grambank-v1.0.3.zip https://zenodo.org/record/7844558/files/grambank/grambank-v1.0.3.zip?download=1" and unzip or use the python package cldfzenodo
+      a)  ```curl -o grambank-v1.0.3.zip https://zenodo.org/record/7844558/files/grambank/grambank-v1.0.3.zip?download=1``` 
 
-      b)  https://github.com/OlenaShcherbakova/Sociodemographic_factors_complexity/blob/main/get_external_data.R#L11 )
+      and unzip or use the python package cldfzenodo
+
+      b)  [R script for fetching Zenodo- data](https://github.com/OlenaShcherbakova/Sociodemographic_factors_complexity/blob/main/get_external_data.R)
 
 2) Document clearly what version you are using - for example in a Makefile, README or other document easily available to a reader/user
 
-3) run pycldf's "cldf createdb grambank-grambank-7ae000c/cldf grambank.sqlite" on the unzipped directory, to create an (94MB) SQLlite file "grambank.sqlite". (Accessing the data via SQLite will help unifying the interface for functions in a Grambank R package - see below. Since manipulating (e.g. joining or filtering) data using SQL is very efficient, this will also make it possible to run analyses without the need write/read intermediate data representations to/from files.)
+3) run ```cldf createdb grambank-grambank-7ae000c/cldf grambank.sqlite``` from [pycldf](https://github.com/cldf/pycldf) on the unzipped directory, to create a (94MB) SQLlite file "grambank.sqlite". 
+Accessing the data via SQLite will help unifying the interface for functions in a Grambank R package - see below. Since manipulating (e.g. joining or filtering) data using SQL is very efficient, this will also make it possible to run analyses without the need write/read intermediate data representations to/from files.
 
-4) Commit the resulting sqllite file (possibly after zipping if it's above GitHub's 100MB file size limit for later versions of Grambank).
+4) Commit the resulting sqllite file to your GitHub repos (possibly after zipping if it's above GitHub's 100MB file size limit for later versions of Grambank). You can keep scripts for steps 1-3 in your project, but you and other users can from this point use this sqllite file as the starting point for further analysis. By committing it to the repos and including the file in supplementary code etc, the rest of the code you write for the analysis, plotting etc will be executable for any other users as long as it's stored in the same place as the sqllite file.
 
-5) Read in the sqllite into R with RSQLite (see https://github.com/cldf/cookbook/tree/master/recipes/cldf_r#working-with-cldf-via-sqlite)
+5) Read in the sqllite into R with the package RSQLite (see https://github.com/cldf/cookbook/tree/master/recipes/cldf_r#working-with-cldf-via-sqlite)
 
-6) Continue with analysis as you please
-
+6) Continue with analysis as you please, happy in the knowledge you've fetched the data in a good way and other people can reproduce your research.
 
 ## Doing common actions
 
@@ -38,4 +40,4 @@ In different projects, we often have to do the same tasks. For example:
 
 So far we have used ad-hoc solutions, mainly by either copy-pasting scripts from grambank-analysed or using grambank-analysed as a submodule. We want to streamline this by creating an R-package instead. Simon is coordinating this.
 
-Next time you need to do a task like this, file an issue at ! insert link ! to create a function in the package. The functions need to be things we are doing repeatedly in different projects.
+Next time you need to do a task like this, file an issue at ! link to be inserted by Simon/Robert ! to create a function in the package. The functions need to be things we are doing repeatedly in different projects.
