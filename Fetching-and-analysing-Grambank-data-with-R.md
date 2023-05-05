@@ -16,8 +16,6 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
 
       and unzip or use the python package cldfzenodo
 
-      b)  [R script for fetching Zenodo- data](https://github.com/OlenaShcherbakova/Sociodemographic_factors_complexity/blob/main/get_external_data.R)
-
 2) Document clearly what version you are using - for example in a Makefile, README or other document easily available to a reader/user
 
 3) run ```cldf createdb grambank-grambank-7ae000c/cldf grambank.sqlite``` from [pycldf](https://github.com/cldf/pycldf) on the unzipped directory, to create a (94MB) SQLlite file "grambank.sqlite". 
