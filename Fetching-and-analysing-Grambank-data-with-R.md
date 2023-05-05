@@ -2,14 +2,13 @@ We are doing a lot of analysis with the Grambank data.
 
 To streamline the workflow and prevent mishaps, the DLCE programmers, Russell and Simon have decided on the following recommendations for DLCE-colleagues. They can also be used by outsiders.
 
-**Assumptions:**
+## Assumptions
 
 * you work on analysis project-wise in dedicated private GitHub reposes, preferably under [Glottobank](https://github.com/glottobank)
 * preferably: make the main branch "[protected](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)" to avoid major disruptions
 
-***
 
-**Fetching published data for R-users**
+## Fetching published data for R-users
 
 1) Fetch the grambank CLDF data from zenodo. Examples include: 
 
@@ -27,9 +26,8 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
 
 6) Continue with analysis as you please
 
-***
 
-**Doing common actions**
+## Doing common actions
 
 In different projects, we often have to do the same tasks. For example:
 
