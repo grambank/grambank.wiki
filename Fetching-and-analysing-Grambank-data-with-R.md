@@ -24,7 +24,7 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
 
 4) Commit the resulting sqllite file to your GitHub repos (possibly after zipping if it's above GitHub's 100MB file size limit for later versions of Grambank). You can keep scripts for steps 1-3 in your project, but you and other users can from this point use this sqllite file as the starting point for further analysis. By committing it to the repos and including the file in supplementary code etc, the rest of the code you write for the analysis, plotting etc will be executable for any other users as long as it's stored in the same place as the sqllite file.
 
-5) Read in the sqllite into R with the package RSQLite (see https://github.com/cldf/cookbook/tree/master/recipes/cldf_r#working-with-cldf-via-sqlite)
+5) Read in the sqllite into R with the package RSQLite (see [example](https://github.com/cldf/cookbook/tree/master/recipes/cldf_r#working-with-cldf-via-sqlite))
 
 6) Continue with analysis as you please, happy in the knowledge you've fetched the data in a good way and other people can reproduce your research.
 
