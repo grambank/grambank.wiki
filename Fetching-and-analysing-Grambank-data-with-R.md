@@ -15,7 +15,8 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
    curl -o grambank-v1.0.3.zip https://zenodo.org/record/7844558/files/grambank/grambank-v1.0.3.zip?download=1
    unzip grambank-v1.0.3.zip
    ```
-   or use the python package cldfzenodo
+   or use the python package cldfzenodo.
+   Each release of Grambank has a separate Zenodo entry with a different version number and DOI.
 
 2) Document clearly what version you are using - for example in a Makefile, README or other document easily available to a reader/user
 
