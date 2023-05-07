@@ -46,6 +46,6 @@ In different projects, we often have to do the same tasks. For example:
 * prune EDGE-tree or other phylogenies appropriately
 * render theoretical metrics (fusion, informativity etc)
 
-So far we have used ad-hoc solutions, mainly by either copy-pasting scripts from grambank-analysed or using grambank-analysed as a submodule. We want to streamline this by creating an R-package instead. Simon is coordinating this.
+So far we have used ad-hoc solutions, mainly by either copy-pasting scripts from [grambank-analysed](https://github.com/grambank/grambank-analysed) or using grambank-analysed as a submodule. We want to streamline this by creating an R-package instead. Simon is coordinating this.
 
 Next time you need to do a task like this, file an issue at ! link to be inserted by Simon/Robert ! to create a function in the package. The functions need to be things we are doing repeatedly in different projects.
