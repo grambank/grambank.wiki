@@ -17,7 +17,7 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
    ```
    or use the python package cldfzenodo.
    Each release of Grambank has a separate Zenodo entry with a different version number and DOI.
-   If you grab the data via GitHub, make sure to grab a specific version and not just the latest version. For example, [https://github.com/grambank/grambank/tree/master/cldf](https://github.com/grambank/grambank/tree/master/cldf) will update to the most recent state of the remote head of the main branch whereas [https://github.com/grambank/grambank/tree/v1.0.3/cldf](https://github.com/grambank/grambank/tree/v1.0.3/cldf) points specifically to version 1.0.3. Generally, we recommend grabbing published data from Zenodo compared to GitHub.
+   If you grab the data via GitHub, make sure to grab a specific version and not just the latest version. For example, [https://github.com/grambank/grambank/tree/master/cldf](https://github.com/grambank/grambank/tree/master/cldf) will update to the most recent state of the remote head of the main branch whereas [https://github.com/grambank/grambank/archive/refs/tags/v1.0.3.zip](https://github.com/grambank/grambank/archive/refs/tags/v1.0.3.zip) points specifically to zipped file of the contents of version 1.0.3. Generally, we recommend grabbing published data from Zenodo compared to GitHub.
 
 2) Document clearly what version you are using - for example in a Makefile, README or other document easily available to a reader/user
 
