@@ -21,7 +21,7 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
 
 2) Document clearly what version you are using - for example in a Makefile, README or other document easily available to a reader/user
 
-3) Read the CLDF data from the CSV tables in `grambank-grambank-7ae000c/cldf` or load the data into a SQLite database and access it from there (see below).
+3) Read the CLDF data from the CSV tables in `grambank-grambank-7ae000c/cldf` or load the data into a SQLite database and access it from there (see below).  `7ae000c` refers to the most recent commit of the relevant version, this will change with each release.
 
 
 ### Optional: SQLite
