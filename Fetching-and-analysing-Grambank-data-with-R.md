@@ -27,7 +27,7 @@ If you grab the data via GitHub, make sure to grab a specific version and not ju
 3) Read the CLDF data from the CSV tables in `grambank-grambank-7ae000c/cldf` or load the data into a SQLite database and access it from there (see below).  `7ae000c` refers to the most recent commit of the relevant version, this will change with each release.
 
 
-### Optional: SQLite
+#### Optional: SQLite
 
 4) run the `createdb` subcommand from [pycldf](https://github.com/cldf/pycldf)
    ```shell
