@@ -16,9 +16,11 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
    unzip grambank-v1.0.3.zip
    ```
    or use the python package cldfzenodo.
-   Each release of Grambank has a separate Zenodo entry with a different version number and DOI.
-  
- If you grab the data via GitHub, make sure to grab a specific version and not just the latest version. For example, [https://github.com/grambank/grambank/tree/master/cldf](https://github.com/grambank/grambank/tree/master/cldf) will update to the most recent state of the remote head of the main branch whereas [https://github.com/grambank/grambank/archive/refs/tags/v1.0.3.zip](https://github.com/grambank/grambank/archive/refs/tags/v1.0.3.zip) points specifically to zipped file of the contents of version 1.0.3. Generally, we recommend grabbing published data from Zenodo compared to GitHub.
+   Each release of Grambank has a separate Zenodo entry with a different version number and DOI. The code above fetches version 1.0.3.
+ 
+CLDF-data is published continuously as versions on GitHub ([see here how to see releases on GitHub](https://docs.github.com/en/repositories/releasing-projects-on-github/viewing-your-repositorys-releases-and-tags)) and Zenodo ([see here for DOI versioning on Zenodo](https://blog.zenodo.org/2017/05/30/doi-versioning-launched/)). Each version has a unique URL and ID.
+
+If you grab the data via GitHub, make sure to grab a specific version and not just the latest version. For example, [https://github.com/grambank/grambank/tree/master/cldf](https://github.com/grambank/grambank/tree/master/cldf) will update to the most recent state of the remote head of the main branch whereas [https://github.com/grambank/grambank/archive/refs/tags/v1.0.3.zip](https://github.com/grambank/grambank/archive/refs/tags/v1.0.3.zip) points specifically to zipped file of the contents of version 1.0.3. Generally, we recommend grabbing published data from Zenodo compared to GitHub.
 
 2) Document clearly what version you are using - for example in a Makefile, README or other document easily available to a reader/user
 
