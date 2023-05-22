@@ -42,7 +42,22 @@ If you grab the data via GitHub, make sure to grab a specific version and not ju
 
 There are several reasons for using an SQL interface to the data, one of them is the relationship between the files in a CLDF-dataset and the CLDF-ontology, i.e. is the "LanguageTable" found in the file called "languages.csv"? By making a SQLite file, you can point to files reliably using the ontology-terms and not rely on stable file names. Accessing the data via SQLite will also help unifying the interface for functions in a Grambank R package - see below. Since manipulating (e.g. joining or filtering) data using SQL is very efficient, this will also make it possible to run analyses without the need write/read intermediate data representations to/from files.
 
+
+## Doing common actions
+
+In different projects, we often have to do the same tasks. For example:
+
+* reducing dialects
+* binarise mutlistate features correctly
+* prune EDGE-tree or other phylogenies appropriately
+* render theoretical metrics (fusion, informativity etc)
+
+So far we have used ad-hoc solutions, mainly by either copy-pasting scripts from [grambank-analysed](https://github.com/grambank/grambank-analysed) or using grambank-analysed as [a git submodule inside other projects](https://github.blog/2016-02-01-working-with-submodules/). We want to streamline this by creating an R-package instead. Simon is coordinating this.
+
+Next time you need to do a common task with Grambank data, file an issue at [rgrambank](https://github.com/grambank/rgrambank) to create a function in the package. The functions need to be things we are doing repeatedly in different projects.
+
 ## Using RCLDF:
+rcldf is a package for cldf-manipulation, coordinated by Simon Greenhill. It is not on CRAN, but you can install it directly from GitHub.
 
 Install RCLDF: 
 
@@ -136,16 +151,3 @@ clean:
 
 ```
 
-
-## Doing common actions
-
-In different projects, we often have to do the same tasks. For example:
-
-* reducing dialects
-* binarise mutlistate features correctly
-* prune EDGE-tree or other phylogenies appropriately
-* render theoretical metrics (fusion, informativity etc)
-
-So far we have used ad-hoc solutions, mainly by either copy-pasting scripts from [grambank-analysed](https://github.com/grambank/grambank-analysed) or using grambank-analysed as [a git submodule inside other projects](https://github.blog/2016-02-01-working-with-submodules/). We want to streamline this by creating an R-package instead. Simon is coordinating this.
-
-Next time you need to do a common task with Grambank data, file an issue at [rgrambank](https://github.com/grambank/rgrambank) to create a function in the package. The functions need to be things we are doing repeatedly in different projects.
