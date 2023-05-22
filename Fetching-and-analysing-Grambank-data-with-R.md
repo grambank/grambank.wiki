@@ -42,6 +42,42 @@ If you grab the data via GitHub, make sure to grab a specific version and not ju
 
 There are several reasons for using an SQL interface to the data, one of them is the relationship between the files in a CLDF-dataset and the CLDF-ontology, i.e. is the "LanguageTable" found in the file called "languages.csv"? By making a SQLite file, you can point to files reliably using the ontology-terms and not rely on stable file names. Accessing the data via SQLite will also help unifying the interface for functions in a Grambank R package - see below. Since manipulating (e.g. joining or filtering) data using SQL is very efficient, this will also make it possible to run analyses without the need write/read intermediate data representations to/from files.
 
+## Example Makefile
+
+```make
+
+GRAMBANK_VERSION=grambank-v1.0.3.zip
+
+$(shell mkdir -p data)
+
+all: data/grambank.sqlite
+
+### get data
+data/$(GRAMBANK_VERSION):
+	curl -o $@ "https://zenodo.org/record/7844558/files/grambank/$(GRAMBANK_VERSION)?download=1"
+
+data/grambank/cldf/StructureDataset-metadata.json: data/$(GRAMBANK_VERSION)
+	$(shell mkdir -p data/grambank)
+	bsdtar -C data/grambank --strip-components=1 -xvf $<
+
+data/grambank.sqlite: data/grambank/cldf/StructureDataset-metadata.json env
+	./env/bin/cldf createdb $< $@
+	
+
+### bootstrap python
+env:
+	python -m venv $@
+	./$@/bin/python -m pip install --upgrade pip
+	./$@/bin/python -m pip install pycldf
+
+### clean: removes auto-generated files
+.PHONY: clean
+clean:
+	rm -rf data env
+
+```
+
+
 ## Doing common actions
 
 In different projects, we often have to do the same tasks. For example:
