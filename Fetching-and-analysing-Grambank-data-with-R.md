@@ -42,6 +42,65 @@ If you grab the data via GitHub, make sure to grab a specific version and not ju
 
 There are several reasons for using an SQL interface to the data, one of them is the relationship between the files in a CLDF-dataset and the CLDF-ontology, i.e. is the "LanguageTable" found in the file called "languages.csv"? By making a SQLite file, you can point to files reliably using the ontology-terms and not rely on stable file names. Accessing the data via SQLite will also help unifying the interface for functions in a Grambank R package - see below. Since manipulating (e.g. joining or filtering) data using SQL is very efficient, this will also make it possible to run analyses without the need write/read intermediate data representations to/from files.
 
+## Using RCLDF:
+
+Install RCLDF: 
+
+```r
+devtools::install_github("SimonGreenhill/rcldf", dependencies = TRUE)
+```
+
+```r
+> library(rcldf)
+> gb <- cldf('grambank/cldf/')
+# what tables are there?
+> summary(gb)
+A Cross-Linguistic Data Format (CLDF) dataset:
+Name: Grambank v1.0
+Identifier: https://grambank.clld.org
+JSON: /Users/simon/Desktop/gb/data/grambank/cldf
+Type: http://cldf.clld.org/v1.0/terms.rdf#StructureDataset
+Tables:
+  1/6: CodeTable (4 columns, 398 rows)
+  2/6: contributors.csv (5 columns, 139 rows)
+  3/6: families.csv (2 columns, 215 rows)
+  4/6: LanguageTable (13 columns, 2467 rows)
+  5/6: ParameterTable (12 columns, 195 rows)
+  6/6: ValueTable (9 columns, 441663 rows)
+Sources: 4241
+
+# get languages:
+head(gb$tables$LanguageTable)
+
+# A tibble: 6 × 13
+  ID       Name  Macroarea Latitude Longitude Glottocode ISO639P3code provenance
+  <chr>    <chr> <chr>        <dbl>     <dbl> <chr>      <chr>        <chr>
+1 abad1241 Abadi Papunesia    -9.03    147.   abad1241   NA           JLA_abad1…
+2 abar1238 Mung… Africa        6.58     10.2  abar1238   NA           ML_abar12…
+3 abau1245 Abau  Papunesia    -3.97    141.   abau1245   NA           MD-GR-RSI…
+4 abee1242 Abé   Africa        5.60     -4.38 abee1242   NA           RHE_abee1…
+5 aben1249 Aben… Papunesia    15.4     120.   aben1249   NA           SR_aben12…
+6 abip1241 Abip… South Am…   -29       -61    abip1241   NA           RHE_abip1…
+
+# get values:
+head(gb$tables$ValueTable)
+
+# A tibble: 6 × 9
+  ID        Language_ID Parameter_ID Value Code_ID Comment Source Source_comment
+  <chr>     <chr>       <chr>        <chr> <chr>   <chr>   <chr>  <chr>
+1 GB020-ab… abad1241    GB020        ?     NA      Author… s_OaP… Oa & Paul 201…
+2 GB021-ab… abad1241    GB021        ?     NA      Author… s_OaP… Oa & Paul 201…
+3 GB022-ab… abad1241    GB022        ?     NA      Author… s_OaP… Oa & Paul 201…
+4 GB023-ab… abad1241    GB023        ?     NA      Author… s_OaP… Oa & Paul 201…
+5 GB024-ab… abad1241    GB024        2     GB024-2 NA      s_OaP… Oa & Paul 201…
+6 GB025-ab… abad1241    GB025        1     GB025-1 NA      s_OaP… Oa & Paul 201…
+
+
+# get all the data, resolving ID keys:
+> df.wide <- as.cldf.wide(gb, 'ValueTable')
+```
+
+
 ## Example Makefile
 
 ```make
