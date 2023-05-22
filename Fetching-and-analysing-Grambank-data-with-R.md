@@ -15,7 +15,8 @@ To streamline the workflow and prevent mishaps, the DLCE programmers, Russell an
    curl -o grambank-v1.0.3.zip https://zenodo.org/record/7844558/files/grambank/grambank-v1.0.3.zip?download=1
    unzip grambank-v1.0.3.zip
    ```
-   or use the python package cldfzenodo.
+   You can also use the python package cldfzenodo, download directly from inside R ([example here](https://github.com/HedvigS/personal-cookbook/blob/main/R/download_from_zenodo.R)) or just click download on the zipped file on the webpage for the resource.
+
    Each release of Grambank has a separate Zenodo entry with a different version number and DOI. The code above fetches version 1.0.3.
  
 CLDF-data is published continuously as versions on GitHub ([see here how to view releases on GitHub](https://docs.github.com/en/repositories/releasing-projects-on-github/viewing-your-repositorys-releases-and-tags)) and Zenodo ([see here for DOI versioning on Zenodo](https://blog.zenodo.org/2017/05/30/doi-versioning-launched/)). Each version has a unique URL and ID.
