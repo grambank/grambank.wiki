@@ -4,7 +4,7 @@ Withi the Grambank project we have several Git repositories. Below is a list of 
 * [grambank/grambank](https://github.com/grambank/grambank) - location of published CLDF-releases of Grambank, wiki and blank sheet for coders
   * [glottobank/grambank-cldf](https://github.com/glottobank/grambank-cldf) - old location, now **archived**.
 * [grambank/grambank-analysed](https://github.com/grambank/grambank-analysed) - scripts and data for analysis in grambank release paper
-* [grambank/pygrambank](https://github.com/grambank/pygrambank) - python module for grambank quality sanity checks
+* [grambank/pygrambank](https://github.com/grambank/pygrambank) - python module for grambank quality sanity checks and other tasks
 * [grambank/grambank.wiki](https://github.com/grambank/grambank/wiki/_new) - wiki (linked to grambank/grambank)
 * [glottobank/about](https://github.com/glottobank/about) - general repos for glottobank things, including the [paper-captains-document](https://github.com/glottobank/about/blob/master/Papers_plan_captains.md)
 
