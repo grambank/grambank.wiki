@@ -23,6 +23,8 @@ CLDF-data is published continuously as versions on GitHub ([see here how to view
 
 If you grab the data via GitHub, make sure to grab a specific version and not just the latest version. For example, [https://github.com/grambank/grambank/tree/master/cldf](https://github.com/grambank/grambank/tree/master/cldf) will update to the most recent state of the remote head of the main branch whereas [https://github.com/grambank/grambank/archive/refs/tags/v1.0.3.zip](https://github.com/grambank/grambank/archive/refs/tags/v1.0.3.zip) points specifically to zipped file of the contents of version 1.0.3. Generally, we recommend fetching published data from Zenodo rather than GitHub.
 
+The Grambank-project has several GitHub reposes, for an overview go [here](https://github.com/grambank/grambank/wiki/Git-repos-structure). There is a separate one for the clld-app (website), pygrambank, release paper analysis code, etc.
+
 2) Document clearly what version you are using - for example in a Makefile, README or other document easily available to a reader/user
 
 3) Read the CLDF data from the CSV tables in `grambank-grambank-7ae000c/cldf` or load the data into a SQLite database and access it from there (see below).  `7ae000c` refers to the most recent commit of the relevant version, this will change with each release.
