@@ -10,7 +10,7 @@ The wiki contains the following types of documentation of the project:
 
 You can find [a list of all articles for each feature here](https://github.com/grambank/Grambank/wiki/List-of-all-features). If you are a coder looking for new tasks, there is a priority list of in our shared Google Spreadsheet that includes both new languages and revision tasks.
 
-If you are not a project member but want to contribute, [please see this page](https://github.com/grambank/grambank/wiki/Contribute)
+If you are not a project member but want to contribute, [please see this page](https://github.com/grambank/grambank/wiki/Contribute) and the [FAQ](https://github.com/grambank/grambank/wiki/FAQ-(general)).
 
 # Contents by theme
 
