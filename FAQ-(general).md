@@ -24,7 +24,7 @@ Grambank is a part of the Cross-Linguistic Linked Data-project (CLLD). As such, 
 Grambank version 1.0 has 2,430 languages in it. There are approximately 7,000 languages in the world, and out of those [approximately 4,500 have grammatical descriptions that we can use as source material](https://glottolog.org/langdoc/status). We are adding new languages continuously, future releases will have more languages in it. We have not focussed on languages of Europe in our research plans, which is why for example Spanish and German are not included in the first release. We read grammars in many different languages, and there is no lack of material to include further languages - we just haven't gotten to them yet. Keep an eye out for future releases.
 
 # I have found a mistake! How do I help you fix it?
-Thank you for wanting to help improve the quality of our data-set. Please let us know |here](https://github.com/grambank/grambank/wiki/Contribute).
+Thank you for wanting to help improve the quality of our data-set. Please let us know [here](https://github.com/grambank/grambank/wiki/Contribute).
 
 # What is the relationship between the World Atlas of Language Structures and Grambank
 The World Atlas of Language Structures was a project between 2000-2013 at the Department of Linguistics at the Max Planck Institute for Evolutionary Anthropology in Leipzig. It consisted of many different scholars who collaborated on a joint database. Each chapter concerns different concepts and variables were coded by the authors of that chapter for a minimal set of 100 languages, and often many more.
