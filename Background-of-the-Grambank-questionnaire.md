@@ -21,10 +21,7 @@ The project is led by Harald Hammarström, Simon Greenhill, Russell Gray, Hedvig
 |International|_N/A_|DLCE, MPI-EVA|Tobias Weber & Hedvig Skirgård|Hoju Cha, Marvin Martiny, Grace Ephraums and Manuel Rüdisühli|
 |Colorado|Colorado, Boulder|Department of Linguistics, University of Colorado Boulder|Hannah Haynie| Elizabeth Goodrich|
 
-
-
-
-
+For a full list of coders, please go [here](https://grambank.clld.org/contributors).
 
 ## Acknowledgements of contributions from scholars
 
