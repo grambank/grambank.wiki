@@ -11,7 +11,7 @@ GB203 | What is the order of the adnominal collective universal quantifier ('all
 
 They can be binarised by turning each into two features, "Is the order XY?" and "Is the order YX?". In instances where the multi-state feature had been answered "both", this would trigger "yes" for both binarised features. There is [a R-script in the github repos grambank-analysed that performs this action appropriately](https://github.com/grambank/grambank-analysed/blob/main/R_grambank/make_wide_binarized.R).
 
-Since 2023-08 we have also updated [the underlying blank starter sheet ("Grambank_most_updated_sheet.tsv")](https://github.com/grambank/grambank/pull/46) and [all existing coding sheets to also include explicitly](https://github.com/glottobank/Grambank/pull/2606
+Since 2023-08 we have also updated [the underlying blank starter sheet ("Grambank_most_updated_sheet.tsv")](https://github.com/grambank/grambank/pull/46) - [new sheet here](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv) - and [all existing coding sheets to also include explicitly](https://github.com/glottobank/Grambank/pull/2606
 ) separate lines for the binarised version of the multi-state features. This allows coding of "?" for one of the features, but not both. For example, if there is clear evidence for the order of numerals and nouns being Num-N but the situation is more unclear with N-Num it is possible to code the first one as "yes" and the second one as "?".
 
 The binarised features that have been added follow the same principle as the above-mentioned R-approach, with "a" and "b" being added onto the original multi-state feature parameter ID.
