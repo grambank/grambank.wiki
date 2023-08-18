@@ -2,6 +2,8 @@ We prefer that if you use grambank data you cite the release paper and the datas
 
 We prefer that you include all names if possible. 
 
+For more practical guides for using Grambank data, go [here](https://github.com/grambank/grambank/wiki#2-practical-information-for-users-and-collaborators).
+
 ### Release paper:
 
 `@article{grambank_release,`
