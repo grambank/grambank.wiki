@@ -2,6 +2,8 @@ We are doing a lot of analysis with the Grambank data.
 
 To streamline the workflow and prevent mishaps, the DLCE programmers, Russell Gray and Simon Greenhill have decided on the following recommendations for DLCE-colleagues for getting data and analysing it.
 
+For more practical guides for using Grambank data, go [here](https://github.com/grambank/grambank/wiki#2-practical-information-for-users-and-collaborators).
+
 ## Assumptions
 
 * you work on analysis project-wise in dedicated private GitHub reposes, preferably under [Glottobank](https://github.com/glottobank). Later, this repos is made public upon publication of the relevant paper and contains the relevant analysis scripts for your science
