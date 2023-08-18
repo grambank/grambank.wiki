@@ -14,3 +14,5 @@ To get in touch with us concerning contributing, please file an [issue here](htt
 4) **Upload** the file to your email or GitHub issue
 
 Thank you for your interest in our database and the generosity you show us by contributing!
+
+For more practical guides for using Grambank data, go [here](https://github.com/grambank/grambank/wiki#2-practical-information-for-users-and-collaborators).
