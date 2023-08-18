@@ -66,6 +66,8 @@ In the meantime, here are some useful links:
 
 **[Basic scripting access](https://github.com/grambank/grambank/blob/master/recipes/README.md)**
 
+**[Table with meta-data on features for analysis (fusion score, informativity etc)](https://github.com/grambank/grambank-analysed/blob/main/R_grambank/feature_grouping_for_analysis.csv)**
+
 **Specific R scripts associated with the release paper (including binarisation and dialect-merging)**
 *  [README](https://github.com/grambank/grambank-analysed/blob/main/R_grambank/README.md)
 * [make wide and dialect merge](https://github.com/grambank/grambank-analysed/blob/main/R_grambank/make_wide.R)
@@ -77,8 +79,6 @@ In the meantime, here are some useful links:
 * [make PCA RGD color worldmap](https://github.com/grambank/grambank-analysed/blob/v1.0/R_grambank/PCA/PCA_plot_worldmaps.R)
 
 NB: some scripts require other scripts to be run beforehand. For example, make_wide_binarized.R requires make_glottolog-cldf_table.R and make_wide.R to be run first. You can see run order in the [makefile rules](https://github.com/grambank/grambank-analysed/blob/v1.0/R_grambank/Makefile).
-
-**[Table with meta-data on features for analysis (fusion score, informativity etc)](https://github.com/grambank/grambank-analysed/blob/main/R_grambank/feature_grouping_for_analysis.csv)**
 
 ## Using RCLDF:
 rcldf is a package for cldf-manipulation, coordinated by Simon Greenhill. It is not on CRAN, but you can install it directly from GitHub.
