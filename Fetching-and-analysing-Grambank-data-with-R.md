@@ -78,7 +78,7 @@ In the meantime, here are some useful links:
 * [make rest of theoretical scores](https://github.com/grambank/grambank-analysed/blob/v1.0/R_grambank/make_theo_scores.R)
 * [make PCA RGD color worldmap](https://github.com/grambank/grambank-analysed/blob/v1.0/R_grambank/PCA/PCA_plot_worldmaps.R)
 
-NB: some scripts require other scripts to be run beforehand. For example, make_wide_binarized.R requires make_glottolog-cldf_table.R and make_wide.R to be run first. You can see run order in the [makefile rules](https://github.com/grambank/grambank-analysed/blob/v1.0/R_grambank/Makefile).
+NB: some scripts require other scripts to be run beforehand. For example, make_wide_binarized.R requires make_glottolog-cldf_table.R and make_wide.R to be run first. You can see run order in the [makefile rules](https://github.com/grambank/grambank-analysed/blob/v1.0/R_grambank/Makefile). If you have questions about grambank-analysed scripts, contact Hedvig Skirgård.
 
 ## Using RCLDF:
 rcldf is a package for cldf-manipulation, coordinated by Simon Greenhill. It is not on CRAN, but you can install it directly from GitHub.
