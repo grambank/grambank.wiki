@@ -1,12 +1,12 @@
 We are doing a lot of analysis with the Grambank data. 
 
-To streamline the workflow and prevent mishaps, the DLCE programmers, Russell and Simon have decided on the following recommendations for DLCE-colleagues. They can also be used by outsiders.
+To streamline the workflow and prevent mishaps, the DLCE programmers, Russell Gray and Simon Greenhill have decided on the following recommendations for DLCE-colleagues for getting data and analysing it.
 
 ## Assumptions
 
 * you work on analysis project-wise in dedicated private GitHub reposes, preferably under [Glottobank](https://github.com/glottobank). Later, this repos is made public upon publication of the relevant paper and contains the relevant analysis scripts for your science
 * preferably: make the main branch "[protected](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)" to avoid major disruptions
-* we want to make reproducible science. you want to make sure that future people can re-create all the steps of your work from fetching data, doing analysis, making summaries etc. This means that all necessary input data (including what version) should be possible to easily get for another researcher either straight from the codebase (scripts to fetch data, git submodules etc) or by careful documentation and/or is just published straight in the codebase (for example through a zipped SQLlite file, see below). Other users should be able to run all the code on the specified data easily and without errors and disruptions. Ideally, we should qualify for [the OSF-badges "Open Data" and "Open Analytical Code"](https://osf.io/tvyxz/wiki/1.%20View%20the%20Badges/).
+* we want to make reproducible science. you want to make sure that future people can re-create all the steps of your work from fetching data, doing analysis, making summaries, plots etc. This means that all necessary input data (including what version) should be possible to easily get for another researcher either straight from the codebase (scripts to fetch data, git submodules etc) or by careful documentation and/or is just published straight in the codebase (for example through a zipped SQLlite file, see below). Other users should be able to run all the code on the specified data easily and without errors and disruptions. Ideally, Grambank projects should qualify for [the OSF-badges "Open Data" and "Open Analytical Code"](https://osf.io/tvyxz/wiki/1.%20View%20the%20Badges/).
 
 ## Fetching published data for R-users
 
@@ -44,7 +44,6 @@ The Grambank-project has several GitHub reposes, for an overview go [here](https
 
 There are several reasons for using an SQL interface to the data, one of them is the relationship between the files in a CLDF-dataset and the CLDF-ontology, i.e. is the "LanguageTable" found in the file called "languages.csv"? By making a SQLite file, you can point to files reliably using the ontology-terms and not rely on stable file names. Accessing the data via SQLite will also help unifying the interface for functions in a Grambank R package - see below. Since manipulating (e.g. joining or filtering) data using SQL is very efficient, this will also make it possible to run analyses without the need write/read intermediate data representations to/from files.
 
-
 ## Doing common actions
 
 In different projects, we often have to do the same tasks. For example:
@@ -54,7 +53,7 @@ In different projects, we often have to do the same tasks. For example:
 * prune EDGE-tree or other phylogenies appropriately
 * render theoretical metrics (fusion, informativity etc)
 
-So far we have used ad-hoc solutions, mainly by either copy-pasting scripts from [grambank-analysed](https://github.com/grambank/grambank-analysed) or using grambank-analysed as [a git submodule inside other projects](https://github.blog/2016-02-01-working-with-submodules/). We want to streamline this by creating an R-package instead. Simon is coordinating this.
+So far we have used ad-hoc solutions, mainly by either copy-pasting scripts from [grambank-analysed](https://github.com/grambank/grambank-analysed) or using grambank-analysed as [a git submodule inside other projects](https://github.blog/2016-02-01-working-with-submodules/). We want to streamline this by creating an R-package instead. Simon Greenhill is coordinating this.
 
 Next time you need to do a common task with Grambank data, file an issue at [rgrambank](https://github.com/grambank/rgrambank) to create a function in the package. The functions need to be things we are doing repeatedly in different projects.
 
