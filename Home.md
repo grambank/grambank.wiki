@@ -2,7 +2,6 @@ This is the Grambank wiki. It is used to store documentation of features, coding
 
 The wiki contains the following types of documentation of the project:
 
-0. A list of glosses used in this wiki
 1. Background information about the questionnaire
 2. Practical information for users and collaborators
 3. Notes on coding methodology
@@ -18,91 +17,91 @@ If you are not a project member but want to contribute, [please see this page](h
 
 You can search the individual articles alphabetically using the sidebar and by using the search bar on the right side of this page. Alternatively, the following list presents each article by theme. This list is preliminary. More articles will be added and some will be removed by the time the wiki is finished.
 
-### 0. [Glossing abbreviations used in this wiki](https://github.com/grambank/grambank/wiki/Glossing-abbreviations-used-in-this-wiki)
-
 ### 1. Background information about the questionnaire  
 
-    1.1 [Background of the Grambank questionnaire](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire)  
+1.1 [Background of the Grambank questionnaire](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire)  
 
-    1.2 [Logical dependencies between features](https://github.com/grambank/grambank/wiki/Logical-dependencies-between-features)  
+1.2 [Logical dependencies between features](https://github.com/grambank/grambank/wiki/Logical-dependencies-between-features)  
 
-    1.3 [General FAQ](https://github.com/grambank/grambank/wiki/FAQ-(general))  
+1.3 [General FAQ](https://github.com/grambank/grambank/wiki/FAQ-(general))  
 
 ### 2. Practical information for users and collaborators
 
-    2.1 [How to cite Grambank](https://github.com/grambank/grambank/wiki/Citing-grambank)
+2.1 [How to cite Grambank](https://github.com/grambank/grambank/wiki/Citing-grambank)
 
-    2.2 [Fetching data and analysing with R](https://github.com/grambank/grambank/wiki/Fetching-and-analysing-Grambank-data-with-R)
+2.2 [Fetching data and analysing with R](https://github.com/grambank/grambank/wiki/Fetching-and-analysing-Grambank-data-with-R)
 
-    2.3 [Git repos structure](https://github.com/grambank/grambank/wiki/Git-repos-structure)
+2.3 [Git repos structure](https://github.com/grambank/grambank/wiki/Git-repos-structure)
 
-    2.4 [Contributing: suggesting changes or additional data](https://github.com/grambank/grambank/wiki/Contribute)
+2.4 [Contributing: suggesting changes or additional data](https://github.com/grambank/grambank/wiki/Contribute)
 
 ### 3. Notes on coding methodology
  
-    3.1 [Basics of coding Grambank](https://github.com/grambank/grambank/wiki/Basics-of-coding-Grambank)
+3.1 [Basics of coding Grambank](https://github.com/grambank/grambank/wiki/Basics-of-coding-Grambank)
 
-    3.2 [How we learn about a language's structure so that we might code](https://github.com/grambank/grambank/wiki/How-we-learn-about-the-languages%E2%80%99-structure-so-that-we-might-code)
+3.2 [How we learn about a language's structure so that we might code](https://github.com/grambank/grambank/wiki/How-we-learn-about-the-languages%E2%80%99-structure-so-that-we-might-code)
 
-    3.3 [Coding strategies, hints and suggestions](https://github.com/grambank/grambank/wiki/Coding-strategies,-hints-and-suggestions)
+3.3 [Coding strategies, hints and suggestions](https://github.com/grambank/grambank/wiki/Coding-strategies,-hints-and-suggestions)
 
-    3.4 [Absence of evidence and evidence of absence](https://github.com/grambank/grambank/wiki/Absence-of-evidence)
+3.4 [Absence of evidence and evidence of absence](https://github.com/grambank/grambank/wiki/Absence-of-evidence)
 
-    3.5 [Language internal variation and different strategies for one function](https://github.com/grambank/grambank/wiki/Language-internal-variation-and-different-strategies-for-one-function)  
+3.5 [Language internal variation and different strategies for one function](https://github.com/grambank/grambank/wiki/Language-internal-variation-and-different-strategies-for-one-function)  
 
 ### 4. Notes on terminology and comparative concepts
 
-    4.1 [Terminology and concepts](https://github.com/grambank/grambank/wiki/Terminology-and-concepts)
+4.1 [Terminology and concepts](https://github.com/grambank/grambank/wiki/Terminology-and-concepts)
 
-    4.2 [Wordhood and phonological boundness](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence)
+4.2 [Wordhood and phonological boundness](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence)
 
-    4.3 [Morphology](https://github.com/grambank/grambank/wiki/'on-the-verb-noun'-or-'by-morphology')
+4.3 [Morphology](https://github.com/grambank/grambank/wiki/'on-the-verb-noun'-or-'by-morphology')
 
-    4.4 [Affixes and clitics](https://github.com/grambank/grambank/wiki/Affixes-and-clitics)
+4.4 [Affixes and clitics](https://github.com/grambank/grambank/wiki/Affixes-and-clitics)
 
-    4.5 [Particles](https://github.com/grambank/grambank/wiki/Particles)
+4.5 [Particles](https://github.com/grambank/grambank/wiki/Particles)
 
-    4.6 [Agreement](https://github.com/grambank/grambank/wiki/Agreement)
+4.6 [Agreement](https://github.com/grambank/grambank/wiki/Agreement)
 
-    4.7 [Indexing vs. pronouns](https://github.com/grambank/grambank/wiki/Indexing-vs.-pronouns)
+4.7 [Indexing vs. pronouns](https://github.com/grambank/grambank/wiki/Indexing-vs.-pronouns)
 
-    4.8 [Core arguments (S, A and P)](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P))
+4.8 [Core arguments (S, A and P)](https://github.com/grambank/grambank/wiki/Core-arguments-(S,-A-and-P))
 
-    4.9 [Noun Classes and Classifiers](https://github.com/grambank/grambank/wiki/Noun-Classes-and-Classifiers)
+4.9 [Noun Classes and Classifiers](https://github.com/grambank/grambank/wiki/Noun-Classes-and-Classifiers)
 
-    4.10 [Relative clauses](https://github.com/grambank/grambank/wiki/Relative-Clauses)
+4.10 [Relative clauses](https://github.com/grambank/grambank/wiki/Relative-Clauses)
 
-    4.11 [Dedicated marking](https://github.com/grambank/grambank/wiki/Dedicated-marking)
+4.11 [Dedicated marking](https://github.com/grambank/grambank/wiki/Dedicated-marking)
 
-    4.12 [Obligatory marking](https://github.com/grambank/grambank/wiki/Obligatoriness)
+4.12 [Obligatory marking](https://github.com/grambank/grambank/wiki/Obligatoriness)
 
-    4.13 [Productivity](https://github.com/grambank/grambank/wiki/Productivity)
+4.13 [Productivity](https://github.com/grambank/grambank/wiki/Productivity)
 
-    4.14 [Grammatical gender and other notions of gender](https://github.com/grambank/grambank/wiki/Grammatical-gender-and-other-notions-of-gender)
+4.14 [Grammatical gender and other notions of gender](https://github.com/grambank/grambank/wiki/Grammatical-gender-and-other-notions-of-gender)
+
+4.15 [Glossing abbreviations used in this wiki](https://github.com/grambank/grambank/wiki/Glossing-abbreviations-used-in-this-wiki)
 
 ### 5. [Wiki articles about the individual Grambank features](https://github.com/grambank/grambank/wiki/List-of-all-features)  
 
 ### 6. Practical information for coders and patrons  
 
-    6.1 [Preliminaries on typology in general](https://github.com/grambank/grambank/wiki/Some-preliminaries-on-typology-in-general-as-it-relates-to-Grambank)
+6.1 [Preliminaries on typology in general](https://github.com/grambank/grambank/wiki/Some-preliminaries-on-typology-in-general-as-it-relates-to-Grambank)
 
-    6.2 [Responsibilities for parties involved in Grambank](https://github.com/grambank/grambank/wiki/Responsibilities-for-parties-involved-in-Grambank)
+6.2 [Responsibilities for parties involved in Grambank](https://github.com/grambank/grambank/wiki/Responsibilities-for-parties-involved-in-Grambank)
 
-    6.3 [Interacting with experts](https://github.com/grambank/grambank/wiki/Interacting-with-experts)
+6.3 [Interacting with experts](https://github.com/grambank/grambank/wiki/Interacting-with-experts)
 
-    6.4 [Referencing sources in Grambank](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank)
+6.4 [Referencing sources in Grambank](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank)
 
-    6.5 [Submitting coding sheets via Pull Requests (PR)](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
+6.5 [Submitting coding sheets via Pull Requests (PR)](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
 
-    6.6 [Revising existing coding](https://github.com/grambank/grambank/wiki/Revising-existing-coding)
+6.6 [Revising existing coding](https://github.com/grambank/grambank/wiki/Revising-existing-coding)
 
-    6.7 [Revision suggestion workflow](https://github.com/grambank/grambank/wiki/Revision-suggestion-management-workflow)
+6.7 [Revision suggestion workflow](https://github.com/grambank/grambank/wiki/Revision-suggestion-management-workflow)
 
-    6.8 [Encountering and solving coding problems](https://github.com/grambank/grambank/wiki/Encountering-coding-problems-and-solving-them)
+6.8 [Encountering and solving coding problems](https://github.com/grambank/grambank/wiki/Encountering-coding-problems-and-solving-them)
 
-    6.9 [FAQ (coders)](https://github.com/grambank/grambank/wiki/FAQ-(coders))
+6.9 [FAQ (coders)](https://github.com/grambank/grambank/wiki/FAQ-(coders))
 
-    6.10 [Leaving the Grambank team](https://github.com/grambank/grambank/wiki/Leaving-grambank-as-a-coder)
+6.10 [Leaving the Grambank team](https://github.com/grambank/grambank/wiki/Leaving-grambank-as-a-coder)
 
 ###  Contributors
 
