@@ -162,5 +162,5 @@ Guide for non-ASCII characters in TeX notation:
 {\^o} = ô
 {\ss} = ß
 
-If you write TeX, use the package "CJKutf8" to render the Chinese characters.
+If you write in TeX, use XeLaTeX for compilation to ensure the representation of Chinese characters. 
 ```
