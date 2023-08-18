@@ -13,3 +13,5 @@ Please note that Grambank is still actively growing. We're going to make further
 Go [here](https://github.com/grambank/grambank/wiki/Fetching-and-analysing-Grambank-data-with-R) for guidelines on fetching Grambank data for analysis in research projects.
 
 For collaborators, check the directory called "original sheets" in glottobank/Grambank for current raw coverage and check the to do-list for what is on its way in.
+
+For more practical guides for using Grambank data, go [here](https://github.com/grambank/grambank/wiki#2-practical-information-for-users-and-collaborators).
