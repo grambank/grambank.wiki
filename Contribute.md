@@ -1,5 +1,7 @@
 If you are working in language description or a typological project and would like to contribute to our database, you can! Our database is continuously improved, we revise and complete older coding and we welcome input from others.
 
+We are continuously releasing new versions. The data set on our website ([grambank.clld.org](https://grambank.clld.org/)) represents the version of the data in the most recent release. We may have made updates since then (including updates initiated by you!). Please be patient as we work through the motions of updating the data set and releasing new versions.
+
 We are open to contributions of languages currently not included, or suggestions for changes to already existing coding. See [acknowledgements here](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire#acknowledgements-of-contributions-from-scholars) for people who have already contributed to the project.
 
 The questionnaire and project involve particular terminology and procedures that require training to fully understand. [This wiki](https://github.com/grambank/grambank/wiki) outlines our approach, but we recognize that this can be a lot to take in for an outsider. We have trained coders who can communicate with you and take you through the questionnaire and procedures if you need clarification.
