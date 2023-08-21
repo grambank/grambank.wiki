@@ -35,6 +35,8 @@ You can search the individual articles alphabetically using the sidebar and by u
 
 2.4 [Contributing: suggesting changes or additional data](https://github.com/grambank/grambank/wiki/Contribute)
 
+2.5 [Contact](https://github.com/grambank/grambank/wiki/Contact)
+
 ### 3. Notes on coding methodology
  
 3.1 [Basics of coding Grambank](https://github.com/grambank/grambank/wiki/Basics-of-coding-Grambank)
