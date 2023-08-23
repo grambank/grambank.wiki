@@ -87,6 +87,12 @@ If you are working with specifically [the Gray et al-tree of Austronesian from 2
 ) ([list of Oceanic duplicates to drop here](https://github.com/HedvigS/Oceanic_computational_ASR/blob/2b898e248dd5c823abfb572b8a117a9b2715794c/code/01_requirements.R#L227
 )).
 
+If you use the EDGE-tree by Bockaert et al, please take note to cite:
+
+```
+Bouckaert, R., Redding, D., Sheehan, O., Kyritsis, T., Gray, R., Jones, K. E., & Atkinson, Q. (2022). Global language diversification is linked to socio-ecology and threat status. Preprint. https://osf.io/preprints/socarxiv/f8tr6/
+```
+
 ## Using RCLDF:
 rcldf is a package for cldf-manipulation, coordinated by Simon Greenhill. It is not on CRAN, but you can install it directly from GitHub.
 
