@@ -1,12 +1,30 @@
-Withi the Grambank project we have several Git repositories. Below is a list of help guide:
+Within the Grambank project we have several Git repositories. Below is a list of of them, for internal and external use.
 
-* [glottobank/Grambank](https://github.com/glottobank) - the everyday raw dataset coders work with continously (PRIVATE)
-* [grambank/grambank](https://github.com/grambank/grambank) - location of published CLDF-releases of Grambank, wiki and blank sheet for coders
-  * [glottobank/grambank-cldf](https://github.com/glottobank/grambank-cldf) - old location, now **archived**.
-* [grambank/grambank-analysed](https://github.com/grambank/grambank-analysed) - scripts and data for analysis in grambank release paper
+### Data locations
+* [grambank/grambank](https://github.com/grambank/grambank) - location of published CLDF-releases of Grambank and blank sheet for coders
+  * [glottobank/grambank-cldf](https://github.com/glottobank/grambank-cldf) - old location for grambank cldf releases, now **archived**.
+* [grambank/grambank.wiki](https://github.com/grambank/grambank/wiki/_new) - wiki with documentation (linked to grambank/grambank)
+
+## Code associated with specific published papers
+* [grambank/grambank-analysed](https://github.com/grambank/grambank-analysed) - Skirgård et al (2023). Grambank reveals the importance of genealogical constraints on linguistic diversity and highlights the impact of language loss. Science Advances, 9(16), eadg6175.
+* [HedvigS/Oceanic_computational_ASR)[https://github.com/HedvigS/Oceanic_computational_ASR] - Skirgård (in press) {Disentangling Ancestral State Reconstruction in historical linguistics: Comparing classic approaches and new methods using Oceanic grammar. Diachronica.
+* [OlenaShcherbakova/Sociodemographic_factors_complexity](https://github.com/OlenaShcherbakova/Sociodemographic_factors_complexity) - Shcherbakova et al (2023). Societies of strangers do not speak less complex languages. Science Advances, 9(33), eadf7704.
+* [NataliiaHue/stability](https://github.com/NataliiaHue/stability) - Hübler, N. (2022). Phylogenetic signal and rate of evolutionary change in language structures. Royal Society Open Science, 9(3), 211252.
+* [grambank/gramgaps](https://github.com/grambank/gramgaps) - Lesage et al (2022). Overlooked data in typological databases: What grambank teaches us about gaps in grammars. In 13th Conference on Language Resources and Evaluation (LREC 2022) (pp. 2884-2890). European Language Resources Association (ELRA). (NOT PUBLIC)
+
+## R and python software development
 * [grambank/pygrambank](https://github.com/grambank/pygrambank) - python module for grambank quality sanity checks and other tasks
-* [grambank/grambank.wiki](https://github.com/grambank/grambank/wiki/_new) - wiki (linked to grambank/grambank)
-* [glottobank/about](https://github.com/glottobank/about) - general repos for glottobank things, including the [paper-captains-document](https://github.com/glottobank/about/blob/master/Papers_plan_captains.md)
+* [grambank/rgrambank](https://github.com/grambank/rgrambank)
+* [SimonGreenhill/rcldf](https://github.com/SimonGreenhill/rcldf)
+* [](https://github.com/cldf/cldfbench)
+* [](https://github.com/cldf/pycldf)
+
+## Non-public internal reposes for project organisation
+* [glottobank/Grambank](https://github.com/glottobank) - the everyday raw dataset coders work with continuously (NOT PUBLIC)
+* [glottobank/about](https://github.com/glottobank/about) - general repos for glottobank things, including the [paper-captains-document](https://github.com/glottobank/about/blob/master/Papers_plan_captains.md) (NOT PUBLIC)
+https://github.com/glottobank/ELDP-glottobank
+
+
 
 Please note that Grambank is still actively growing. We're going to make further versions, and we have a to do-list for new languages and for quality control. A language you're looking for might already be in our to do-list or is already included in future releases. Please check with us before coding a new language or revising coding so that we can avoid double work.
 
