@@ -1,4 +1,4 @@
-Within the Grambank project we have several Git repositories. Below is a list of of them, for internal and external use.
+Within the Grambank project we have several Git repositories. Below is a list of of them, for internal and external use. Not all are public, private ones are only accessible to specific collaborators.
 
 ### Data locations
 * [grambank/grambank](https://github.com/grambank/grambank) - location of published CLDF-releases of Grambank and blank sheet for coders
