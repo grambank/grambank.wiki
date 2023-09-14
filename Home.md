@@ -35,7 +35,9 @@ You can search the individual articles alphabetically using the sidebar and by u
 
 2.4 [Contributing: suggesting changes or additional data](https://github.com/grambank/grambank/wiki/Contribute)
 
-2.5 [Contact](https://github.com/grambank/grambank/wiki/Contact)
+2.5 [Advice for constructing cross-linguistic databases](https://github.com/grambank/grambank/wiki/Advice-for-typological-database-construction)
+
+2.6 [Contact](https://github.com/grambank/grambank/wiki/Contact)
 
 ### 3. Notes on coding methodology
  
