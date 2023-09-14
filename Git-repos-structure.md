@@ -22,8 +22,7 @@ Within the Grambank project we have several Git repositories. Below is a list of
 ### Non-public internal reposes for project organisation
 * [glottobank/Grambank](https://github.com/glottobank) - the everyday raw dataset coders work with continuously (NOT PUBLIC)
 * [glottobank/about](https://github.com/glottobank/about) - general repos for glottobank things, including the [paper-captains-document](https://github.com/glottobank/about/blob/master/Papers_plan_captains.md) (NOT PUBLIC)
-https://github.com/glottobank/ELDP-glottobank
-
+* [glottobank/ELDP-glottobank](https://github.com/glottobank/ELDP-glottobank) - repos for coordinating coding associated with the Glottobank - ELDP small grants.
 
 ## Notes
 Please note that Grambank is still actively growing. We're going to make further versions, and we have a to do-list for new languages and for quality control. A language you're looking for might already be in our to do-list or is already included in future releases. Please check with us before coding a new language or revising coding so that we can avoid double work.
