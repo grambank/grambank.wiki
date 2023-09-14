@@ -13,7 +13,7 @@ Within the Grambank project we have several Git repositories. Below is a list of
 * [grambank/gramgaps](https://github.com/grambank/gramgaps) - Lesage et al (2022). Overlooked data in typological databases: What grambank teaches us about gaps in grammars. In 13th Conference on Language Resources and Evaluation (LREC 2022) (pp. 2884-2890). European Language Resources Association (ELRA). (NOT PUBLIC)
 
 ### R and python software development
-* [grambank/pygrambank](https://github.com/grambank/pygrambank) - python module for grambank quality sanity checks and other tasks
+* [grambank/pygrambank](https://github.com/grambank/pygrambank) - python module for grambank quality sanity checks of submitted coding sheets and other tasks
 * [grambank/rgrambank](https://github.com/grambank/rgrambank) - R package for common Grambank analysis tasks
 * [SimonGreenhill/rcldf](https://github.com/SimonGreenhill/rcldf) - R package for cldf-dataset handling
 * [cldf/cldfbench](https://github.com/cldf/cldfbench) - python module for creating cldf-dataets
