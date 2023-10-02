@@ -1,14 +1,16 @@
-Based on Grambank, here are some principles for the construction of typological databases that we recommend other projects consider:
+Based on Grambank, here are some principles for the construction of typological databases that we recommend other projects consider. Below are also general project management advice that may be relevant outside of linguistics or even outside academia.
 
-* consider the specific research questions you want to address *first* before designing features
-* do a pilot of the questionnaire before taking on the full sample you want to cover. make a smaller language sample, go through all of the features for that set and revisit anywhere you need to change definitions, tighten up documentation etc.
-* write a short and a medium length descriptions for each feature that is practically oriented and continuously updated. Review our [Grambank feature wiki  articles](https://github.com/grambank/grambank/wiki/List-of-all-features) as a suggestion for format
-* when you can, opt for aggregating data later. For example, have a set of several binary features instead of one asking for what the "major" strategy is
+##  Advice when making a cross-linguistic database
+
+* Consider the specific research questions you want to address *first* before designing features
+* Run a pilot phase of the questionnaire before taking on the full sample you want to cover. In this pilot phase, take a smaller language sample, go through all of the features and revisit anywhere you need to change definitions, tighten up documentation etc.
+* write short and medium length descriptions for each feature that is practically oriented and continuously updated. Review our [Grambank feature wiki  articles](https://github.com/grambank/grambank/wiki/List-of-all-features) as a suggestion for format. Short = the feature question itself, medium = the summary in the wiki article and long = the entire wiki article with procedure etc.
+* When you can, opt for aggregating data later. For example, have a set of several binary features instead of one asking for what the "major" strategy is.
 * consider incorporating coding of form as well as pattern, i.e. when you ask "is there a past tense suffix?" also have a space to type in what the actual suffix looks like
 * consider if you can incorporate confidence in coding or proportion of variation as an extra variable for each data point (see APiCS section on relative importance [here](https://apics-online.info/about))
 * avoid features or feature values that capture "other" options
 * assign each feature a unique ID. It does not need to meaningful or follow in a neat sequential order with other features. It needs to be unique and stable
-* Order of features and datapoints is irrelevant. No description or data point comment should contain "as above". Users may reorder or subset data.
+* The order of features and data points are irrelevant. No description or data point comment should contain "as above". Users may reorder or subset data. 
 * specify valid values for each feature clearly
 * release your data as CLDF (possible in addition to other formats). [You don't need to curate your CLDF as data from the start.](https://github.com/grambank/grambank/wiki/CLDF-and-Git-reposes)
 * be consistent. Features should be coded the exact same way in every language regardless of family or region.
@@ -28,5 +30,25 @@ Based on Grambank, here are some principles for the construction of typological 
    - in the description of the coding issue, be very explicit and clear what exactly the problem is and what information you already have
    - keep meeting notes as well as an agenda
    - make the person keeping the notes and the person chairing the meeting two different people
-   - for meetings, focus on problem solving and stick to concrete issues (not hypotheticals)
-   - see more on our problem solving workflow [here](https://github.com/grambank/grambank/wiki/Encountering-coding-problems-and-solving-them)
+   - for meetings, focus on problem-solving and stick to concrete issues (not hypotheticals)
+   - see more on our coding problem-solving workflow [here](https://github.com/grambank/grambank/wiki/Encountering-coding-problems-and-solving-them)
+
+
+## General project management
+
+The Grambank project has been ongoing for many years and involved a large number of people, many of whom are not in the same country let alone the same city. The work is complex and constantly generates decision points. This has necessitated the development of a remote network and project management practices to ensure quality work and happy workers. The project management has some similarities with [the scrum approach in software development](https://en.wikipedia.org/wiki/Scrum_(software_development) and techniques from Swedish non-profit leisure associations. Here are some general points that may be transferrable to other projects facing similar challenges, be they in academia, industry or elsewhere.
+
+* **There is no such thing as a flat hierarchy**. It is better to explicit and clear about who has the power to make what decisions than hide behind the false pretense that power is distributed equally. This makes it easier to move forward, and it also facilitates locating where the responsibility lies in the future. Leaders can and should take input, but in the end, everyone should know where authority lies. Draw a tree diagram if you need to.
+* **Reject suggestions without being dismissive**. Not all ideas are good or feasible. Everyone can make suggestions that are bad or otherwise not suitable. The group, and in particular the person in charge, needs to be able to say "no" without also embarrassing the person who made the suggestion. Acknowledging the good parts and outlining why the idea is not _feasible_ as opposed to inherently _bad_ is often the best way. Group members who feel dismissed will be less happy, produce less good work and give less input to discussions etc. This is bad for the group's goals.
+* **Aggregate decisions into dedicated time slots**. It is generally not acceptable to interrupt someone else's work directly when you have an idea or a problem. Keep regular meetings with agendas that everyone can add to. In that way, all group members can move forward safe in the knowledge that their issue will be addressed while at the same time, everyone's focus time is respected. 
+   * Advanced level: label agenda items as "information dissemination" or "decision". These are generally the only two kinds of items you should have in a meeting. If a decision is made, write explicitly who is responsible for taking action and reporting back.
+* **Keep track**. When decisions are made, keep a written record somewhere of it. If an issue needs a follow-up, keep it on the agenda for the next meeting.
+* **Terminate rather than let slip through the cracks**. If something isn't working out, be explicit about putting an end to it. Don't let (sub-)projects fall into the limbo state of "Are we still doing that or did we decide to drop it?". Not everything was meant to be, say goodbye and let go.
+* **Telepathy is not real (yet)**. Your colleagues are not mind-readers, you will need to be explicit about many things that you may believe are obvious. Conversely, people may tell you things you think are obvious and you may find that patronizing. It is possible (but not necessary) that it is not patronizing, just someone being extra careful about being explicit. State clearly what you know, what you assume and the conclusions you draw.
+* **E-mails are tricky**. Everyone has their own way of dealing with e-mails and e-mails will probably feature a lot in your project management. At the very start of your project, have a frank and explicit conversation about how e-mails will feature. Possible guidelines are:
+   * Use informative headings with distinct keyword, this helps _everyone_ find things.
+   * Don't expect replies within unreasonable time limits (consider people's time zones, care responsibilities, vacation etc.).
+* **Centralise work and information**. Reduce the number of platforms (Google, GitHub, Tableau, Slack etc) you use and the number of structures within them (folders, repos, tables etc). The fewer places people have to look for information, the less cognitively taxing. If you have many, keep one document in one place that lists them (e.g. [our repos wiki article](https://github.com/grambank/grambank/wiki/Git-repos-structure)).
+
+
+
