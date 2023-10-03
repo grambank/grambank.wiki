@@ -57,7 +57,7 @@ The Grambank project has been ongoing for many years and involved a large number
    * Be mindful of who receives the message when you reply-all.
    * Avoid long threads, when possible use short in-line responses and call to a meeting for anything that is generating paragraph-length e-mail threads.
 * **Centralise work and information**. Reduce the number of platforms (Google, GitHub, Tableau, Slack etc) you use and the number of structures within them (folders, repos, tables etc). The fewer places people have to look for information, the less cognitively taxing. If you have many, keep one document that lists them (e.g. [our GitHub repos wiki article](https://github.com/grambank/grambank/wiki/Git-repos-structure)). When possible, explore if you can aid people in using fewer tools. For example, is it possible to make the group calendar viewable in Google Calendar, Apple's iCal etc.? If so, group members are less likely to miss events.
-* **Don't Repeat Yourself (DRY)**. Don't store the same information in several places, only keep information in one place and if necessary use links between places. It is hard to keep multiple locations in sync, discrepancies are likely to arise and cause frustration and unnecessary workload.
+* **Don't Repeat Yourself (DRY)**. Don't store the same information in several places, only keep information in one place and if necessary use links between places. It is hard to keep multiple locations in sync, discrepancies are likely to arise and cause frustration and unnecessary workload. This is [a principle in software development](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself), but is relevant outside of programming too.
 
 
 
