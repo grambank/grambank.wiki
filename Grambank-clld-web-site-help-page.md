@@ -11,17 +11,14 @@ There are two horizontal menu bars. The top one contains tabs for information ab
 ## Feature values on a map
 Click the tab "Features" in the top menu. Select a feature. Scroll down to the heading "map".
 
-## Combine features 
+## Combining features 
 Click the tab "Features" in the top menu. Select a feature. Scroll down to a section with the sentence _You may combine this variable with a different variable by selecting on in the list below and clicking "Submit"._
 
 Once you click "Submit", you will be taken to a new webpage with a map and table illustrating the combination of the features you selected. The URL will contain the Feature ID numbers, for example [https://grambank.clld.org/combinations/GB020_GB023](https://grambank.clld.org/combinations/GB020_GB023). If you add further Feature ID numbers to this URL, they will also be included, for example [https://grambank.clld.org/combinations/GB020_GB023_GB058](https://grambank.clld.org/combinations/GB020_GB023_GB058). 
 
+## Feature on tree
+Go to the tab "Languages and dialects" in the top menu. Click on the language family in the column "Family". At the top of the page, there is a section where you can select a feature. Once you click "Submit", you will be taken to a page showing that feature for that language family in a map and if you scroll down also on a tree.
 
-
-
-You may combine this variable with a different variable by selecting on in the list below and clicking "Submit".
-
- 
 
 
 # General info
