@@ -26,6 +26,10 @@ Grambank is not involved in defining language family trees or coordinates, this 
 
 Naturally, all users are free to map Grambank data to other language family trees and geographic locations. The CLDF-release also comes with ISO 639-3 language codes (what SIL International uses in Ethnologue) and names to facilitate cross-dataset research.
 
+## Further functionalities, such as comparing languages, other kinds of plotting, combining datasets, etc
+
+The web browser interface for Grambank is just providing basic access to the dataset. For further visualizations and analysis, we suggest you [download](https://grambank.clld.org/download) the dataset and access it through python/R/spreadsheet programs etc. For advice on using R with Grambank, go [here](https://github.com/grambank/grambank/wiki/Fetching-and-analysing-Grambank-data-with-R).
+
 # General info
 ## Versions and citing
 The dataset is released in versions, with additions and revisions each time. If you use the dataset, please note clearly what version is used. Please see our instructions [here](https://github.com/grambank/grambank/wiki/Citing-grambank) for citing Grambank.
