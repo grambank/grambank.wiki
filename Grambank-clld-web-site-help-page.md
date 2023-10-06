@@ -3,6 +3,26 @@ Grambank is a database that is available in a web browser interface (grambank.cl
 # Functionalities of the web browser-interface
 The web browser interface is built on the CLLD framework. 
 
+## Menus
+![Screenshot 2023-10-06 at 12 59 39](https://github.com/grambank/grambank/assets/5327845/460287a2-09b2-43b6-b339-0ccf44181dac)
+
+There are two horizontal menu bars. The top one contains tabs for information about the dataset. The bottom one contains information about the website
+
+## Feature values on a map
+Click the tab "Features" in the top menu. Select a feature. Scroll down to the heading "map".
+
+## Combine features 
+Click the tab "Features" in the top menu. Select a feature. Scroll down to a section with the sentence _You may combine this variable with a different variable by selecting on in the list below and clicking "Submit"._
+
+Once you click "Submit", you will be taken to a new webpage with a map and table illustrating the combination of the features you selected. The URL will contain the Feature ID numbers, for example [https://grambank.clld.org/combinations/GB020_GB023](https://grambank.clld.org/combinations/GB020_GB023). If you add further Feature ID numbers to this URL, they will also be included, for example [https://grambank.clld.org/combinations/GB020_GB023_GB058](https://grambank.clld.org/combinations/GB020_GB023_GB058). 
+
+
+
+
+You may combine this variable with a different variable by selecting on in the list below and clicking "Submit".
+
+ 
+
 
 # General info
 ## Versions and citing
