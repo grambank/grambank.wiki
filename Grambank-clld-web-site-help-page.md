@@ -6,7 +6,7 @@ The web browser interface is built on the CLLD framework.
 ## Menus
 ![Screenshot 2023-10-06 at 12 59 39](https://github.com/grambank/grambank/assets/5327845/460287a2-09b2-43b6-b339-0ccf44181dac)
 
-There are two horizontal menu bars. The top one contains tabs for information about the dataset. The bottom one contains information about the website. The bottom menu is only available when on the home tab in the first menu.
+There are two horizontal menu bars. The top one contains tabs for information about the dataset. The bottom one is a sub-menu to the tab "home" on the first menu.
 
 ## Feature values on a map
 Click the tab "Features" in the top menu. Select a feature. Scroll down to the heading "map".
