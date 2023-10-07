@@ -19,13 +19,6 @@ Once you click "Submit", you will be taken to a new webpage with a map and table
 ## Visualizing feature values on a language family tree
 Go to the tab "Languages and dialects" in the top menu. Click on the language family in the column "Family". At the top of the page, there is a section where you can select a feature. Once you click "Submit", you will be taken to a page showing that feature for that language family in a map and if you scroll down also on a tree, see example [here](https://grambank.clld.org/familys/aust1307?feature=GB020#tree-container). The URL will specify the language family glottocode and Grambank feature ID, you can share this URL to send others to the page.
 
-## Language family trees and locations
-Grambank uses language codes from the catalog Glottolog to identify languages uniquely (glottocodes). By extension, we also make it possible to use language family trees and coordinates from Glottolog in our web browser interface visualizations and CLDF-data release. 
-
-Grambank is not involved in defining language family trees or coordinates, this is all handled by Glottolog editors. See their definitions for language families [here](https://glottolog.org/glottolog/glottologinformation#classification) and geographic coordinates [here](https://glottolog.org/glottolog/glottologinformation#coordinates). Any suggestions for changes regarding language names, trees or locations should be [directed to glottolog](https://glottolog.org/meta/contact). Changes made in Glottolog will ripple out to Grambank and other CLDF-datasets like Lexibank, Dictionaria etc.
-
-Naturally, all users are free to map Grambank data to other language family trees and geographic locations. The CLDF-release also comes with ISO 639-3 language codes (what SIL International uses in Ethnologue) and names to facilitate cross-dataset research.
-
 ## Further functionalities, such as comparing languages, other kinds of plotting, combining datasets, etc
 
 The web browser interface for Grambank is just providing basic access to the dataset. For further visualizations and analysis, we suggest you [download](https://grambank.clld.org/download) the dataset and access it through python/R/spreadsheet programs etc. For advice on using R with Grambank, go [here](https://github.com/grambank/grambank/wiki/Fetching-and-analysing-Grambank-data-with-R).
