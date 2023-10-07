@@ -18,3 +18,12 @@ To get in touch with us concerning contributing, please file an [issue here](htt
 Thank you for your interest in our database and the generosity you show us by contributing!
 
 For more practical guides for using Grambank data, go [here](https://github.com/grambank/grambank/wiki#2-practical-information-for-users-and-collaborators).
+
+
+## Language family trees and locations
+Grambank uses language codes from the catalog Glottolog to identify languages uniquely (glottocodes). By extension, we also make it possible to use language family trees and coordinates from Glottolog in our web browser interface visualizations and CLDF-data release. 
+
+Grambank is not involved in defining language family trees or coordinates, this is all handled by Glottolog editors. See their definitions for language families [here](https://glottolog.org/glottolog/glottologinformation#classification) and geographic coordinates [here](https://glottolog.org/glottolog/glottologinformation#coordinates). Any suggestions for changes regarding language names, trees or locations should be [directed to glottolog](https://glottolog.org/meta/contact). Changes made in Glottolog will ripple out to Grambank and other CLDF-datasets like Lexibank, Dictionaria etc.
+
+Naturally, all users are free to map Grambank data to other language family trees and geographic locations. The CLDF-release also comes with ISO 639-3 language codes (what SIL International uses in Ethnologue) and names to facilitate cross-dataset research.
+
