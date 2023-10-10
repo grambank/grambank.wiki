@@ -1,6 +1,7 @@
 Comments are valuable. They give people reasons for why you coded as you did and can make it possible to understand in case of disagreement, unusual features etc. There are a few guidelines when it comes to comments in Grambank coding.
 
 * **More is good**. Make good comments often, even if something seems obvious to you. We strive for at least 25 features having comments in each coding sheet.
+* **Absence of evidence, evidence of absence**. If something is coded "?" or "0" because it is not described at all, please note "Not mentioned" in the comment. See also [our article on absence of evidence](https://github.com/grambank/grambank/wiki/Absence-of-evidence).
 * **Be professional**. Remember that everyone can read your comments. 
 * **Don't use "I"**. More than one person may end up editing a data point, to make it easier please stick to describing the language situation in the comments and avoid "I think that...".
 * **Don't write "as above"**. The features can be reordered in the database. This means that you should not refer to other features in the comments, for example, by commenting "see above". If you have the same comment about many features, copy-paste.
