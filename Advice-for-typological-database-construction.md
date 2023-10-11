@@ -12,7 +12,7 @@ Based on Grambank, here are some principles for the construction of typological 
 * assign each feature a unique ID. It does not need to meaningful or follow in a neat sequential order with other features. It needs to be unique and stable
 * The order of features and data points are irrelevant. No description or data point comment should contain "as above". Users may reorder or subset data. 
 * specify valid values for each feature clearly
-* release your data as CLDF (possible in addition to other formats). [You don't need to curate your CLDF as data from the start.](https://github.com/grambank/grambank/wiki/CLDF-and-Git-reposes)
+* consider releasing your data as CLDF (possibly in addition to other formats). [You don't need to curate your CLDF as data from the start.](https://github.com/grambank/grambank/wiki/CLDF-and-Git-reposes)
 * be consistent. Features should be coded the exact same way in every language regardless of family or region.
 * nominate an expert for each feature who has the final say on definitions and applications 
 * code languages/dialects/doculects in separate sheets with at least these columns: Feature_ID, Value, Comment, Source
@@ -23,7 +23,7 @@ Based on Grambank, here are some principles for the construction of typological 
    - can every source be mapped to a reference in a bibliography? [more guidelines on referencing here](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank)
    - all are values valid?
    - does every value have a source?
-* outline a clear workflow for who does what in terms of coding, quality control, project mangement and curation - including potentially setting an end-point for when the dataset isn’t curated anymore
+* outline a clear workflow for who does what in terms of coding, quality control, project management and curation - including potentially setting an end-point for when the dataset isn’t curated anymore
 * have regular meetings for everyone involved in data collection where people can discuss difficulties in coding
    - don't discuss problems immediately when they occur in person or over email, make dedicated time for it in everyone's schedule
    - have one document with an agenda that everyone can edit where people add issues they have
