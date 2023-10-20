@@ -3,28 +3,30 @@ Based on Grambank, here are some principles for the construction of typological 
 ##  Advice when making a cross-linguistic database
 
 * Consider the specific research questions you want to address *first* before designing features
-* Run a pilot phase of the questionnaire before taking on the full sample you want to cover. In this pilot phase, take a smaller language sample, go through all of the features and revisit anywhere you need to change definitions, tighten up documentation etc.
-* write short and medium length descriptions for each feature that is practically oriented and continuously updated. Review our [Grambank feature wiki  articles](https://github.com/grambank/grambank/wiki/List-of-all-features) as a suggestion for format. Short = the feature question itself, medium = the summary in the wiki article and long = the entire wiki article with procedure etc.
-* When you can, opt for aggregating data later. For example, have a set of several binary features instead of one asking for what the "major" strategy is.
+* Run a pilot phase of the questionnaire before taking on the full sample of observations you want to cover. In this pilot phase, take a smaller sample, go through all of the features and revisit anywhere you need to change definitions, tighten up documentation etc. The pilot phase preferably should include a inter-coder reliablity test, i.e. the same observations coded independently by different people.
+* Write short, medium length and long descriptions for each feature. They should be practically oriented and continuously updated. Review our [Grambank feature wiki  articles](https://github.com/grambank/grambank/wiki/List-of-all-features) as a suggestion for format. Short = the feature question itself, medium = the summary in the wiki article and long = the entire wiki article with procedure etc.
+* Specify valid values for each feature clearly
+* When you can, opt for aggregating data later. For example, have a set of several binary features instead of one asking for what the "major" strategy is. Do not reduce information too early.
 * consider incorporating coding of form as well as pattern, i.e. when you ask "is there a past tense suffix?" also have a space to type in what the actual suffix looks like
-* consider if you can incorporate confidence in coding or proportion of variation as an extra variable for each data point (see APiCS section on relative importance [here](https://apics-online.info/about))
-* avoid features or feature values that capture "other" options
-* assign each feature a unique ID. It does not need to meaningful or follow in a neat sequential order with other features. It needs to be unique and stable
+* Consider if you can incorporate confidence in coding or proportion of variation as an extra variable for each data point (see APiCS section on relative importance [here](https://apics-online.info/about))
+* Avoid features or feature values that capture only "other" options. Negatively defined categories are dangerous.
+* Assign each feature a unique ID. It does not need to be meaningful or follow in a neat sequential order with other features. It needs to be unique and stable
 * The order of features and data points are irrelevant. No description or data point comment should contain "as above". Users may reorder or subset data. 
-* specify valid values for each feature clearly
-* consider releasing your data as CLDF (possibly in addition to other formats). [You don't need to curate your CLDF as data from the start.](https://github.com/grambank/grambank/wiki/CLDF-and-Git-reposes)
-* be consistent. Features should be coded the exact same way in every language regardless of family or region.
-* nominate an expert for each feature who has the final say on definitions and applications 
-* code languages/dialects/doculects in separate sheets with at least these columns: Feature_ID, Value, Comment, Source
-* keep track of who did what by assigning everyone an abbreviation and use this explicitly directly in sheets rows or filenames to indicate who did what
-* have a bibTeX-file with all references cited. You can use hh.bib and/or gb.bib in addition if that is useful
-* for each datapoint, specify the source used (including page). avoid using personal correspondence-referencing when possible
-* do basic sanity checks at every submission of new coding ([see our automatic checks here](https://github.com/grambank/grambank/wiki/Automatic-quality-checks))
+* If the data is linguistic or cultural, consider releasing your data as a CLDF-dataset (possibly in addition to other formats). [You don't need to curate your data in CLDF from the start.](https://github.com/grambank/grambank/wiki/CLDF-and-Git-reposes)
+* Be consistent. Features should be coded the exact same way in every language regardless of family or region.
+* Nominate an expert for each feature who has the final say on definitions and applications 
+* Code observations (societies/cultures/informants/languages/dialects/doculects) in separate sheets with at least these columns: Feature_ID, Value, Comment, Source.
+* Encourage comments. See example of [our comment guidelines here](https://github.com/grambank/grambank/wiki/Guidelines-for-writing-comments).
+* Keep track of who did what by assigning everyone a unique abbreviation and use this explicitly directly in sheets rows or filenames to indicate who did what
+* Have a bibTeX-file with all references cited. You can use [hh.bib](https://github.com/glottolog/glottolog/blob/master/references/bibtex/hh.bib) in addition if that is useful
+* For each datapoint, specify the source used (including page). 
+* Avoid using personal correspondence-referencing when possible, it is better if other people can verify easily.
+* Do basic sanity checks at every submission of new coding ([see our automatic checks here](https://github.com/grambank/grambank/wiki/Automatic-quality-checks))
    - can every source be mapped to a reference in a bibliography? [more guidelines on referencing here](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank)
    - all are values valid?
    - does every value have a source?
-* outline a clear workflow for who does what in terms of coding, quality control, project management and curation - including potentially setting an end-point for when the dataset isn’t curated anymore
-* have regular meetings for everyone involved in data collection where people can discuss difficulties in coding
+* Outline a clear workflow for who does what in terms of coding, quality control, project management and curation - including potentially setting an end-point for when the dataset isn’t curated anymore
+* Have regular meetings for everyone involved in data collection where people can discuss difficulties in coding
    - don't discuss problems immediately when they occur in person or over email, make dedicated time for it in everyone's schedule
    - have one document with an agenda that everyone can edit where people add issues they have
    - in the description of the coding issue, be very explicit and clear what exactly the problem is and what information you already have
