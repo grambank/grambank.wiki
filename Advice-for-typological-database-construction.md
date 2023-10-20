@@ -1,5 +1,9 @@
 Based on Grambank, here are some principles for the construction of typological databases that we recommend other projects consider. Below are also general project management advice that may be relevant outside of linguistics or even outside academia.
 
+<img src="https://github.com/grambank/grambank/assets/5327845/3b7b2461-e631-4c38-9021-81f2ac05bf69" width="600" />
+
+Graphic by Michell O'Reilly to illustrate Grambank data collection workflow.
+
 ##  Advice when making a cross-linguistic database
 
 * Consider the specific research questions you want to address *first* before designing features
@@ -35,6 +39,9 @@ Based on Grambank, here are some principles for the construction of typological 
    - for meetings, focus on problem-solving and stick to concrete issues (not hypotheticals)
    - see more on our coding problem-solving workflow [here](https://github.com/grambank/grambank/wiki/Encountering-coding-problems-and-solving-them)
 
+See also:
+* [Slingerland, E., Atkinson, Q. D., Ember, C. R., Sheehan, O., Muthukrishna, M., Bulbulia, J., & Gray, R. D. (2020). Coding culture: Challenges and recommendations for comparative cultural databases. Evolutionary Human Sciences, 2, e29.](https://www.cambridge.org/core/journals/evolutionary-human-sciences/article/coding-culture-challenges-and-recommendations-for-comparative-cultural-databases/27CCA9E8D72FB095CD3C268332EA8A52?utm_campaign=shareaholic&utm_medium=copy_link&utm_source=bookmark
+)
 
 ## General project management
 
@@ -64,6 +71,3 @@ The Grambank project has been ongoing for many years and involved a large number
    * Avoid using email for document coordination, especially _do not email files back and forth_. Find a shared collaborative solution (Google Docs, GitHub, Dropbox, Nextcloud etc) and set up a folder structure there with the files you are working on together. 
 * **Centralise work and information**. Reduce the number of platforms (Google, GitHub, Tableau, Slack etc) you use and the number of structures within them (folders, repos, tables etc). The fewer places people have to look for information, the less cognitively taxing. If you have many, keep one document that lists them (e.g. [our GitHub repos wiki article](https://github.com/grambank/grambank/wiki/Git-repos-structure)). When possible, explore if you can aid people in using fewer tools. For example, is it possible to make the group calendar viewable in Google Calendar, Apple's iCal etc.? If so, group members are less likely to miss events. [Keep It Simple Silly](https://en.wikipedia.org/wiki/KISS_principle).
 * **Don't Repeat Yourself (DRY)**. Don't store the same information in several places, only keep information in one place and if necessary use links between places. It is hard to keep multiple locations in sync, discrepancies are likely to arise and cause frustration and unnecessary workload. This is [a principle in software development](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself), but is relevant outside of programming too.
-
-
-
