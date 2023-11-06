@@ -14,6 +14,9 @@ For more practical guides for using Grambank data, go [here](https://github.com/
 
 ## Fetching published data for R-users
 
+
+_This section is to be re-written using rcldf and rgrambank_
+
 1) Fetch the grambank CLDF data from zenodo e.g. running
    ```shell
    curl -o grambank-v1.0.3.zip https://zenodo.org/record/7844558/files/grambank/grambank-v1.0.3.zip?download=1
