@@ -19,7 +19,7 @@ _This section is to be re-written using rcldf and rgrambank_
 
 1) Fetch the grambank CLDF data from zenodo e.g. running
    ```shell
-   curl -o grambank-v1.0.3.zip https://zenodo.org/record/7844558/files/grambank/grambank-v1.0.3.zip?download=1
+   curl -o grambank-v1.0.3.zip https://zenodo.org/records/7844558/files/grambank/grambank-v1.0.3.zip?download=1
    unzip grambank-v1.0.3.zip
    ```
    You can also use the python package cldfzenodo, download directly from inside R ([example here](https://github.com/HedvigS/personal-cookbook/blob/main/R/download_from_zenodo.R)) or just click download on the zipped file on the webpage for the resource.
@@ -168,7 +168,7 @@ all: data/grambank.sqlite
 
 ### get data
 data/$(GRAMBANK_VERSION):
-	curl -o $@ "https://zenodo.org/record/7844558/files/grambank/$(GRAMBANK_VERSION)?download=1"
+	curl -o $@ "https://zenodo.org/records/7844558/files/grambank/$(GRAMBANK_VERSION)?download=1"
 
 data/grambank/cldf/StructureDataset-metadata.json: data/$(GRAMBANK_VERSION)
 	$(shell mkdir -p data/grambank)
