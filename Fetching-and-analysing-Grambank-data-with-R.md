@@ -33,6 +33,29 @@ Please note that in recent Zenodo releases, the URL changed partially from "reco
 
 ### python package cldfzenodo
 
+Install `cldfzenodo` via
+```shell
+pip install cldfzenodo
+```
+
+Then download the CLDF dataset to a fresh directory:
+```shell
+$ mkdir gb-v1.0.3
+$ cldfbench zenodo.download --directory gb-v1.0.3/ 10.5281/zenodo.7844558
+$ tree gb-v1.0.3/
+gb-v1.0.3/
+├── codes.csv
+├── contributors.csv
+├── families.csv
+├── languages.csv
+├── parameters.csv
+├── sources.bib
+├── StructureDataset-metadata.json
+└── values.csv
+
+0 directories, 8 files
+```
+
 ### R-package rcldf
 
 The [R-package rcldf](https://github.com/SimonGreenhill/rcldf) is being developed by Simon Greenhill and reads in cldf data correctly as one R-object which contains the tables etc.
