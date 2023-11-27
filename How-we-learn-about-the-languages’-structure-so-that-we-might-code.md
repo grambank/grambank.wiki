@@ -6,7 +6,7 @@ We sometimes [consult experts](https://github.com/grambank/grambank/wiki/Interac
 
 Interacting with language experts when coding not only helps to bring up the accuracy of the coding, but also spreads awareness of the database and increases credibility in language-specific research communities. For more advice on how to interact with experts, go [here](https://github.com/grambank/Grambank/wiki/Interacting-with-experts).
 
-# Learning about a language from other languages or daughter languages
+### Learning about a language from other languages or daughter languages
 If the only source of information about the structure of a language is based on "it ought to be similar to a sister-langauge", then we discount that. We only want to record information that is known about that specific language.
 
 However, if the language is an ancient language that related to extant languages, it is possible to use reconstruction by historical linguists. However, in such cases write "RECONSTRUCTION" in the comment field for each value of this kind.
