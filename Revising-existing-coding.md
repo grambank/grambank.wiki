@@ -30,11 +30,29 @@ If there is more than one tsv-file with the relevant glottocode in the "original
 
 We recommend that you **make changes to sheets with [LibreOffice Calc](https://www.libreoffice.org/discover/calc/)**. 
 
-Do not edit the file name of the sheet. Instead, for every row you edit, you should **add your [coder initials](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) to the "Contributed_Datapoints" column**. This applies to all kinds of changes, including improving the way a source is referenced and correcting typos. In cases where a feature value is changed, it is also necessary to update the comment field. This is particularly important when correcting imported datapoints. If someone elses initals are already there, just tack your abbreviation on after a space: "MM" -> "MM HS".
+Do not edit the file name of the sheet. Instead, for every row you edit, you should **add your [coder initials](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) to the "Contributed_Datapoints" column**. This applies to all kinds of changes, including improving the way a source is referenced and correcting typos in the comment-field. In cases where a feature value is changed, it is also necessary to update the comment field. This is particularly important when correcting imported datapoints. If someone else's initials are already there, just tack your abbreviation on after a space: "MM" -> "MM HS".
+
+Before revision:
+
+Feature_ID	|Value|	Comment|	Source	|Contributed_Datapoint	|
+| ---- |  ---- |----------- |  ----------- |  ----------- |  
+GB020	|0| The articles aren't obligatory|Gerard (1929:91)|
+GB020	|1||Gerard (1929:123)|
+GB021	|0||Gerard (1929:99)|
+GB021	|0||Gerard (1929:3)|
+
+After revision (note that for GB021 only the source was changed not the value)
+
+Feature_ID	|Value|	Comment|	Source	|Contributed_Datapoint	|
+| ---- |  ---- |----------- |  ----------- |  ----------- |  
+GB020	|1| The articles are obligatory|Gerard (1929:91)| HS|
+GB020	|0||Gerard (1929:123)|HS|
+GB021	|0||Gerard (1929:89)|HS|
+GB021	|0||Gerard (1929:3)|
 
 If you re-evaluate existing coding, **indicate this in the comment section** by typing a comment relating to the specific situation (for example, "no mention of gender" or "pronouns do not mark masc/fem"). If there is an "autotranslated" comment and you have investigated the issue on your own, **remove the "autotranslated" part** and replace it with a new comment. 
 
-You can **use the web browser interface, the desktop client or the command line to update existing sheets**. In the remainder of this article we go through the necessary steps for the web browser and desktop client.
+You can **use the web browser interface, the desktop client or the command line to update existing sheets**. In the remainder of this article, we go through the necessary steps for the web browser and desktop client.
 
 ### Using the GitHub web browser
 
