@@ -37,17 +37,15 @@ Before revision:
 Feature_ID	|Value|	Comment|	Source	|Contributed_Datapoint	|
 | ---- |  ---- |----------- |  ----------- |  ----------- |  
 GB020	|0| The articles aren't obligatory|Gerard (1929:91)|
-GB020	|1||Gerard (1929:123)|
-GB021	|0||Gerard (1929:99)|
+GB023	|0||Gerard (1929:99)|
 GB021	|0||Gerard (1929:3)|
 
-After revision (note that for GB021 only the source was changed not the value)
+After revision (note that for GB023 only the source was changed not the value)
 
 Feature_ID	|Value|	Comment|	Source	|Contributed_Datapoint	|
 | ---- |  ---- |----------- |  ----------- |  ----------- |  
 GB020	|1| The articles are obligatory|Gerard (1929:91)| HS|
-GB020	|0||Gerard (1929:123)|HS|
-GB021	|0||Gerard (1929:89)|HS|
+GB023	|0||Gerard (1929:89)|HS|
 GB021	|0||Gerard (1929:3)|
 
 If you re-evaluate existing coding, **indicate this in the comment section** by typing a comment relating to the specific situation (for example, "no mention of gender" or "pronouns do not mark masc/fem"). If there is an "autotranslated" comment and you have investigated the issue on your own, **remove the "autotranslated" part** and replace it with a new comment. 
