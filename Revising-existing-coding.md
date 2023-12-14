@@ -50,6 +50,8 @@ GB021	|0||Gerard (1929:3)|
 
 Do **NOT** create new columns for Value,  Comment and Source for your new revision. You should overwrite what is already there if you want to make a change. Because we use Git for version-control, we can *always* access older versions of the file and retrieve old data.
 
+Do **NOT** edit the filename. Do not add your coder initials to the filename.
+
 Do **NOT** reorder the rows of the spreadsheet. If you re-order the rows, that is interpreted by the Git version history as a series of deletions and a series of insertions. This is very difficult to untangle later. Do not change the order of rows or columns.
 
 If you re-evaluate existing coding, **indicate this in the comment section** by typing a comment relating to the specific situation (for example, "no mention of gender" or "pronouns do not mark masc/fem"). If there is an "autotranslated" comment and you have investigated the issue on your own, **remove the "autotranslated" part** and replace it with a new comment. 
