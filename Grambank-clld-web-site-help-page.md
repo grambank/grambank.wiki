@@ -1,7 +1,6 @@
 Grambank is a database that is available in a web browser interface (grambank.clld.org) and also as a CLDF-dataset archived with [Zenodo](https://zenodo.org/record/7844558) and released on [GitHub](https://github.com/grambank/grambank/releases). 
 
-# Functionalities of the web browser-interface
-The web browser interface is built on the CLLD framework. 
+<h2> Functionalities of the web browser-interface </h2>The web browser interface is built on the CLLD framework. 
 
 ## Menus
 ![Screenshot 2023-10-06 at 12 59 39](https://github.com/grambank/grambank/assets/5327845/460287a2-09b2-43b6-b339-0ccf44181dac)
