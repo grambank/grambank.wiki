@@ -28,6 +28,17 @@ Some combinations of codings are deemed impossible or rare and are flagged as su
 - if GB022 and GB023 are both 1, these value rows require a comment
 - if GB333, GB334, GB335, and GB336 are all 0, these value rows require a comment
 - A value of 1 for GB026, GB303, GB320, GB166, GB197, GB129, GB285, GB336, GB260, GB165 or GB319 requires a comment
+- If GB256, GB266, and GB273 are all 0, these value rows require a comment.
+- If GB072, GB073, GB074, and GB075 are all 0, GB074 and GB075 require a comment.
+- If GB155 is 1 and GB113 is 0, both value rows require a comment.
+- If GB022 and GB023 are both 0, both value rows require a comment.
+
+For the binarised versions of features, this is the case:
+
+- GB024a and GB024b can't both be 0.
+- GB025a and GB025b can't both be 0.
+- GB065a and GB065b can't both be 0.
+- GB130a and GB130b can't both be 0.
 
 ### sourcelookup (check of Source)
 Each coding sheet should have a column called "Source". The pygrambank sourcelookup command takes the content in this field (split by semi-colons if more than our source is listed) and attempts to match each source to a bibtex entry in either [gb.bib](https://github.com/glottobank/Grambank/blob/master/gb.bib) or [hh.bib](https://github.com/glottolog/glottolog/blob/master/references/bibtex/hh.bib) (one of glottolog's bibliographies). The match is dependent on author (or editor) name(s) and year. For the match to be successful there needs to be a field in the bibtex-entry called `lgcode` which contains a glottocode or ISO 639-3 code that matches to the glottocode in the filename of the coding sheet. This ensures that we actually match correctly and that there isn't an error in the glottocode in the filename.
