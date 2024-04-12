@@ -68,7 +68,7 @@ In our to do-list for revisions, we list the names of the files to be revised. A
 
 Example: [https://github.com/glottobank/Grambank/blob/master/original_sheets/RSC_samo1303.tsv](https://github.com/glottobank/Grambank/blob/master/original_sheets/RSC_samo1303.tsv)
 
-You can also find the file by using the web browser search, which is called `Go to file` search by using "Go to file")
+You can also find the file by using the web browser search, which is called `Go to file`.
 
 ![Screenshot 2024-04-12 at 12 56 21](https://github.com/grambank/grambank/assets/5327845/711af462-3e49-471d-b844-52dd06349f89)
 
