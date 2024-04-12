@@ -185,7 +185,7 @@ The steps are
 * if GitHub web browser
   - click on your branch in [the list of branches](https://github.com/glottobank/Grambank/branches) or on top of the PR thread
   - find the relevant file you want to edit
-  - follow these instructions [for very small changes](https://github.com/grambank/grambank/wiki/Revising-existing-coding#edit-in-the-web-browser) and [these ones for larger changes](https://github.com/grambank/grambank/wiki/Revising-existing-coding#download-and-edit-locally).
+  - follow these instructions a) [for very small changes](https://github.com/grambank/grambank/wiki/Revising-existing-coding#edit-in-the-web-browser) and b) [these ones for larger changes](https://github.com/grambank/grambank/wiki/Revising-existing-coding#download-and-edit-locally). When you re-upload the files with larger changes, make sure you're in the right branch (not the main branch but your new branch) 
 
 * if GitHub desktop
   - click "Pull Requests", find your PR and click it. This will fetch the correct branch.
