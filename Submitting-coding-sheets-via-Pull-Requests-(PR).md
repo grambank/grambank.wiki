@@ -156,24 +156,40 @@ remote:      https://github.com/glottobank/Grambank/pull/new/BRANCH_NAME
 
 9) The reviewers will merge and delete branches as appropriate. If everything is alright, the PR will be reviewed and merged without requests for revisions. If there are comments or additional requests by the reviewers, they will comment in the thread. Revisions can then be made in the thread. 
 
-*Revision needed*
+# Revision needed
 
-Once you have filed the PR, in any of the three ways listed above ([web browser](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-%28PR%29/#using-the-github-web-browser-interface), [GitHub desktop app](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-%28PR%29/#using-the-github-desktop-app) or [Git command line](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-%28PR%29/#using-the-command-line), a conversation will be started. [Here is an example.](https://github.com/grambank/Grambank/pull/291) This conversation may result in changes being necessary. For example, if a data sheet fails one of our [automatic quality checks](https://github.com/grambank/grambank/wiki/Automatic-quality-checks) this needs to be remedied. 
+Once you have filed the PR, in any of the three ways listed above ([web browser](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-%28PR%29/#using-the-github-web-browser-interface), [GitHub desktop app](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-%28PR%29/#using-the-github-desktop-app) or [Git command line](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-%28PR%29/#using-the-command-line), a review will be started and with it a conversation. [Here is an example.](https://github.com/grambank/Grambank/pull/291) This review may result in changes being necessary. For example, if a data sheet fails one of our [automatic quality checks](https://github.com/grambank/grambank/wiki/Automatic-quality-checks) this needs to be remedied. 
 
 When you submit a PR and something needs to be changed in order for it to be approved, you have two choices:
 
 1) tell the reviewer in a message in the PR thread what the change needs to be and they make the adjustments for you. For example, in [this PR](https://github.com/glottobank/Grambank/pull/2690) there was some issues with the sources. [Johannes pointed this out](https://github.com/glottobank/Grambank/pull/2690#issuecomment-1882697147), [Janis wrote a message giving the solution](https://github.com/glottobank/Grambank/pull/2690#issuecomment-1882770870) and [Johannes implemented the solution by editing our bibliography file](https://github.com/glottobank/Grambank/pull/2690/commits/454f708ce86b1fcfc1bf31c91d1b5fe19fd3eb4c). The problem was addressed and the PR could be merged in.
 2) edit the file(s) yourself to make the necessary changes.
 
-If you want to edit the file(s) yourself, you will need to access and edit the file as it exists on the cloud branch, not your most recent local copy. It is not recommended to start over with a new PR or to just submit the local file again with the changes. It is possible that after you submitted the file originally, we've had to make some changes to it already. For example, you might have submitted a file with the wrong extension (.`txt` instead of `.tsv`), in the wrong format altogether (`xlsx` or `csv` instead of a `tsv`-file). [Here is a PR where Johannes has converted the files from csv to tsv after initial uploading.](https://github.com/glottobank/Grambank/pull/2710) There might have been trouble with the character encoding, so that we've had to change the file in order for the words to render correctly. A common change is that some spreadsheet programs insert new rows with no content between each original row, and we prefer to remove that ([example](https://github.com/glottobank/Grambank/pull/2181/commits/2f02060149c96068d408185a4b0023de43a62df2)). All of these changes would have happened *after* you made the initial upload. The file in the cloud would have changed, and it could be different from your local file. Therefore it is necessary to edit the most recent version of the file on the cloud as opposed to your local copy.
 
+## tell the reviewer what edits to make
+If you tell the review what edits to make it is good if you follow these rules:
 
-Regardless of which approach you choose, there will be a new branch created that contains your changes (for example file additions) and we will review if we should pull these changes into the main branch. You can view this branch separately from the Pull Request, it'll exist as one branch in our repos ([see list of all branches here](https://github.com/glottobank/Grambank/branches)). If you don't know the name of your branch, you can find it at the top of your Pull Request (see screenshot below).
+* don't use your email client to reply. If you have email notifications from GitHub set up for your user account, you will receive emails when there are messages in your PR. You can reply to this email, but it is preferable if you click the link labelled `view it on GitHub` in the email and continue in the GitHub.com interface
+* avoid uploading new files in messages in the PR. If you want to change the file, see the section below. Otherwise, it is often easier for the reviewers if you write in plain text what the new feature value should be, what the comment should be, what the missing source is etc.
+
+## edit files yourself
+If you want to edit the file(s) yourself to remedy the issues at hand, you will need to access and edit the file as it exists on the cloud branch, *not* your most recent local copy. It is not recommended to start over with a new PR or to just submit the local file again with the changes. It is possible that after you submitted the file originally, we've had to make some changes to it already. For example, you might have submitted a file with the wrong extension (.`txt` instead of `.tsv`), in the wrong format altogether (`xlsx` or `csv` instead of a `tsv`-file). [Here is a PR where Johannes has converted the files from csv to tsv after initial uploading.](https://github.com/glottobank/Grambank/pull/2710) There might have been trouble with the character encoding so that we've had to change the file in order for the words to render correctly. A common change is that some spreadsheet programs insert new rows with no content between each original row, and we prefer to remove that ([example](https://github.com/glottobank/Grambank/pull/2181/commits/2f02060149c96068d408185a4b0023de43a62df2)). All of these changes would have happened *after* you made the initial upload. The file in the cloud would have changed, and it could therefore be different from your local file. Therefore it is necessary to edit the most recent version of the file on the cloud as opposed to your local copy.
+
+If you want to edit the file(s) yourself, you will therefore need to edit the file your new branch in the cloud. Regardless of which approach you choose, there will be a new branch created that contains your changes (for example file additions). The PR is the workflow by which we review your new branch and decide if we should pull these changes into the main branch. You can view this new branch of yours separately from the Pull Request, it'll exist as one branch in our repos ([see list of all branches here](https://github.com/glottobank/Grambank/branches)). If you don't know the name of your branch, you can find it at the top of your Pull Request (see screenshot below).
 
 ![Screenshot 2024-04-12 at 12 19 12](https://github.com/grambank/grambank/assets/5327845/c3af7859-bb6e-406a-b5fd-16855e18acc5).
 
+The steps are
+* find the name of your new branch
+* decide if you're using GitHub web browser, GitHub desktop or Git Command Line
+* if GitHub web browser
+  - click on your branch in [the list of branches](https://github.com/glottobank/Grambank/branches) or on top of the PR thread
+  - find the relevant file you want to edit
+  - follow these instructions [for very small changes](https://github.com/grambank/grambank/wiki/Revising-existing-coding#edit-in-the-web-browser) and [these ones for larger changes](https://github.com/grambank/grambank/wiki/Revising-existing-coding#download-and-edit-locally).
 
-
-If the 
-
-If the sheets submitted fail any of the checks, we will alert you there. You can then make changes in your branch through either of the 3 above listed methods. 
+* if GitHub desktop
+  - click "Pull Requests", find your PR and click it. This will fetch the correct branch.
+![Screenshot 2024-04-12 at 13 17 07](https://github.com/grambank/grambank/assets/5327845/51bcd5ff-9883-4903-9153-63645fb97f4e)
+  - make changes locally
+  - go back to GitHub Desktop, commit changes and push
+  - your changes will now appear in the PR thread.
