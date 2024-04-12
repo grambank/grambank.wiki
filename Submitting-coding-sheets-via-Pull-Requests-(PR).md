@@ -177,7 +177,7 @@ If you want to edit the file(s) yourself to remedy the issues at hand, you will 
 
 If you want to edit the file(s) yourself, you will therefore need to edit the file your new branch in the cloud. Regardless of which approach you choose, there will be a new branch created that contains your changes (for example file additions). The PR is the workflow by which we review your new branch and decide if we should pull these changes into the main branch. You can view this new branch of yours separately from the Pull Request, it'll exist as one branch in our repos ([see list of all branches here](https://github.com/glottobank/Grambank/branches)). If you don't know the name of your branch, you can find it at the top of your Pull Request (see screenshot below).
 
-![Screenshot 2024-04-12 at 12 19 12](https://github.com/grambank/grambank/assets/5327845/c3af7859-bb6e-406a-b5fd-16855e18acc5).
+![Screenshot 2024-04-12 at 12 19 12](https://github.com/grambank/grambank/assets/5327845/046ac6b3-a7de-4cc5-afa3-fc98aad75a27)
 
 The steps are
 * find the name of your new branch
