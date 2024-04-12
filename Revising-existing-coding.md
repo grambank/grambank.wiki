@@ -60,29 +60,35 @@ You can **use the web browser interface, the desktop client or the command line 
 
 ### Using the GitHub web browser
 
-When using the web browser, you will **find the most recent version of the file** by **constructing a URL**, or you can click your way to the file in the [**interface**](https://github.com/glottobank/Grambank/tree/master/original_sheets) (or search by using "Go to file"). The URL path has the following elements:
+When using the GitHub web browser interface to edit existing files you will first have to locate the file you are changing.
 
-* https://github.com/glottobank/Grambank/blob/ (GitHub website, organisation (glottobank) and repos (Grambank))
-* master (master branch)
-* /original_sheets/ (folder)
-* [name of sheet] (file)
+In our to do-list for revisions, we list the names of the files to be revised. All files are inside the folder `original_sheets`. The URL for your specific file will be `https://github.com/glottobank/Grambank/tree/master/original_sheets` + <name of specific file>. Example: [https://github.com/glottobank/Grambank/blob/master/original_sheets/RSC_samo1303.tsv](https://github.com/glottobank/Grambank/blob/master/original_sheets/RSC_samo1303.tsv)
 
-For example, this URL leads to the most up to date version of RSC_samo1303: [https://github.com/glottobank/Grambank/blob/master/original_sheets/RSC_samo1303.tsv](https://github.com/glottobank/Grambank/blob/master/original_sheets/RSC_samo1303.tsv)
+You can also find the file by using the web browser search, which is called `Go to file` search by using "Go to file")
 
-You can edit the file directly in the web browser interface by clicking the pencil symbol. We do _not_ recommend this (except for very small edits which you know **precisely** where they are). It is easy to make a mistake with the alignment of tabs when viewing the file in the interface. If you do use the web browser interface, only use it for very small edits. In all other cases, download the file, make changes and commit it. These are the steps:
+![Screenshot 2024-04-12 at 12 56 21](https://github.com/grambank/grambank/assets/5327845/711af462-3e49-471d-b844-52dd06349f89)
+
+Once you have located the file, you have to options: 1) edit in the web browser directly or 2) download the file, edit on your local machine. 
+
+#### Edit in the web browser 
+
+You can edit the file directly in the web browser interface by clicking the pencil symbol. We do _not_ recommend this (except for very small edits which you know **precisely** where they are). This is because you will view the file as a raw text-file, the columns won't be aligned. The tabs that define the columns will be there, but the text will not be aligned. It is easy to make a mistake with the alignment of tabs when viewing the file in the interface in this way. If you do use the web browser interface to edit directly, only use it for very small edits (e.g. one typo that you know exactly where it is).
+
+![Screenshot 2024-04-12 at 12 57 53](https://github.com/grambank/grambank/assets/5327845/c4d20bb2-6000-4c6f-97bf-117fc40d844a)
+
+#### Download and edit locally
+If you need to make several changes to an existing file and you don't want to clone via the GitHub desktop app or command line, you can download the file from the cloud, edit and start a PR similarly to what you do for new files. 
 
 1) **download the file** by pressing "Raw" and then, in your web browser, navigating to "File > Save as..". 
-2) **Save the file** as a tsv file. Make sure you are saving "Page source" and remove ".txt" if it has been appended to the file name.
+2) **Save the file** as a `tsv` file. Make sure you are saving "Page source" and remove ".txt" if it has been appended to the file name.
 3) **Make changes** to the file in LibreOffice.
-4) **Upload** the file to the "original_sheets" folder. 
+4) **Upload** the file to the "original_sheets" folder as you do with new files ([guidelines here](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)#using-the-github-web-browser-interface))
 
-When uploading the file, it may seem like you are adding a file. In fact, you are simply updating an existing file. Git will notice the changes and store the differences between the old and new file to maintain version control.
-
-[This page](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)#using-the-github-web-browser-interface) provides more information on submitting sheets using the web browser interface.
+When uploading the file, it may seem like you are adding a new file but Git knows better! Because the file is in the same folder (`original_sheets`) and has the same name as an existing file (e.g. `RSC_samo1303.tsv`), it'll understand that this is not a new file but changes to an existing file.
 
 ### Desktop client
 Using the desktop client for revision is **very similar to [using it to add new files](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)#using-the-github-desktop-app)**. Make sure you **regularly Fetch and Pull the changes** from the origin/master branch. Make changes to the relevant file on your machine with LibreOffice. The rest of the process - creating a new branch, committing changes, etc. - is the same as for [adding files](https://github.com/grambank/grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR)#using-the-github-desktop-app).
 
 
 # After-math
-Once you have submitted the revised coding, there may be follow up questions. Be sure to check in with the PR conversation after you submit the coding to answer any questions that may arise.
+Once you have submitted the revised coding, there may be follow-up questions. Be sure to check in with the PR conversation after you submit the coding to answer any questions that may arise.
