@@ -62,19 +62,29 @@ You can **use the web browser interface, the desktop client or the command line 
 
 When using the GitHub web browser interface to edit existing files you will first have to locate the file you are changing.
 
-In our to do-list for revisions, we list the names of the files to be revised. All files are inside the folder `original_sheets`. The URL for your specific file will be `https://github.com/glottobank/Grambank/tree/master/original_sheets` + <name of specific file>. Example: [https://github.com/glottobank/Grambank/blob/master/original_sheets/RSC_samo1303.tsv](https://github.com/glottobank/Grambank/blob/master/original_sheets/RSC_samo1303.tsv)
+In our to do-list for revisions, we list the names of the files to be revised. All files are inside the folder `original_sheets`. The URL for your specific file will be 
+
+`https://github.com/glottobank/Grambank/tree/master/original_sheets` + `name of specific file`
+
+Example: [https://github.com/glottobank/Grambank/blob/master/original_sheets/RSC_samo1303.tsv](https://github.com/glottobank/Grambank/blob/master/original_sheets/RSC_samo1303.tsv)
 
 You can also find the file by using the web browser search, which is called `Go to file` search by using "Go to file")
 
 ![Screenshot 2024-04-12 at 12 56 21](https://github.com/grambank/grambank/assets/5327845/711af462-3e49-471d-b844-52dd06349f89)
 
-Once you have located the file, you have to options: 1) edit in the web browser directly or 2) download the file, edit on your local machine. 
+You are in the main branch now, as you can see by the `master` in `Grambank/blob/master/`. If you were in another branch, the name of that branch would occur in that position in the URL.
+
+Once you have located the file, you have two options: 1) edit in the web browser directly or 2) download the file, edit on your local machine. 
 
 #### Edit in the web browser 
 
-You can edit the file directly in the web browser interface by clicking the pencil symbol. We do _not_ recommend this (except for very small edits which you know **precisely** where they are). This is because you will view the file as a raw text-file, the columns won't be aligned. The tabs that define the columns will be there, but the text will not be aligned. It is easy to make a mistake with the alignment of tabs when viewing the file in the interface in this way. If you do use the web browser interface to edit directly, only use it for very small edits (e.g. one typo that you know exactly where it is).
+You can edit the file directly in the web browser interface by clicking the pencil symbol. We do _not_ recommend this (except for very small edits which you know **precisely** where they are). This is because you will view the file as a raw text-file, the columns won't be aligned. The tabs that define the columns will be there, but the text will not be aligned. It is easy to make a mistake with the alignment of tabs when viewing the file in the interface in this way. If you do use the web browser interface to edit directly, only use it for very small edits (e.g. one typo that you know exactly where it is). 
 
+Clicking the edit button:
 ![Screenshot 2024-04-12 at 12 57 53](https://github.com/grambank/grambank/assets/5327845/c4d20bb2-6000-4c6f-97bf-117fc40d844a)
+
+Example of what the raw edit interface looks like:
+![Screenshot 2024-04-12 at 13 12 55](https://github.com/grambank/grambank/assets/5327845/0c441e37-4fcb-43f5-8563-2496e3ab38ef)
 
 #### Download and edit locally
 If you need to make several changes to an existing file and you don't want to clone via the GitHub desktop app or command line, you can download the file from the cloud, edit and start a PR similarly to what you do for new files. 
