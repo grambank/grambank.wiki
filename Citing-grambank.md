@@ -161,9 +161,9 @@ Skirgård, Hedvig, Hannah J. Haynie, Harald Hammarström, Damián E. Blasi, Jere
 
 ### Character encoding
 
-```
-Guide for non-ASCII characters in TeX notation:
 
+Guide for non-ASCII characters in TeX notation:
+```
 {\aa} = å
 {\'a} = á
 {\"o} = ö
@@ -172,6 +172,5 @@ Guide for non-ASCII characters in TeX notation:
 {\^o} = ô
 {\ss} = ß
 $\breve{g}$ = ğ
-
-If you write in TeX, we recommend that you use XeLaTeX for compilation to ensure the representation of Chinese characters. 
 ```
+If you write in TeX, we recommend that you use XeLaTeX for compilation to ensure the representation of Chinese characters. 
