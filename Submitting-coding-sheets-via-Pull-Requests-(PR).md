@@ -6,7 +6,7 @@ Coders and node leaders submit coding sheets to Grambank via Git Pull Requests (
 
 In this article, coders can find some information on this process. It briefly introduces GitHub, how to create a pull request (PR), which checks we run on submitted sheets, and how you can make requested edits in the PR thread.
 
-If you have any questions, you can email gbc_support@eva.mpg.de. Johannes or Hedvig will respond to your questions.
+If you have any questions, you can email gbc_support@eva.mpg.de, Johannes or Hedvig will respond to your questions.
 
 ## GitHub and Git
 
@@ -87,11 +87,11 @@ If you are using a source that is not indexed by Glottolog, please provide as mu
 
 6) click "Propose changes". 
 
-8) In the right sidebar, select @johenglisch and @HedvigS as reviewers.
+7) In the right sidebar, select @johenglisch and @HedvigS as reviewers.
 
-9) Click "Create pull request". This will create a PR with an associated thread.
+8) Click "Create pull request". This will create a PR with an associated thread.
 
-10) The reviewers will merge and delete branches as appropriate. If everything is alright, the PR will be reviewed and merged without requests for revisions. If there are comments or additional requests by the reviewers, they will comment in the thread. Revisions can then be made in the thread.
+9) The reviewers will merge and delete branches as appropriate. If everything is alright, the PR will be reviewed and merged without requests for revisions. If there are comments or additional requests by the reviewers, they will comment in the thread. Revisions can then be made in the thread.
 
 ## Using the GitHub desktop app
 
