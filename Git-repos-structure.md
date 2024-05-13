@@ -14,7 +14,6 @@ Within the Grambank project we have several Git repositories. Below is a list of
 
 ### R and python software development
 * [grambank/pygrambank](https://github.com/grambank/pygrambank) - python module for grambank quality sanity checks of submitted coding sheets and other tasks
-* [grambank/rgrambank](https://github.com/grambank/rgrambank) - R package for common Grambank analysis tasks
 * [SimonGreenhill/rcldf](https://github.com/SimonGreenhill/rcldf) - R package for cldf-dataset handling
 * [cldf/cldfbench](https://github.com/cldf/cldfbench) - python module for creating cldf-dataets
 * [cldf/pycldf](https://github.com/cldf/pycldf) - python module for cldf-dataset handling
