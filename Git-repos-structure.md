@@ -3,7 +3,7 @@ Within the Grambank project we have several Git repositories. Below is a list of
 ### Data locations
 * [grambank/grambank](https://github.com/grambank/grambank) - location of published CLDF-releases of Grambank and blank sheet for coders
   * [glottobank/grambank-cldf](https://github.com/glottobank/grambank-cldf) - old location for grambank cldf releases, now **archived**.
-* [grambank/grambank.wiki](https://github.com/grambank/grambank/wiki/_new) - wiki with documentation (linked to grambank/grambank)
+* [grambank/grambank.wiki](https://github.com/grambank/grambank/wiki/) - wiki with documentation (linked to grambank/grambank)
 
 ### Code associated with specific published papers
 * [OlenaShcherbakova/Sociodemographic_factors_complexity](https://github.com/OlenaShcherbakova/Sociodemographic_factors_complexity) - Shcherbakova et al (2023). Societies of strangers do not speak less complex languages. Science Advances, 9(33), eadf7704.
