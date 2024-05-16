@@ -36,7 +36,7 @@ GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 5a. If the best coding is one that exists in the sheet, mark that as "True" in the select column, mark your initials in "Contributed_Datapoint"
 5b. If the best coding is not one that is already in the sheet, make a new row, leave Sheet empty and mark that row as "True" in the select column, mark your initials in `Contributed_Datapoint`
 6. Determine the reason for the conflict. See list of pre-determined reasons below.
-7. Make a PR.
+7. Make a PR. Do not move the sheet from `conflicts` to `conflicts_resolved`, keep it where it is.
 
 ### Reasons for conflicts
 
