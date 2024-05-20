@@ -37,6 +37,9 @@ For example:
 ```
 Jeremy Collins (p.c. 2017)
 ```
+## Fieldwork notes (own or others)
+If the only source for something is your own or someone else's unpublished fieldwork notes/corpora, write `NAME unpublished field notes (YEAR)´, e.g. `Eri Kashima unpublished field notes (2019)`.
+
 
 ## More than one author
 If there is more than one author, their last names should be separated by 'and'. If there is a great number of authors, copy-paste the list of their names as represented in the 'Name' column on [Glottolog](https://glottolog.org/langdoc). It is also possible to use commas for separating multiple authors.
