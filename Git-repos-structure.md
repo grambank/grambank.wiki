@@ -1,4 +1,6 @@
-Within the Grambank project we have several Git repositories. Below is a list of of them, for internal and external use. Not all are public, private ones are only accessible to specific collaborators.
+Within the Grambank project we have several Git repositories on GitHub. Below is a list of of them, for internal and external use. Not all are public, private ones are only accessible to specific collaborators.
+
+All repositories on GitHub are associated with organisations. The name of a repository on GitHub first consists of the organisation's name and second the name of the specific repository. For example, this wiki exists within the repository `grambank` within the organisation `grambank`. The full name is therefore: `grambank/grambank`. The name of organisations need to be unique all over GitHub, the name of the repository need to be unique within the organisation. Therefore, several repositories can have the same name if they occur in different organisations (e.g. `glottobank/Grambank` and `grambank/grambank`).
 
 ### Data locations
 * [grambank/grambank](https://github.com/grambank/grambank) - location of published CLDF-releases of Grambank and blank sheet for coders
