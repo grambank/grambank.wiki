@@ -6,6 +6,8 @@ Sometimes, an issue will come up during a meeting. Every meeting is recorded wit
 
 # A quick guide what to do when encountering coding problem
 
+Proceed to each next step if the previous step does not solve the issue.
+
 1. Read the [feature description](https://github.com/grambank/Grambank/wiki/List-of-all-features) thoroughly.
 2. If possible, do a quick search of the internet and of your university library for existing literature on the subject. We also have old meeting notes (see shared Google Drive folder) and [GitHub-issue threads](https://github.com/grambank/Grambank/issues/) that you can search through. Do not stop here, this is just to help you orient yourself and to improve the following discussions. It is better if future discussions build on previous ones rather than re-starting.
 3. Talk to your node leader and fellow coders at the scheduled node meetings. Submit a description of your problem in advance in the meeting agenda.
