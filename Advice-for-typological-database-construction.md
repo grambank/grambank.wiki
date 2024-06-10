@@ -22,12 +22,12 @@ Graphic by Michell O'Reilly to illustrate Grambank data collection workflow.
 * Nominate an expert for each feature who has the final say on definitions and applications. Do not wait for group consensus to form.
 * Code observations (societies/cultures/informants/languages/dialects/doculects) in separate tables with at least these columns: Feature_ID, Value, Comment, Source.
 * Encourage comments. See example of [our comment guidelines here](https://github.com/grambank/grambank/wiki/Guidelines-for-writing-comments).
-* Keep track of who did what by assigning everyone a unique abbreviation and use this explicitly directly in sheets rows or filenames to indicate who did what.
+* Keep track of who did what by assigning everyone a unique abbreviation and use this in table rows or filenames to indicate who did what.
 * Have a bibTeX-file with all references cited. You can use [hh.bib](https://github.com/glottolog/glottolog/blob/master/references/bibtex/hh.bib) (a part of Glottolog) in addition if that is useful
 * Match sources in the coding sheet to references in the bibliography via culture/language identifiers, author name and year. This can help avoiding unfortunate mishaps such as someone assigning a file the wrong glottocode because then the linking to references will break.
 * For each datapoint, specify the source used (including page). 
 * Avoid using personal correspondence-referencing when possible, it is better if other people outside of your project can verify the information independently.
-* Do basic quality checks at every submission of new coding ([see our automatic checks here] (https://github.com/grambank/grambank/wiki/Automatic-quality-checks))
+* Do basic quality checks at every submission of new coding  ([see our automatic checks here](https://github.com/grambank/grambank/wiki/Automatic-quality-checks))
    - can every source be mapped to a reference in a bibliography? [more guidelines on referencing here](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank)
    - all are values valid?
    - does every value have a source?
@@ -35,6 +35,7 @@ Graphic by Michell O'Reilly to illustrate Grambank data collection workflow.
    - are there any values that are very rare? If so, flag it at submission to double-check that it's real
 * Outline a clear workflow for who does what in terms of coding, quality control, project management and curation - including potentially setting an end-point for when the dataset isn’t curated anymore.
 * Have regular meetings for everyone involved in data collection where people can discuss difficulties in coding
+   - if it takes longer than 20 minutes of solitary thinking to make a decision, then note it down, leave it to a group meeting and move to the next task in the meantime
    - don't discuss problems immediately when they occur (not in person nor over email), make dedicated time for it in everyone's schedule by using the regular meetings
    - have one document with an agenda that everyone can edit where people add issues they have before the meeting
    - in the description of the problem, be very explicit and clear what exactly the problem is and what information you already have
