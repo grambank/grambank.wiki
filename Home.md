@@ -57,7 +57,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
 4.2 [Wordhood and phonological boundness](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence)
 
-4.3 [Morphology](https://github.com/grambank/grambank/wiki/'on-the-verb-noun'-or-'by-morphology')
+4.3 [Morphology](https://github.com/grambank/grambank/wiki/'on-the-X'-or-'by-morphology')
 
 4.4 [Affixes and clitics](https://github.com/grambank/grambank/wiki/Affixes-and-clitics)
 
