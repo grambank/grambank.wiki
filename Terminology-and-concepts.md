@@ -3,7 +3,7 @@ Linguistic terminology can be a thorny issue. One person's serial verb construct
 Some frequently recurrent concepts have their own page. These are cross-referenced in the feature articles.
 
 * [Wordhood and phonological boundness](https://github.com/grambank/grambank/wiki/Wordhood-and-phonological-boundness-or-independence)
-* [Morphology](https://github.com/grambank/grambank/wiki/'on-the-verb-noun'-or-'by-morphology')
+* [Morphology](https://github.com/grambank/grambank/wiki/'on-the-X'-or-'by-morphology')
 * [Affixes and clitics](https://github.com/grambank/grambank/wiki/Affixes-and-clitics)
 * [Particles](https://github.com/grambank/grambank/wiki/Particles)
 * [Agreement](https://github.com/grambank/grambank/wiki/Agreement)
