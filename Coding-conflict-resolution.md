@@ -4,6 +4,8 @@ In order to do this, we have merged all sheets for the same languoid where there
 
 All rows with conflicts are marked by True in the Conflict column. Please disregard completely all rows with False in the conflict column.
 
+Don't do resolution of conflicts for a language you coded, the person resolving should always be distinct from the persons coding originally.
+
 ### Columns
 This sheet has some new columns which are relevant for the workflow. Below is a list of all columns in these merged sheets and a description.
 
