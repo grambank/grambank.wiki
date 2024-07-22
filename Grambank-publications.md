@@ -1,4 +1,6 @@
-# Articles
+# Publications by members of Grambank consortium and/or Department of Linguistic and Cultural Evolution at the Max Planck Institute of Evo
+
+## Articles
 
 ``` 
 Skirgård, H. (2024). Disentangling Ancestral State Reconstruction in historical linguistics: Comparing classic approaches and new methods using Oceanic grammar. Diachronica.
@@ -28,30 +30,32 @@ Hübler, N. (2022). Phylogenetic signal and rate of evolutionary change in langu
 Skirgård, Hedvig, Hannah J. Haynie, Damián E. Blasi, Harald Hammarström, Jeremy Collins, Jay J. Latarche, Jakob Lesage, Tobias Weber, Alena Witzlack-Makarevich, Sam Passmore, Angela Chira, Luke Maurits, Russell Dinnage, Michael Dunn, Ger Reesink, Ruth Singer, Claire Bowern, Patience Epps, Jane Hill, Outi Vesakoski, Martine Robbeets, Noor Karolin Abbas, Daniel Auer, Nancy A. Bakker, Giulia Barbos, Robert D. Borges, Swintha Danielsen, Luise Dorenbusch, Ella Dorn, John Elliott, Giada Falcone, Jana Fischer, Yustinus Ghanggo Ate, Hannah Gibson, Hans-Philipp Göbel, Jemima A. Goodall, Victoria Gruner, Andrew Harvey, Rebekah Hayes, Leonard Heer, Roberto E. Herrera Miranda, Nataliia Hübler, Biu Huntington-Rainey, Jessica K. Ivani, Marilen Johns, Erika Just, Eri Kashima, Carolina Kipf, Janina V. Klingenberg, Nikita König, Aikaterina Koti, Richard G. A. Kowalik, Olga Krasnoukhova, Nora L.M. Lindvall, Mandy Lorenzen, Hannah Lutzenberger, Tônia R.A. Martins, Celia Mata German, Suzanne van der Meer, Jaime Montoya Samamé, Michael Müller, Saliha Muradoglu, Kelsey Neely, Johanna Nickel, Miina Norvik, Cheryl Akinyi Oluoch, Jesse Peacock, India O.C. Pearey, Naomi Peck, Stephanie Petit, Sören Pieper, Mariana Poblete, Daniel Prestipino, Linda Raabe, Amna Raja, Janis Reimringer, Sydney C. Rey, Julia Rizaew, Eloisa Ruppert, Kim K. Salmon, Jill Sammet, Rhiannon Schembri, Lars Schlabbach, Frederick W.P. Schmidt, Amalia Skilton, Wikaliler Daniel Smith, Hilário de Sousa, Kristin Sverredal, Daniel Valle, Javier Vera, Judith Voß, Tim Witte, Henry Wu, Stephanie Yam, Jingting Ye 葉婧婷, Maisie Yong, Tessa Yuditha, Roberto Zariquiey, Robert Forkel, Nicholas Evans, Stephen C. Levinson, Martin Haspelmath, Simon J. Greenhill, Quentin D. Atkinson & Russell D. Gray (2023) Grambank reveals global patterns in the structural diversity of the world’s languages. Science Advances 9. doi:10.1126/sciadv.adg6
 ```
 
-# Podcast
+## Podcast
 * Skirgård & Gray on podcast Because Language, Episode: 76: Ooo! Yum! Uh… (with Emily Hofstetter, Eleonora Beier, and Russell Gray). [https://becauselanguage.com/76-ooo-yum-uh/](https://becauselanguage.com/76-ooo-yum-uh/)
 
-# Other outreach
+## Other outreach
 * Skirgård and Greenhill (2023) Research on 2,400 languages shows nearly half the world's language diversity is at risk. The Conversation. [https://theconversation.com/research-on-2-400-languages-shows-nearly-half-the-worlds-language-diversity-is-at-risk-204014](https://theconversation.com/research-on-2-400-languages-shows-nearly-half-the-worlds-language-diversity-is-at-risk-204014)
 
-# Conference presentations 
+## Conference presentations 
 
-## Grambank presentation
+### Grambank presentation
 
 Skirgård, H. et al (2023) Grambank stepping onto the scene: results from the release paper on spatiophylogenetic effects on language structure, unusual languages and language endangerment. Grambank workshop. Department of Linguistic and Cultural Evolution, Max Planck Institute for Evolutionary Anthropology, Leipzig. [Link to video of presentation](https://www.youtube.com/watch?v=Y3DyvPf6l28)
 
 
-## Grammar writing
+### Grammar writing
 Lesage, J., Haynie, H.,  Skirgård, H., Weber, T. & Alena Witzlack-Makarevich  (2023) Beyond zeros and ones: how Grambank informs grammar writing. Grambank workshop. Department of Linguistic and Cultural Evolution, Max Planck Institute for Evolutionary Anthropology, Leipzig. [Link to video of presentation](https://www.youtube.com/watch?v=7qPXiWCD4Kw)
 
 ## Grammar in contact
 Sinnemäki, K., Di Garbo, F., & Skirgård, H. (2023) Exploring the likelihood of linguistic convergence in contact situations: Comparing the GramBank and GramAdapt data. Grambank workshop. Department of Linguistic and Cultural Evolution, Max Planck Institute for Evolutionary Anthropology, Leipzig. [Link to video of presentation](https://www.youtube.com/watch?v=NNjyT3XILNs)
 
-## Testing universals
+### Testing universals
 
 * Verkerk, A., Haynie, H., Greenhill, S., Shcherbakova, O., Skirgård, H., and The Grambank Consortium, (2022) A global phylogenetic test of over 150 putative typological universals. International Conference on Historical Linguistics. University of Oxford, Oxford. 
 
-## Ancestral State Reconstruction of Oceanic grammar
+* Verkerk, A., Haynie, H., Gray, R., Greenhill, S., Shcherbakova, O., Skirgård, H., (2020) Testing Greenberg’s universals on a global scale. Jahrestagung der Deutschen Gesellschaft für Sprachwissenschaft (DGfS) [abstract](https://www.zfs.uni-hamburg.de/dgfs2020/programm/abstracts/dgfs2020-ag04-verkerk.pdf)
+
+### Ancestral State Reconstruction of Oceanic grammar
 
 * Skirgård, H. (2024) Ancestral State Reconstruction of grammatical traits - how can it be done? Case study from Oceania and new approaches. Presentation at the workshop "Understanding grammar change: Digital resources and evolutionary modelling". University of Edinburgh, Edinburgh.
 
@@ -64,3 +68,12 @@ Sinnemäki, K., Di Garbo, F., & Skirgård, H. (2023) Exploring the likelihood of
 * Skirgård, H. (2022) Reconstruire la grammaire des langues océaniennes en utilisant les outils informatiques et la base de données Grambank.  12ra'a o te Ta'irurura'a nō te 'Ihireo Oteania/12e Colloque de Linguistique Océanienne (COOL), Puna'auia.
 
 * Skirgård, H. (2021) Reconstructing Oceanic grammar/Rekonstruktion av Oceanisk grammatik. Talk at weekly seminar of the Centre for Languages and Literature at Lund University, online.
+
+
+Hübler, N. Computer-assisted approach to investigating history of the Transeurasian languages and their neighbours based on structural features. In BOOK OF ABSTRACTS (p. 133). https://www.researchgate.net/profile/Nataliia-Huebler/publication/343529337_Computer-assisted_approach_to_investigating_history_of_the_Transeurasian_languages_and_their_neighbours_based_on_structural_features/links/5f2e9c1a458515b7290d5fe7/Computer-assisted-approach-to-investigating-history-of-the-Transeurasian-languages-and-their-neighbours-based-on-structural-features.pdf
+
+# Publications by others (selected)
+
+For more publications, see [Google Scholar for publications that cite the Grambank release paper](https://scholar.google.com/scholar?cites=7964520685987526205&as_sdt=2005&sciodt=0,5&hl=sv).
+
+* Baylor, E., Ploeger, E., & Bjerva, J. (2023). The past, present, and future of typological databases in NLP. arXiv preprint arXiv:2310.13440.
