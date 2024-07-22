@@ -1,3 +1,5 @@
+For instructions on Citing Grambank, please see [this wiki-article](https://github.com/grambank/grambank/wiki/Citing-grambank). For an overview of GitHub reposes (including reposes tied to projects below, please go [here](https://github.com/grambank/grambank/wiki/Git-repos-structure).
+
 # Publications by members of Grambank consortium and/or Department of Linguistic and Cultural Evolution (DLCE) at the Max Planck Institute of Evolutionary Anthropology
 
 ## Articles
@@ -51,10 +53,17 @@ Hübler, N. (2023). Evolutionary dynamics of structural features (Doctoral disse
 * Skirgård, H. et al (2023) Grambank stepping onto the scene: results from the release paper on spatiophylogenetic effects on language structure, unusual languages and language endangerment. Grambank workshop. Department of Linguistic and Cultural Evolution, Max Planck Institute for Evolutionary Anthropology, Leipzig. [Link to video of presentation](https://www.youtube.com/watch?v=Y3DyvPf6l28)
 
 
+### Deep Eurasia history
+
+* Hübler, N. (2019) Computer-assisted approach to investigating history of the Transeurasian languages and their neighbours based on structural features. Societas Linguistica Europaea. University of Leipzig, Leipzig 
+BOOK OF ABSTRACTS (p. 133). [slides](https://www.researchgate.net/profile/Nataliia-Huebler/publication/343529337_Computer-assisted_approach_to_investigating_history_of_the_Transeurasian_languages_and_their_neighbours_based_on_structural_features/links/5f2e9c1a458515b7290d5fe7/Computer-assisted-approach-to-investigating-history-of-the-Transeurasian-languages-and-their-neighbours-based-on-structural-features.pdf)
+
+* Neshcheret, N.(2018) Shared structural features in Transeurasian languages: borrowed or inherited? Societas Linguistica Europaea. University of Talinn, Talinn. [slides](https://www.researchgate.net/profile/Nataliia-Huebler/publication/343651673_Shared_structural_features_in_Transeurasian_languages_borrowed_or_inherited/links/5f367caca6fdcccc43c6aa1c/Shared-structural-features-in-Transeurasian-languages-borrowed-or-inherited.pdf)
+
 ### Grammar writing
 * Lesage, J., Haynie, H.,  Skirgård, H., Weber, T. & Alena Witzlack-Makarevich  (2023) Beyond zeros and ones: how Grambank informs grammar writing. Grambank workshop. Department of Linguistic and Cultural Evolution, Max Planck Institute for Evolutionary Anthropology, Leipzig. [Link to video of presentation](https://www.youtube.com/watch?v=7qPXiWCD4Kw)
 
-## Grammar in contact
+### Grammar in contact
 * Sinnemäki, K., Di Garbo, F., & Skirgård, H. (2023) Exploring the likelihood of linguistic convergence in contact situations: Comparing the GramBank and GramAdapt data. Grambank workshop. Department of Linguistic and Cultural Evolution, Max Planck Institute for Evolutionary Anthropology, Leipzig. [Link to video of presentation](https://www.youtube.com/watch?v=NNjyT3XILNs)
 
 ### Testing universals
@@ -76,13 +85,6 @@ Hübler, N. (2023). Evolutionary dynamics of structural features (Doctoral disse
 * Skirgård, H. (2022) Reconstruire la grammaire des langues océaniennes en utilisant les outils informatiques et la base de données Grambank.  12ra'a o te Ta'irurura'a nō te 'Ihireo Oteania/12e Colloque de Linguistique Océanienne (COOL), Puna'auia.
 
 * Skirgård, H. (2021) Reconstructing Oceanic grammar/Rekonstruktion av Oceanisk grammatik. Talk at weekly seminar of the Centre for Languages and Literature at Lund University, online.
-
-### Deep Eurasia history
-
-* Hübler, N. (2019) Computer-assisted approach to investigating history of the Transeurasian languages and their neighbours based on structural features. Societas Linguistica Europaea. University of Leipzig, Leipzig 
-BOOK OF ABSTRACTS (p. 133). [slides](https://www.researchgate.net/profile/Nataliia-Huebler/publication/343529337_Computer-assisted_approach_to_investigating_history_of_the_Transeurasian_languages_and_their_neighbours_based_on_structural_features/links/5f2e9c1a458515b7290d5fe7/Computer-assisted-approach-to-investigating-history-of-the-Transeurasian-languages-and-their-neighbours-based-on-structural-features.pdf)
-
-* Neshcheret, N.(2018) Shared structural features in Transeurasian languages: borrowed or inherited? Societas Linguistica Europaea. Univesrity of Talinn, Talinn. [slides](https://www.researchgate.net/profile/Nataliia-Huebler/publication/343651673_Shared_structural_features_in_Transeurasian_languages_borrowed_or_inherited/links/5f367caca6fdcccc43c6aa1c/Shared-structural-features-in-Transeurasian-languages-borrowed-or-inherited.pdf)
 
 
 # Publications by others (selected)
