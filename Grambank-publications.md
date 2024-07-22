@@ -1,64 +1,45 @@
 For instructions on Citing Grambank, please see [this wiki-article](https://github.com/grambank/grambank/wiki/Citing-grambank). For an overview of GitHub reposes (including reposes tied to projects below, please go [here](https://github.com/grambank/grambank/wiki/Git-repos-structure).
 
-# Publications by members of Grambank consortium and/or Department of Linguistic and Cultural Evolution (DLCE) at the Max Planck Institute of Evolutionary Anthropology
+# Publications by members of the Grambank consortium and/or Department of Linguistic and Cultural Evolution (DLCE) at the Max Planck Institute of Evolutionary Anthropology
 
 ## Articles
 
-``` 
-Shcherbakova, O., and Allassonnière-Tang, M. (2024) Evolutionary pathways of complexity in gender systems. Journal of Language Evolution: lzae001.
-``` 
+*  Shcherbakova, O., and Allassonnière-Tang, M. (2024) Evolutionary pathways of complexity in gender systems. Journal of Language Evolution: lzae001.
 
-``` 
-Skirgård, H. (2024). Disentangling Ancestral State Reconstruction in historical linguistics: Comparing classic approaches and new methods using Oceanic grammar. Diachronica.
-``` 
+* Skirgård, H. (2024). Disentangling Ancestral State Reconstruction in historical linguistics: Comparing classic approaches and new methods using Oceanic grammar. Diachronica.
 
-``` 
-Shcherbakova, O., Michaelis, S. M., Haynie, H. J., Passmore, S., Gast, V., Gray, R. D., Simon J. Greenhill, Damián E. Blasi & Skirgård, H. (2023). Societies of strangers do not speak less complex languages. Science Advances, 9(33), eadf7704.
-``` 
+* Shcherbakova, O., Michaelis, S. M., Haynie, H. J., Passmore, S., Gast, V., Gray, R. D., Simon J. Greenhill, Damián E. Blasi & Skirgård, H. (2023). Societies of strangers do not speak less complex languages. Science Advances, 9(33), eadf7704.
 
-``` 
-Lesage, J., Haynie, H. J., Skirgård, H., Weber, T., & Witzlack-Makarevich, A. (2022). Overlooked data in typological databases: What grambank teaches us about gaps in grammars. In 13th Conference on Language Resources and Evaluation (LREC 2022) (pp. 2884-2890). European Language Resources Association (ELRA). [PDF]{https://pure.mpg.de/rest/items/item_3493749/component/file_3493754/content}
-``` 
+* Lesage, J., Haynie, H. J., Skirgård, H., Weber, T., & Witzlack-Makarevich, A. (2022). Overlooked data in typological databases: What grambank teaches us about gaps in grammars. In 13th Conference on Language Resources and Evaluation (LREC 2022) (pp. 2884-2890). European Language Resources Association (ELRA). [PDF]{https://pure.mpg.de/rest/items/item_3493749/component/file_3493754/content}
 
-``` 
-Shcherbakova, O., Gast, V., Blasi, D. E., Skirgård, H., Gray, R. D., & Greenhill, S. J. (2023). A quantitative global test of the complexity trade-off hypothesis: the case of nominal and verbal grammatical marking. Linguistics Vanguard, 9(s1), 155-167.
-``` 
+* Shcherbakova, O., Gast, V., Blasi, D. E., Skirgård, H., Gray, R. D., & Greenhill, S. J. (2023). A quantitative global test of the complexity trade-off hypothesis: the case of nominal and verbal grammatical marking. Linguistics Vanguard, 9(s1), 155-167.
 
-``` 
-Shcherbakova, O., Blasi, D. E., Gast, V., Skirgård, H., Gray, R. D., & Greenhill, S. J. (2024). The evolutionary dynamics of how languages signal who does what to whom. Scientific Reports, 14(1), 7259.
-``` 
+* Shcherbakova, O., Blasi, D. E., Gast, V., Skirgård, H., Gray, R. D., & Greenhill, S. J. (2024). The evolutionary dynamics of how languages signal who does what to whom. Scientific Reports, 14(1), 7259.
 
-``` 
-Hübler, N. (2022). Phylogenetic signal and rate of evolutionary change in language structures. Royal Society Open Science, 9(3), 211252.
-``` 
+* Hübler, N. (2022). Phylogenetic signal and rate of evolutionary change in language structures. Royal Society Open Science, 9(3), 211252.
 
-``` 
-Skirgård, Hedvig, Hannah J. Haynie, Damián E. Blasi, Harald Hammarström, Jeremy Collins, Jay J. Latarche, Jakob Lesage, Tobias Weber, Alena Witzlack-Makarevich, Sam Passmore, Angela Chira, Luke Maurits, Russell Dinnage, Michael Dunn, Ger Reesink, Ruth Singer, Claire Bowern, Patience Epps, Jane Hill, Outi Vesakoski, Martine Robbeets, Noor Karolin Abbas, Daniel Auer, Nancy A. Bakker, Giulia Barbos, Robert D. Borges, Swintha Danielsen, Luise Dorenbusch, Ella Dorn, John Elliott, Giada Falcone, Jana Fischer, Yustinus Ghanggo Ate, Hannah Gibson, Hans-Philipp Göbel, Jemima A. Goodall, Victoria Gruner, Andrew Harvey, Rebekah Hayes, Leonard Heer, Roberto E. Herrera Miranda, Nataliia Hübler, Biu Huntington-Rainey, Jessica K. Ivani, Marilen Johns, Erika Just, Eri Kashima, Carolina Kipf, Janina V. Klingenberg, Nikita König, Aikaterina Koti, Richard G. A. Kowalik, Olga Krasnoukhova, Nora L.M. Lindvall, Mandy Lorenzen, Hannah Lutzenberger, Tônia R.A. Martins, Celia Mata German, Suzanne van der Meer, Jaime Montoya Samamé, Michael Müller, Saliha Muradoglu, Kelsey Neely, Johanna Nickel, Miina Norvik, Cheryl Akinyi Oluoch, Jesse Peacock, India O.C. Pearey, Naomi Peck, Stephanie Petit, Sören Pieper, Mariana Poblete, Daniel Prestipino, Linda Raabe, Amna Raja, Janis Reimringer, Sydney C. Rey, Julia Rizaew, Eloisa Ruppert, Kim K. Salmon, Jill Sammet, Rhiannon Schembri, Lars Schlabbach, Frederick W.P. Schmidt, Amalia Skilton, Wikaliler Daniel Smith, Hilário de Sousa, Kristin Sverredal, Daniel Valle, Javier Vera, Judith Voß, Tim Witte, Henry Wu, Stephanie Yam, Jingting Ye 葉婧婷, Maisie Yong, Tessa Yuditha, Roberto Zariquiey, Robert Forkel, Nicholas Evans, Stephen C. Levinson, Martin Haspelmath, Simon J. Greenhill, Quentin D. Atkinson & Russell D. Gray (2023) Grambank reveals global patterns in the structural diversity of the world’s languages. Science Advances 9. doi:10.1126/sciadv.adg6
-```
+* Skirgård, Hedvig, Hannah J. Haynie, Damián E. Blasi, Harald Hammarström, Jeremy Collins, Jay J. Latarche, Jakob Lesage, Tobias Weber, Alena Witzlack-Makarevich, Sam Passmore, Angela Chira, Luke Maurits, Russell Dinnage, Michael Dunn, Ger Reesink, Ruth Singer, Claire Bowern, Patience Epps, Jane Hill, Outi Vesakoski, Martine Robbeets, Noor Karolin Abbas, Daniel Auer, Nancy A. Bakker, Giulia Barbos, Robert D. Borges, Swintha Danielsen, Luise Dorenbusch, Ella Dorn, John Elliott, Giada Falcone, Jana Fischer, Yustinus Ghanggo Ate, Hannah Gibson, Hans-Philipp Göbel, Jemima A. Goodall, Victoria Gruner, Andrew Harvey, Rebekah Hayes, Leonard Heer, Roberto E. Herrera Miranda, Nataliia Hübler, Biu Huntington-Rainey, Jessica K. Ivani, Marilen Johns, Erika Just, Eri Kashima, Carolina Kipf, Janina V. Klingenberg, Nikita König, Aikaterina Koti, Richard G. A. Kowalik, Olga Krasnoukhova, Nora L.M. Lindvall, Mandy Lorenzen, Hannah Lutzenberger, Tônia R.A. Martins, Celia Mata German, Suzanne van der Meer, Jaime Montoya Samamé, Michael Müller, Saliha Muradoglu, Kelsey Neely, Johanna Nickel, Miina Norvik, Cheryl Akinyi Oluoch, Jesse Peacock, India O.C. Pearey, Naomi Peck, Stephanie Petit, Sören Pieper, Mariana Poblete, Daniel Prestipino, Linda Raabe, Amna Raja, Janis Reimringer, Sydney C. Rey, Julia Rizaew, Eloisa Ruppert, Kim K. Salmon, Jill Sammet, Rhiannon Schembri, Lars Schlabbach, Frederick W.P. Schmidt, Amalia Skilton, Wikaliler Daniel Smith, Hilário de Sousa, Kristin Sverredal, Daniel Valle, Javier Vera, Judith Voß, Tim Witte, Henry Wu, Stephanie Yam, Jingting Ye 葉婧婷, Maisie Yong, Tessa Yuditha, Roberto Zariquiey, Robert Forkel, Nicholas Evans, Stephen C. Levinson, Martin Haspelmath, Simon J. Greenhill, Quentin D. Atkinson & Russell D. Gray (2023) Grambank reveals global patterns in the structural diversity of the world’s languages. Science Advances 9. doi:10.1126/sciadv.adg6
 
-```
-Hübler, N. (2023). Evolutionary dynamics of structural features (Doctoral dissertation, Dissertation, Jena, Friedrich-Schiller-Universität Jena, 2023). [pdf](https://d-nb.info/129496223X/34)
-```
+* Hübler, N. (2023). Evolutionary dynamics of structural features (Doctoral dissertation, Dissertation, Jena, Friedrich-Schiller-Universität Jena, 2023). [pdf](https://d-nb.info/129496223X/34)
 
 ## Podcast
-* Skirgård & Gray on podcast Because Language, Episode: 76: Ooo! Yum! Uh… (with Emily Hofstetter, Eleonora Beier, and Russell Gray). [https://becauselanguage.com/76-ooo-yum-uh/](https://becauselanguage.com/76-ooo-yum-uh/)
+* Skirgård & Gray on podcast Because Language, Episode: 76: Ooo! Yum! Uh…. [https://becauselanguage.com/76-ooo-yum-uh/](https://becauselanguage.com/76-ooo-yum-uh/)
 
 ## Other outreach
 * Skirgård and Greenhill (2023) Research on 2,400 languages shows nearly half the world's language diversity is at risk. The Conversation. [https://theconversation.com/research-on-2-400-languages-shows-nearly-half-the-worlds-language-diversity-is-at-risk-204014](https://theconversation.com/research-on-2-400-languages-shows-nearly-half-the-worlds-language-diversity-is-at-risk-204014)
 
 ## Conference presentations 
 
-### Grambank presentation
+### Results from release paper (Skirgård et al 2023)
 
 * Skirgård, H. et al (2023) Grambank stepping onto the scene: results from the release paper on spatiophylogenetic effects on language structure, unusual languages and language endangerment. Grambank workshop. Department of Linguistic and Cultural Evolution, Max Planck Institute for Evolutionary Anthropology, Leipzig. [Link to video of presentation](https://www.youtube.com/watch?v=Y3DyvPf6l28)
-
 
 ### Deep Eurasia history
 
 * Hübler, N. (2019) Computer-assisted approach to investigating history of the Transeurasian languages and their neighbours based on structural features. Societas Linguistica Europaea. University of Leipzig, Leipzig 
 BOOK OF ABSTRACTS (p. 133). [slides](https://www.researchgate.net/profile/Nataliia-Huebler/publication/343529337_Computer-assisted_approach_to_investigating_history_of_the_Transeurasian_languages_and_their_neighbours_based_on_structural_features/links/5f2e9c1a458515b7290d5fe7/Computer-assisted-approach-to-investigating-history-of-the-Transeurasian-languages-and-their-neighbours-based-on-structural-features.pdf)
 
-* Neshcheret, N.(2018) Shared structural features in Transeurasian languages: borrowed or inherited? Societas Linguistica Europaea. University of Talinn, Talinn. [slides](https://www.researchgate.net/profile/Nataliia-Huebler/publication/343651673_Shared_structural_features_in_Transeurasian_languages_borrowed_or_inherited/links/5f367caca6fdcccc43c6aa1c/Shared-structural-features-in-Transeurasian-languages-borrowed-or-inherited.pdf)
+* Hübler (née Neshcheret), N.(2018) Shared structural features in Transeurasian languages: borrowed or inherited? Societas Linguistica Europaea. Talinn, University, Talinn. [slides](https://www.researchgate.net/profile/Nataliia-Huebler/publication/343651673_Shared_structural_features_in_Transeurasian_languages_borrowed_or_inherited/links/5f367caca6fdcccc43c6aa1c/Shared-structural-features-in-Transeurasian-languages-borrowed-or-inherited.pdf)
 
 ### Grammar writing
 * Lesage, J., Haynie, H.,  Skirgård, H., Weber, T. & Alena Witzlack-Makarevich  (2023) Beyond zeros and ones: how Grambank informs grammar writing. Grambank workshop. Department of Linguistic and Cultural Evolution, Max Planck Institute for Evolutionary Anthropology, Leipzig. [Link to video of presentation](https://www.youtube.com/watch?v=7qPXiWCD4Kw)
