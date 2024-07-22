@@ -3,6 +3,10 @@
 ## Articles
 
 ``` 
+Shcherbakova, O., and Allassonnière-Tang, M. (2024) Evolutionary pathways of complexity in gender systems. Journal of Language Evolution: lzae001.
+``` 
+
+``` 
 Skirgård, H. (2024). Disentangling Ancestral State Reconstruction in historical linguistics: Comparing classic approaches and new methods using Oceanic grammar. Diachronica.
 ``` 
 
