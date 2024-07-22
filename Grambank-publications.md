@@ -1,4 +1,4 @@
-# Publications by members of Grambank consortium and/or Department of Linguistic and Cultural Evolution at the Max Planck Institute of Evolutionary Anthropology
+# Publications by members of Grambank consortium and/or Department of Linguistic and Cultural Evolution (DLCE) at the Max Planck Institute of Evolutionary Anthropology
 
 ## Articles
 
@@ -32,6 +32,10 @@ Hübler, N. (2022). Phylogenetic signal and rate of evolutionary change in langu
 
 ``` 
 Skirgård, Hedvig, Hannah J. Haynie, Damián E. Blasi, Harald Hammarström, Jeremy Collins, Jay J. Latarche, Jakob Lesage, Tobias Weber, Alena Witzlack-Makarevich, Sam Passmore, Angela Chira, Luke Maurits, Russell Dinnage, Michael Dunn, Ger Reesink, Ruth Singer, Claire Bowern, Patience Epps, Jane Hill, Outi Vesakoski, Martine Robbeets, Noor Karolin Abbas, Daniel Auer, Nancy A. Bakker, Giulia Barbos, Robert D. Borges, Swintha Danielsen, Luise Dorenbusch, Ella Dorn, John Elliott, Giada Falcone, Jana Fischer, Yustinus Ghanggo Ate, Hannah Gibson, Hans-Philipp Göbel, Jemima A. Goodall, Victoria Gruner, Andrew Harvey, Rebekah Hayes, Leonard Heer, Roberto E. Herrera Miranda, Nataliia Hübler, Biu Huntington-Rainey, Jessica K. Ivani, Marilen Johns, Erika Just, Eri Kashima, Carolina Kipf, Janina V. Klingenberg, Nikita König, Aikaterina Koti, Richard G. A. Kowalik, Olga Krasnoukhova, Nora L.M. Lindvall, Mandy Lorenzen, Hannah Lutzenberger, Tônia R.A. Martins, Celia Mata German, Suzanne van der Meer, Jaime Montoya Samamé, Michael Müller, Saliha Muradoglu, Kelsey Neely, Johanna Nickel, Miina Norvik, Cheryl Akinyi Oluoch, Jesse Peacock, India O.C. Pearey, Naomi Peck, Stephanie Petit, Sören Pieper, Mariana Poblete, Daniel Prestipino, Linda Raabe, Amna Raja, Janis Reimringer, Sydney C. Rey, Julia Rizaew, Eloisa Ruppert, Kim K. Salmon, Jill Sammet, Rhiannon Schembri, Lars Schlabbach, Frederick W.P. Schmidt, Amalia Skilton, Wikaliler Daniel Smith, Hilário de Sousa, Kristin Sverredal, Daniel Valle, Javier Vera, Judith Voß, Tim Witte, Henry Wu, Stephanie Yam, Jingting Ye 葉婧婷, Maisie Yong, Tessa Yuditha, Roberto Zariquiey, Robert Forkel, Nicholas Evans, Stephen C. Levinson, Martin Haspelmath, Simon J. Greenhill, Quentin D. Atkinson & Russell D. Gray (2023) Grambank reveals global patterns in the structural diversity of the world’s languages. Science Advances 9. doi:10.1126/sciadv.adg6
+```
+
+```
+Hübler, N. (2023). Evolutionary dynamics of structural features (Doctoral dissertation, Dissertation, Jena, Friedrich-Schiller-Universität Jena, 2023). [pdf](https://d-nb.info/129496223X/34)
 ```
 
 ## Podcast
@@ -76,11 +80,17 @@ Skirgård, Hedvig, Hannah J. Haynie, Damián E. Blasi, Harald Hammarström, Jere
 ### Deep Eurasia history
 
 * Hübler, N. (2019) Computer-assisted approach to investigating history of the Transeurasian languages and their neighbours based on structural features. Societas Linguistica Europaea. University of Leipzig, Leipzig 
-BOOK OF ABSTRACTS (p. 133). [abstract](https://www.researchgate.net/profile/Nataliia-Huebler/publication/343529337_Computer-assisted_approach_to_investigating_history_of_the_Transeurasian_languages_and_their_neighbours_based_on_structural_features/links/5f2e9c1a458515b7290d5fe7/Computer-assisted-approach-to-investigating-history-of-the-Transeurasian-languages-and-their-neighbours-based-on-structural-features.pdf)
+BOOK OF ABSTRACTS (p. 133). [slides](https://www.researchgate.net/profile/Nataliia-Huebler/publication/343529337_Computer-assisted_approach_to_investigating_history_of_the_Transeurasian_languages_and_their_neighbours_based_on_structural_features/links/5f2e9c1a458515b7290d5fe7/Computer-assisted-approach-to-investigating-history-of-the-Transeurasian-languages-and-their-neighbours-based-on-structural-features.pdf)
+
+* Neshcheret, N.(2018) Shared structural features in Transeurasian languages: borrowed or inherited? Societas Linguistica Europaea. Univesrity of Talinn, Talinn. [slides](https://www.researchgate.net/profile/Nataliia-Huebler/publication/343651673_Shared_structural_features_in_Transeurasian_languages_borrowed_or_inherited/links/5f367caca6fdcccc43c6aa1c/Shared-structural-features-in-Transeurasian-languages-borrowed-or-inherited.pdf)
 
 
 # Publications by others (selected)
 
-For more publications, see [Google Scholar for publications that cite the Grambank release paper](https://scholar.google.com/scholar?cites=7964520685987526205&as_sdt=2005&sciodt=0,5&hl=sv).
+For more publications from scholars outside of the Grambank consortium and/or DLCe, please see [Google Scholar for publications that cite the Grambank release paper](https://scholar.google.com/scholar?cites=7964520685987526205&as_sdt=2005&sciodt=0,5&hl=sv). Here are a few selected publications.
+
+*  Levshina, N. (2024, May). Using Universal Dependencies for testing hypotheses about communicative efficiency. In Proceedings of the Joint Workshop on Multiword Expressions and Universal Dependencies (MWE-UD)@ LREC-COLING 2024 (pp. 2-3). [slides](https://multiword.org/mweud2024/slides/levshina-2024-using-slides.pdf)
+
+* Baylor, E. (2024). A new type of typology: improving the utility of linguistic typology in natural language processing via continuous data representations. Master Thesis at McGill University
 
 * Baylor, E., Ploeger, E., & Bjerva, J. (2023). The past, present, and future of typological databases in NLP. arXiv preprint arXiv:2310.13440.
