@@ -44,14 +44,14 @@ Skirgård, Hedvig, Hannah J. Haynie, Damián E. Blasi, Harald Hammarström, Jere
 
 ### Grambank presentation
 
-Skirgård, H. et al (2023) Grambank stepping onto the scene: results from the release paper on spatiophylogenetic effects on language structure, unusual languages and language endangerment. Grambank workshop. Department of Linguistic and Cultural Evolution, Max Planck Institute for Evolutionary Anthropology, Leipzig. [Link to video of presentation](https://www.youtube.com/watch?v=Y3DyvPf6l28)
+* Skirgård, H. et al (2023) Grambank stepping onto the scene: results from the release paper on spatiophylogenetic effects on language structure, unusual languages and language endangerment. Grambank workshop. Department of Linguistic and Cultural Evolution, Max Planck Institute for Evolutionary Anthropology, Leipzig. [Link to video of presentation](https://www.youtube.com/watch?v=Y3DyvPf6l28)
 
 
 ### Grammar writing
-Lesage, J., Haynie, H.,  Skirgård, H., Weber, T. & Alena Witzlack-Makarevich  (2023) Beyond zeros and ones: how Grambank informs grammar writing. Grambank workshop. Department of Linguistic and Cultural Evolution, Max Planck Institute for Evolutionary Anthropology, Leipzig. [Link to video of presentation](https://www.youtube.com/watch?v=7qPXiWCD4Kw)
+* Lesage, J., Haynie, H.,  Skirgård, H., Weber, T. & Alena Witzlack-Makarevich  (2023) Beyond zeros and ones: how Grambank informs grammar writing. Grambank workshop. Department of Linguistic and Cultural Evolution, Max Planck Institute for Evolutionary Anthropology, Leipzig. [Link to video of presentation](https://www.youtube.com/watch?v=7qPXiWCD4Kw)
 
 ## Grammar in contact
-Sinnemäki, K., Di Garbo, F., & Skirgård, H. (2023) Exploring the likelihood of linguistic convergence in contact situations: Comparing the GramBank and GramAdapt data. Grambank workshop. Department of Linguistic and Cultural Evolution, Max Planck Institute for Evolutionary Anthropology, Leipzig. [Link to video of presentation](https://www.youtube.com/watch?v=NNjyT3XILNs)
+* Sinnemäki, K., Di Garbo, F., & Skirgård, H. (2023) Exploring the likelihood of linguistic convergence in contact situations: Comparing the GramBank and GramAdapt data. Grambank workshop. Department of Linguistic and Cultural Evolution, Max Planck Institute for Evolutionary Anthropology, Leipzig. [Link to video of presentation](https://www.youtube.com/watch?v=NNjyT3XILNs)
 
 ### Testing universals
 
