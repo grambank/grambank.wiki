@@ -70,7 +70,7 @@ BOOK OF ABSTRACTS (p. 133). [slides](https://www.researchgate.net/profile/Natali
 
 # Publications by others (selected)
 
-For more publications from scholars outside of the Grambank consortium and/or DLCe, please see [Google Scholar for publications that cite the Grambank release paper](https://scholar.google.com/scholar?cites=7964520685987526205&as_sdt=2005&sciodt=0,5&hl=sv). Here are a few selected publications which involve Grambank data.
+For more publications from scholars outside of the Grambank consortium and/or DLCE, please see [Google Scholar for publications that cite the Grambank release paper](https://scholar.google.com/scholar?cites=7964520685987526205&as_sdt=2005&sciodt=0,5&hl=sv). Here are a few selected publications which involve Grambank data.
 
 *  Levshina, N. (2024, May). Using Universal Dependencies for testing hypotheses about communicative efficiency. In Proceedings of the Joint Workshop on Multiword Expressions and Universal Dependencies (MWE-UD)@ LREC-COLING 2024 (pp. 2-3). [slides](https://multiword.org/mweud2024/slides/levshina-2024-using-slides.pdf)
 
