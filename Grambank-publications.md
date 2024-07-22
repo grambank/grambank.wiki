@@ -6,7 +6,7 @@ For instructions on Citing Grambank, please see [this wiki-article](https://gith
 
 *  Shcherbakova, O., and Allassonnière-Tang, M. (2024) Evolutionary pathways of complexity in gender systems. Journal of Language Evolution: lzae001.
 
-* Skirgård, H. (2024). Disentangling Ancestral State Reconstruction in historical linguistics: Comparing classic approaches and new methods using Oceanic grammar. Diachronica.
+* Skirgård, H. (2024). Disentangling Ancestral State Reconstruction in historical linguistics: Comparing classic approaches and new methods using Oceanic grammar. Diachronica. [https://doi.org/10.1075/dia.22022.ski](https://doi.org/10.1075/dia.22022.ski)
 
 * Shcherbakova, O., Michaelis, S. M., Haynie, H. J., Passmore, S., Gast, V., Gray, R. D., Simon J. Greenhill, Damián E. Blasi & Skirgård, H. (2023). Societies of strangers do not speak less complex languages. Science Advances, 9(33), eadf7704.
 
@@ -70,7 +70,7 @@ BOOK OF ABSTRACTS (p. 133). [slides](https://www.researchgate.net/profile/Natali
 
 # Publications by others (selected)
 
-For more publications from scholars outside of the Grambank consortium and/or DLCe, please see [Google Scholar for publications that cite the Grambank release paper](https://scholar.google.com/scholar?cites=7964520685987526205&as_sdt=2005&sciodt=0,5&hl=sv). Here are a few selected publications.
+For more publications from scholars outside of the Grambank consortium and/or DLCe, please see [Google Scholar for publications that cite the Grambank release paper](https://scholar.google.com/scholar?cites=7964520685987526205&as_sdt=2005&sciodt=0,5&hl=sv). Here are a few selected publications which involve Grambank data.
 
 *  Levshina, N. (2024, May). Using Universal Dependencies for testing hypotheses about communicative efficiency. In Proceedings of the Joint Workshop on Multiword Expressions and Universal Dependencies (MWE-UD)@ LREC-COLING 2024 (pp. 2-3). [slides](https://multiword.org/mweud2024/slides/levshina-2024-using-slides.pdf)
 
