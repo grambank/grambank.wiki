@@ -69,8 +69,11 @@ Sinnemäki, K., Di Garbo, F., & Skirgård, H. (2023) Exploring the likelihood of
 
 * Skirgård, H. (2021) Reconstructing Oceanic grammar/Rekonstruktion av Oceanisk grammatik. Talk at weekly seminar of the Centre for Languages and Literature at Lund University, online.
 
+### Deep Eurasia history
 
-Hübler, N. Computer-assisted approach to investigating history of the Transeurasian languages and their neighbours based on structural features. In BOOK OF ABSTRACTS (p. 133). https://www.researchgate.net/profile/Nataliia-Huebler/publication/343529337_Computer-assisted_approach_to_investigating_history_of_the_Transeurasian_languages_and_their_neighbours_based_on_structural_features/links/5f2e9c1a458515b7290d5fe7/Computer-assisted-approach-to-investigating-history-of-the-Transeurasian-languages-and-their-neighbours-based-on-structural-features.pdf
+* Hübler, N. (2019) Computer-assisted approach to investigating history of the Transeurasian languages and their neighbours based on structural features. Societas Linguistica Europaea. University of Leipzig, Leipzig 
+BOOK OF ABSTRACTS (p. 133). [abstract](https://www.researchgate.net/profile/Nataliia-Huebler/publication/343529337_Computer-assisted_approach_to_investigating_history_of_the_Transeurasian_languages_and_their_neighbours_based_on_structural_features/links/5f2e9c1a458515b7290d5fe7/Computer-assisted-approach-to-investigating-history-of-the-Transeurasian-languages-and-their-neighbours-based-on-structural-features.pdf)
+
 
 # Publications by others (selected)
 
