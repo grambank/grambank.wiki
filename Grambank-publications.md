@@ -10,7 +10,7 @@ For instructions on Citing Grambank, please see [this wiki-article](https://gith
 
 * Shcherbakova, O., Michaelis, S. M., Haynie, H. J., Passmore, S., Gast, V., Gray, R. D., Simon J. Greenhill, Damián E. Blasi & Skirgård, H. (2023). Societies of strangers do not speak less complex languages. Science Advances, 9(33), eadf7704.
 
-* Lesage, J., Haynie, H. J., Skirgård, H., Weber, T., & Witzlack-Makarevich, A. (2022). Overlooked data in typological databases: What grambank teaches us about gaps in grammars. In 13th Conference on Language Resources and Evaluation (LREC 2022) (pp. 2884-2890). European Language Resources Association (ELRA). [PDF]{https://pure.mpg.de/rest/items/item_3493749/component/file_3493754/content}
+* Lesage, J., Haynie, H. J., Skirgård, H., Weber, T., & Witzlack-Makarevich, A. (2022). Overlooked data in typological databases: What grambank teaches us about gaps in grammars. In 13th Conference on Language Resources and Evaluation (LREC 2022) (pp. 2884-2890). European Language Resources Association (ELRA). [PDF](https://pure.mpg.de/rest/items/item_3493749/component/file_3493754/content)
 
 * Shcherbakova, O., Gast, V., Blasi, D. E., Skirgård, H., Gray, R. D., & Greenhill, S. J. (2023). A quantitative global test of the complexity trade-off hypothesis: the case of nominal and verbal grammatical marking. Linguistics Vanguard, 9(s1), 155-167.
 
