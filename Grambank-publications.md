@@ -1,4 +1,4 @@
-# Publications by members of Grambank consortium and/or Department of Linguistic and Cultural Evolution at the Max Planck Institute of Evo
+# Publications by members of Grambank consortium and/or Department of Linguistic and Cultural Evolution at the Max Planck Institute of Evolutionary Anthropology
 
 ## Articles
 
