@@ -22,7 +22,7 @@ Go to the tab "Languages and dialects" in the top menu. Click on the language fa
 The web browser interface for Grambank is just providing basic access to the dataset. For further visualizations and analysis, we suggest you [download](https://grambank.clld.org/download) the dataset and access it through python/R/spreadsheet programs etc. For advice on using R with Grambank, go [here](https://github.com/grambank/grambank/wiki/Fetching-and-analysing-Grambank-data-with-R).
 
 <h2> General info </h2>
-## Versions and citing
+<h3>  Versions and citing </h3> 
 The dataset is released in versions, with additions and revisions each time. If you use the dataset, please note clearly what version is used. Please see our instructions [here](https://github.com/grambank/grambank/wiki/Citing-grambank) for citing Grambank.
 
 <h2>  Suggesting changes/additions </h2>
