@@ -1,10 +1,10 @@
-We are doing a lot of analysis with the Grambank data. 
-
-To streamline the workflow and prevent mishaps, the DLCE programmers, Russell Gray and Simon Greenhill have decided on the following recommendations for DLCE-colleagues for getting data and analysing it.
+Within our team we are doing a lot of analysis with the Grambank data, and there are also many outside of our team working with Grambank data. To streamline the workflow and prevent mishaps, the DLCE programmers, Russell Gray and Simon Greenhill have decided on the following recommendations for DLCE-colleagues for getting data and analysing it.
 
 Please remember to cite Grambank, guidelines [here](https://github.com/grambank/grambank/wiki/Citing-grambank).
 
 For more practical guides for using Grambank data, go [here](https://github.com/grambank/grambank/wiki#2-practical-information-for-users-and-collaborators).
+
+For more general information on CLDF, [go here](https://github.com/dlce-eva/dlce-eva/blob/main/doc/cldf_for_dummies.md).
 
 ## Assumptions
 
@@ -13,17 +13,19 @@ For more practical guides for using Grambank data, go [here](https://github.com/
 * we want to make reproducible science. you want to make sure that future people can re-create all the steps of your work from fetching data, doing analysis, making summaries, plots etc. This means that all necessary input data (including what version) should be possible to easily get for another researcher either straight from the codebase (scripts to fetch data, git submodules etc) or by careful documentation and/or is just published straight in the codebase (for example through a zipped SQLlite file, see below). Other users should be able to run all the code on the specified data easily and without errors and disruptions. Ideally, Grambank projects should qualify for [the OSF-badges "Open Data" and "Open Analytical Code"](https://osf.io/tvyxz/wiki/1.%20View%20the%20Badges/).
 
 ## Fetching published data from Zenodo
-CLDF-data is published continuously as versions on GitHub ([see here how to view releases on GitHub](https://docs.github.com/en/repositories/releasing-projects-on-github/viewing-your-repositorys-releases-and-tags)) and Zenodo ([see here for DOI versioning on Zenodo](https://blog.zenodo.org/2017/05/30/doi-versioning-launched/)). Each version has a unique URL and ID.
+CLDF-data is published continuously on GitHub with separate releases per version ([see here how to view releases on GitHub](https://docs.github.com/en/repositories/releasing-projects-on-github/viewing-your-repositorys-releases-and-tags)) and Zenodo ([see here for DOI versioning on Zenodo](https://blog.zenodo.org/2017/05/30/doi-versioning-launched/)). Each version has a unique URL and ID.
 
-If you grab the data via GitHub, make sure to grab a specific version and not just the latest version. For example, [https://github.com/grambank/grambank/tree/master/cldf](https://github.com/grambank/grambank/tree/master/cldf) will update to the most recent state of the remote head of the main branch whereas [https://github.com/grambank/grambank/archive/refs/tags/v1.0.3.zip](https://github.com/grambank/grambank/archive/refs/tags/v1.0.3.zip) points specifically to zipped file of the contents of version 1.0.3. Generally, we recommend fetching published data from Zenodo rather than GitHub.
+If you grab the data via GitHub, make sure to grab a specific version and not just the latest version. For example, [https://github.com/grambank/grambank/tree/master/cldf](https://github.com/grambank/grambank/tree/master/cldf) will update to the most recent state of the remote head of the main branch whereas [https://github.com/grambank/grambank/archive/refs/tags/v1.0.3.zip](https://github.com/grambank/grambank/archive/refs/tags/v1.0.3.zip) points specifically to zipped file of the contents of version 1.0.3. 
 
 The Grambank-project has several GitHub reposes, for an overview go [here](https://github.com/grambank/grambank/wiki/Git-repos-structure). There is a separate one for the clld-app (website), pygrambank, release paper analysis code, etc.
+
+Generally, we recommend fetching published data from Zenodo rather than GitHub as it has DOIs per versions and long-term storage funding.
 
 Each Zenodo dataset has a unique record ID and an associated download link. The link can be obtained by right clicking the button "download" on the web page of any given Zenodo-dataset. Below we use the link to Grambank v1.0.3 `https://zenodo.org/records/7844558/files/grambank/grambank-v1.0.3.zip`. Each release of Grambank has a separate Zenodo entry with a different version number and DOI.
 
 Please note that in recent Zenodo releases, the URL changed partially from "record" to "records". Any older links with only "record" will give a 404.
 
-### curl (Command Line)
+### Fetching data: curl (Command Line)
 
 * Fetch the grambank CLDF data from zenodo e.g. running
    ```shell
@@ -31,7 +33,7 @@ Please note that in recent Zenodo releases, the URL changed partially from "reco
    unzip grambank-v1.0.3.zip
    ```
 
-### python package cldfzenodo
+### Fetching data: python package cldfzenodo
 
 Install `cldfzenodo` via
 ```shell
@@ -56,23 +58,25 @@ gb-v1.0.3/
 0 directories, 8 files
 ```
 
-### R-package rcldf
+###  Fetching data: R-package rcldf
 
-The [R-package rcldf](https://github.com/SimonGreenhill/rcldf) is being developed by Simon Greenhill and reads in cldf data correctly as one R-object which contains the tables etc.
+The [R-package rcldf](https://github.com/SimonGreenhill/rcldf) is being developed by Simon Greenhill and reads in cldf data correctly as one R-object which contains the tables etc. You can either use a file path to the json of a downloaded CLDF-dataset or use the url of a download link from Zenodo (right click download and copy link URL). Below is an example of the latter with Grambank v1.0.
 
-`GB <- rcldf::cldf(mdpath = "https://zenodo.org/records/7740140/files/grambank/grambank-v1.0.zip")`
+```
+GB <- rcldf::cldf(mdpath = "https://zenodo.org/records/7740140/files/grambank/grambank-v1.0.zip")
+```
 
-### R (other)
+###  Fetching data: R (other)
 
-You can also read in Zenodo data without rcldf, [example here](https://github.com/HedvigS/personal-cookbook/blob/main/R/download_from_zenodo.R))
+You can also read in Zenodo data without rcldf, [example here](https://github.com/HedvigS/personal-cookbook/blob/main/R/download_from_zenodo.R)). Beta-version of function `SH.misc::get_zenodo_dir()` [here](https://github.com/HedvigS/SH.misc/blob/main/R/get_zenodo_dir.R).
 
-### Graphical User Interface
+### Fetching data: Zenodo Graphical User Interface
 You can also click the button "download" on the relevant Zenodo dataset web page.
 
 ![Screenshot 2023-11-13 at 14 17 55](https://github.com/grambank/grambank/assets/5327845/5abc8360-8e41-464d-bf0b-1c0f94df29de)
 
 
-### Next steps
+## Next steps
 
 
 * Document clearly what version you are using - for example in a Makefile, README or other document easily available to a reader/user
@@ -94,24 +98,16 @@ You can also click the button "download" on the relevant Zenodo dataset web page
 
 There are several reasons for using an SQL interface to the data, one of them is the relationship between the files in a CLDF-dataset and the CLDF-ontology, i.e. is the "LanguageTable" found in the file called "languages.csv"? By making a SQLite file, you can point to files reliably using the ontology-terms and not rely on stable file names. Accessing the data via SQLite will also help unifying the interface for functions in a Grambank R package - see below. Since manipulating (e.g. joining or filtering) data using SQL is very efficient, this will also make it possible to run analyses without the need write/read intermediate data representations to/from files.
 
-## Doing common actions
+## Common Grambank analysis actions
 
 In different projects, we often have to do the same tasks. For example:
 
-* reducing dialects
+* reducing dialects to one/combine dialects
 * binarise mutlistate features correctly
 * prune EDGE-tree or other phylogenies appropriately
 * render theoretical metrics (fusion, informativity etc)
 
-So far we have used ad-hoc solutions, mainly by either copy-pasting scripts from [grambank-analysed](https://github.com/grambank/grambank-analysed) or using grambank-analysed as [a git submodule inside other projects](https://github.blog/2016-02-01-working-with-submodules/). We want to streamline this by creating an R-package instead. Simon Greenhill is coordinating this.
-
-Next time you need to do a common task with Grambank data, file an issue at [rgrambank](https://github.com/grambank/rgrambank) to create a function in the package. The functions need to be things we are doing repeatedly in different projects.
-
-In the meantime, here are some useful links:
-
-**Grambank data v.10**
-* [Zenodo-release](https://doi.org/10.5281/zenodo.7740140)
-* [GitHub release](https://github.com/grambank/grambank/tree/v1.0)
+So far we have used ad-hoc solutions, mainly by either copy-pasting scripts from [grambank-analysed](https://github.com/grambank/grambank-analysed) or using grambank-analysed as [a git submodule inside other projects](https://github.blog/2016-02-01-working-with-submodules/). Hedvig Skirgård has developed more generalised R-functions [here](https://github.com/HedvigS/R_grambank_cookbook?tab=readme-ov-file#functions).
 
 **[Basic scripting access](https://github.com/grambank/grambank/blob/master/recipes/README.md)**
 
