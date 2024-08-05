@@ -6,11 +6,12 @@ For more practical guides for using Grambank data, go [here](https://github.com/
 
 For more general information on CLDF, [go here](https://github.com/dlce-eva/dlce-eva/blob/main/doc/cldf_for_dummies.md).
 
-## Assumptions
+## Project-internal assumptions
 
 * you work on analysis project-wise in dedicated private GitHub reposes, preferably under [Glottobank](https://github.com/glottobank). Later, this repos is made public upon publication of the relevant paper and contains the relevant analysis scripts for your science
 * preferably: make the main branch "[protected](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)" to avoid major disruptions
-* we want to make reproducible science. you want to make sure that future people can re-create all the steps of your work from fetching data, doing analysis, making summaries, plots etc. This means that all necessary input data (including what version) should be possible to easily get for another researcher either straight from the codebase (scripts to fetch data, git submodules etc) or by careful documentation and/or is just published straight in the codebase (for example through a zipped SQLlite file, see below). Other users should be able to run all the code on the specified data easily and without errors and disruptions. Ideally, Grambank projects should qualify for [the OSF-badges "Open Data" and "Open Analytical Code"](https://osf.io/tvyxz/wiki/1.%20View%20the%20Badges/).
+* don't commit too many changes and files in one commit, it makes it harder to tease out what happened and reverse if necessary
+* we want to make reproducible science. you want to make sure that future people can re-create all the steps of your work from fetching data, doing analysis, making summaries, plots etc. This means that *all* necessary input data (including what version) should be possible to easily get for another researcher either straight from the codebase (scripts to fetch data, git submodules etc) or by careful documentation and/or is just published straight in the codebase (for example through a zipped SQLlite file, see below). Other users should be able to run all the code on the specified data easily and without errors and disruptions. Ideally, Grambank projects should qualify for [the OSF-badges "Open Data" and "Open Analytical Code"](https://osf.io/tvyxz/wiki/1.%20View%20the%20Badges/).
 
 ## Fetching published data from Zenodo
 CLDF-data is published continuously on GitHub with separate releases per version ([see here how to view releases on GitHub](https://docs.github.com/en/repositories/releasing-projects-on-github/viewing-your-repositorys-releases-and-tags)) and Zenodo ([see here for DOI versioning on Zenodo](https://blog.zenodo.org/2017/05/30/doi-versioning-launched/)). Each version has a unique URL and ID.
