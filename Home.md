@@ -53,7 +53,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
 3.6 [Resolving disagreements in coding](https://github.com/grambank/grambank/wiki/Coding-conflict-resolution)
 
-3.7 [binarised features](https://github.com/grambank/grambank/wiki/Binarised-features)
+3.7 [Binarised features](https://github.com/grambank/grambank/wiki/Binarised-features)
 
 3.8 [Automatic quality checks](https://github.com/grambank/grambank/wiki/Automatic-quality-checks)
 
