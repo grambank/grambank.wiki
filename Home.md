@@ -51,6 +51,12 @@ You can search the individual articles alphabetically using the sidebar and by u
 
 3.5 [Language internal variation and different strategies for one function](https://github.com/grambank/grambank/wiki/Language-internal-variation-and-different-strategies-for-one-function)  
 
+3.6 [Resolving disagreements in coding](https://github.com/grambank/grambank/wiki/Coding-conflict-resolution)
+
+3.7 [binarised features](https://github.com/grambank/grambank/wiki/Binarised-features)
+
+3.8 [Automatic quality checks](https://github.com/grambank/grambank/wiki/Automatic-quality-checks)
+
 ### 4. Notes on terminology and comparative concepts
 
 4.1 [Terminology and concepts](https://github.com/grambank/grambank/wiki/Terminology-and-concepts)
