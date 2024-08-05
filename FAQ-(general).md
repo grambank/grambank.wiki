@@ -34,3 +34,15 @@ Grambank is a project at the Department of Linguistic and Cultural Evolution at 
 The features in WALS and Grambank share similarities, but cannot be translated one-to-one. For example, Grambank contains several binary features asking for strategies for polar interrogation whereas WALS chapter 116 asks what the dominant strategy is.
 
 There are many more similarities and differences between WALS and Grambank, but they can be considered "sister-databases" both in origin and spirit. Read the [WALS chapters](https://wals.info/chapter) and [Grambank feature descriptions](https://github.com/grambank/grambank/wiki/List-of-all-features) to learn more about conceptual differences.
+
+# I want to do analysis with Grambank data, are there python or R-packages I should be aware of?
+
+Yes! Please go [here](https://github.com/grambank/grambank/wiki/Fetching-and-analysing-Grambank-data-with-R).
+
+# How do I cite Grambank?
+
+Like [this](https://github.com/grambank/grambank/wiki/Citing-grambank).
+
+# How does Grambank as a project work?
+
+Like this: [basics of Grambank coding](https://github.com/grambank/grambank/wiki/Basics-of-coding-Grambank), [conflict resolution](https://github.com/grambank/grambank/wiki/Coding-conflict-resolution), [advice for typological database construction](https://github.com/grambank/grambank/wiki/Advice-for-typological-database-construction) and section 2 &3 [here](https://github.com/grambank/grambank/wiki#2-practical-information-for-users-and-collaborators).
