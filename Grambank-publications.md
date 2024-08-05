@@ -14,6 +14,8 @@ For instructions on Citing Grambank, please see [this wiki-article](https://gith
 
 * Shcherbakova, O., Gast, V., Blasi, D. E., Skirgård, H., Gray, R. D., & Greenhill, S. J. (2023). A quantitative global test of the complexity trade-off hypothesis: the case of nominal and verbal grammatical marking. Linguistics Vanguard, 9(s1), 155-167.
 
+* Haynie, H. J., Blasi, D., Skirgård, H., Greenhill, S. J., Atkinson, Q. D., & Gray, R. D. (2023) Grambank’s typological advances support computational research on diverse languages. In Proceedings of SIGTYP [PDF](https://sigtyp.github.io/workshops/2023/sigtyp/papers/15_grambank_s_typological_advance.pdf)
+
 * Lesage, J., Haynie, H. J., Skirgård, H., Weber, T., & Witzlack-Makarevich, A. (2022). Overlooked data in typological databases: What grambank teaches us about gaps in grammars. In 13th Conference on Language Resources and Evaluation (LREC 2022) (pp. 2884-2890). European Language Resources Association (ELRA). [PDF](https://pure.mpg.de/rest/items/item_3493749/component/file_3493754/content)
 
 * Hübler, N., & Greenhill, S. J. (2022). Modelling admixture across language levels to evaluate deep history claims. Journal of Language Evolution, 7(2), 166-183.
