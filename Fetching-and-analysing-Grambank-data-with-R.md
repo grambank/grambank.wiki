@@ -21,9 +21,9 @@ The Grambank-project has several GitHub reposes, for an overview go [here](https
 
 Generally, we recommend fetching published data from Zenodo rather than GitHub as it has DOIs per versions and long-term storage funding.
 
-Each Zenodo dataset has a unique record ID and an associated download link. The link can be obtained by right clicking the button "download" on the web page of any given Zenodo-dataset. Below we use the link to Grambank v1.0.3 `https://zenodo.org/records/7844558/files/grambank/grambank-v1.0.3.zip`. Each release of Grambank has a separate Zenodo entry with a different version number and DOI.
+Each Zenodo dataset has a unique record ID and an associated download link. The link can be obtained by right clicking the button "download" on the web page of any given Zenodo-dataset (see screenshot [here](https://github.com/grambank/grambank/wiki/Fetching-and-analysing-Grambank-data-with-R#fetching-data-zenodo-graphical-user-interface)). Below we use the link to Grambank v1.0.3 `https://zenodo.org/records/7844558/files/grambank/grambank-v1.0.3.zip`.Each release of Grambank has a separate Zenodo entry with a different version number and DOI.
 
-Please note that in recent Zenodo releases, the URL changed partially from "record" to "records". Any older links with only "record" will give a 404.
+Please note that in recent Zenodo releases, the part of the URL changed from `record` to `records`. Any older links with only "record" will give a `404 (not found)`.
 
 ### Fetching data: curl (Command Line)
 
