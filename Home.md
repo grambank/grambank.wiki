@@ -29,15 +29,17 @@ You can search the individual articles alphabetically using the sidebar and by u
 
 2.1 [How to cite Grambank](https://github.com/grambank/grambank/wiki/Citing-grambank)
 
-2.2 [Fetching data and analysing with R](https://github.com/grambank/grambank/wiki/Fetching-and-analysing-Grambank-data-with-R)
+2.2 [Grambank publications](https://github.com/grambank/grambank/wiki/Grambank-publications)
 
-2.3 [Git repos structure](https://github.com/grambank/grambank/wiki/Git-repos-structure)
+2.3 [Fetching data and analysing with R](https://github.com/grambank/grambank/wiki/Fetching-and-analysing-Grambank-data-with-R)
 
-2.4 [Contributing: suggesting changes or additional data](https://github.com/grambank/grambank/wiki/Contribute)
+2.4 [Git repos structure](https://github.com/grambank/grambank/wiki/Git-repos-structure)
 
-2.5 [Advice for constructing cross-linguistic databases](https://github.com/grambank/grambank/wiki/Advice-for-typological-database-construction)
+2.5 [Contributing: suggesting changes or additional data](https://github.com/grambank/grambank/wiki/Contribute)
 
-2.6 [Contact](https://github.com/grambank/grambank/wiki/Contact)
+2.6 [Advice for constructing cross-linguistic databases](https://github.com/grambank/grambank/wiki/Advice-for-typological-database-construction)
+
+2.7 [Contact](https://github.com/grambank/grambank/wiki/Contact)
 
 ### 3. Notes on coding methodology
  
