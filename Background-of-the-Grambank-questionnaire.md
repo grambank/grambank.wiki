@@ -7,21 +7,7 @@ The Grambank project began as a joint project in 2015 between departments in two
 
 Grambank is a part of [Glottobank](https://glottobank.org/), a research consortium that involves work on complementary databases of lexical data, paradigms, numerals and sound patterns in the world's languages. 
 
-The project is led by Harald Hammarström, Simon Greenhill, Russell Gray, Hedvig Skirgård and Robert Forkel. Many scholars aided in the creation of the questionnaire and the data is collected by a large global team of enthusiastic and talented student assistants. The coders are organized into nodes: 
-
-| Node | City | Institution | Leaders | Members| 
-| ---- |  ---- |----------- |  ----------- |  ----------- |  
-|Nijmegen (inactive)| Nijmegen, NL|MPI-Nijmegen|Harald Hammarström |Hedvig Skirgård, Hilário de Sousa, Hugo de Vos, Jakob Lesage, Jesse Peacock and Suzanne van der Meer|
-|Worldwide (inactive)|_N/A_||Harald Hammarström| Robert Borges, Luise Dorenbusch and Tessa Yuditha| 
-|SOAS/ELDP  |London, UK & Berlin, Germany| SOAS & ELDP | Jay Latarche and Jeremy Collins |Karolin Abbas, Giulia Barbos, Ella Dorn, Hannah Gibson, Jemima Goodall, Samuel Griggs, Andrew Harvey, Rebekah Hayes, Biu Huntington-Rainey, Aarifah Khoodoruth, Jay Latarche, Tânia Martins, Celia Mata German, India Pearey, Amna Raja, Sydney Rey, Julia Rizaew, Frederick Schmidt and Maisie Yong| 
-|ANU (inactive)|Canberra, Australia|ARC CoEDL & ANU|Hedvig Skirgård|Yustinus Ghanggo Ate, Eri Kashima, Saliha Muradoglu, Naomi Peck, Daniel Prestipino, Rhiannon Schembri, Henry Wu and Stephanie Yam|
-|Uppsala (inactive)|Uppsala, Sweden|Dept of Linguistics & Philology, Uppsala Univeristy|Harald Hammarström|Giada Falcone, Katerina Koti, Richard Kowali and Nora Lindvall|
-|Kiel|Kiel, Germany| Institute for Scandinavian Studies, Frisian and General Linguistics Department of General Linguistics Christian-Albrechts-Universität zu Kiel| Alena Witzlack-Makarevich & Tobias Weber|Nancy Bakker, Anina Bolls, Hans-Philipp Göbel, Leonard Heer, Nataliia Hübler, Jessica Ivani, Marilen Johns, Erika Just, Carolina Kipf, Janina Klingenberg, Nikita König, Mandy Lorenzen, Johanna Nickel, Cheryl Akinyi Oluoch, Jana Peter, Stephanie Petit, Sören Pieper, Linda Raabe, Eloisa Ruppert, Jill Sammet, Judith Voss, Jana Winkler and Tim Witte|
-|Leipzig|Leipzig, Germany|DLCE, MPI-EVA|Hedvig Skirgård|Daniel Auer, Sinoël Dohlen, Victoria Gruner, Roberto Herrera, Michael Müller, Janis Reimringer, Kim Salmon, John Elliott and Jingting Ye|
-|International|_N/A_|DLCE, MPI-EVA|Tobias Weber & Hedvig Skirgård|Hoju Cha, Marvin Martiny, Grace Ephraums and Manuel Rüdisühli|
-|Colorado|Colorado, Boulder|Department of Linguistics, University of Colorado Boulder|Hannah Haynie| Elizabeth Goodrich|
-
-For a full list of coders, please go [here](https://grambank.clld.org/contributors).
+The project is led by Russell Gray. Many scholars aided in the creation of the questionnaire and the data is collected by a large global team of enthusiastic and talented student assistants. For a full list of coders, please go [here](https://grambank.clld.org/contributors).
 
 ## Acknowledgements of contributions from scholars
 
@@ -30,7 +16,6 @@ We would like to thank the many language experts, linguists and speakers, who ha
 Niina Aasmäe, Alfredo Acosta Blanco, Yvonne Agbetsoamedo, Cynthia Allen, Sunkulp Ananthanarayan, Victoria Apel, I Wayan Arka, Amadu Sajoh Bah, Danielle Barth, Rasmus Bernander, Rogier Blokland, Jeremy Bradley, Mitchell Browen, Yihan Chen, Jiaoyi Chen, Bernand Comrie, Denis Creissels, Mervi de Heer, Rebecca  Defina, Cephas Delalorm, Anne Marie Diagne, Rebecca Dixon, Christian Döhler, Mark Donohue, Marie-France Duhamel, Ebikudo Ebitare, Niklas Edenmyr, Nicholas J. Enfield, Nicholas Evans, Gisbert Fanselow, Anne-Marie Fehn, Simeon Floyd, Ulla-Maija Forsberg, Alexandre François, Paul  Geraghty, Nikolett F. Gulyás, Roy Stephen Hagman, Hyun-Jong Hahm, Arja Hamari, Abbie Hantgan, Andrew Harvey, Torgny Hedström, Heinike Heinsoo, Caroline Hendy, Sulev Iva, Peggy Jacob, Ivan Kapitonov, Olle Kejonen, Maria Khachaturyan, Myjolynne Kim, Jinyoung Kim, Jacqueline van Kleef, Sjaak van Kleef, Gerson Klumpp, Elizaveta Kushnir, Olga Kuznetsova, Rosés Labrada, Kate Lynn Lindsey, Florian Lionnet, Constance Kutsch Lojenga, Carlos M. López Lacayo, Adela  López Vargas, Hannah Lutzenberger, Antonio Magaña Macías, Andrej L. Malchukov, Alexandra Marley, Orkhan Mehraliev, Chenxi Meng, Amina Mettouchi, Alexis Michaud, Daria Mishchenko, Mirjan Möller, Zarina Molochieva, Steve Morelli, Marten Mous, Åshild Naess, David Nash, Tatiana Nikitina, Rainer Oetzel, Ratih Oktarini, Bruno Olsson, David Osgarby, Sofia Oskolskaya, Sarah Parkinson, Becky Paterson, Andrew Pawley, Bron  Peddington-Webb, John Peterson, Netra Prasad Paudyal, James Lee Pratchett, Saskia van Putten, Tihomir Rangelov, Luis Migel Rojas Berscia, Nicholas Rolle, Paulette Roulon-Doko, Alan Rumsey, Eva Saar, Sophie Salffner, Alexandr Savelyev, Jonathan Schlossberg, Stefan Schnell, Dineke Schokkin, Guillaume Segerer, Frank Seidel, Gunter Senft, Jeff Sigel, Jane Simpson, Yannick Staschull, Lana Grelyn Takau, Angela Terrill, Jachueline Thomas, Bill Thurston, Yvonne Treis, Laura Trokhymenko, Martine Vanhove, Hein van der Voort, Valentin Vydrin, Alexandra Vydrina, Mary  Walworth, Joshua  Wilbur, Vera Wilhelmsen, Solace Yankson and Raoul Zamponi.
 
 We would also like to extend our gratitude to the speakers and signers who have given of their time and energy to collaborate with linguists to make the descriptive works we rely on possible.
-
 
 We would also like to thank J. A. Brindle and Martine Vanhove for aiding with the translation of the feature questions into French during the NTS phase of the project.
 
@@ -44,11 +29,11 @@ Grambank aims to provide a large amount of typological data on languages, as rec
 
 ## The design of Grambank
 
-Features are designed in terms of language independent and cross-linguistically comparable concepts (cf. Haspelmath 2010). The features conform to basic database design principles to the extent that this is reconcilable with the aims of coverage, codability and reusability of legacy data.
+Features are designed in terms of language-independent and cross-linguistically comparable concepts (cf. Haspelmath 2010). The features conform to basic database design principles to the extent that this is reconcilable with the aims of coverage, codability and reusability of legacy data.
 
 ## Data sources for Grambank
 
-The primary sources for Grambank data are grammatical descriptions. At least 4,702 languages have at least a grammar sketch ([Hammarström et al. 2020](https://glottolog.org/langdoc/status)). We also reach out to language experts that are willing to volunteer their time and energy to the project. We are well aware that there can be different analyses of the same phenomenon in a single language. We attempt to access as many available sources of information as possible in order to record the most suitable answer to each of the questions given our current state of knowledge. Different languages are subject to different levels and quality of analysis, which may in some cases affect the quality of our data. We are aware of this and strive to minimize this effect as much as possible.
+The primary sources for Grambank data are grammatical descriptions. At least 4,000 languages have at least a grammar sketch ([Hammarström et al. 2020](https://glottolog.org/langdoc/status)). We also reach out to language experts who are willing to volunteer their time and energy to the project. We are well aware that there can be different analyses of the same phenomenon in a single language. We attempt to access as many available sources of information as possible in order to record the most suitable answer to each of the questions given our current state of knowledge. Different languages are subject to different levels and quality of analysis, which may in some cases affect the quality of our data. We are aware of this and strive to minimize this effect as much as possible.
 
 ## Questionnaire history
 The Grambank questionnaire consists of a set of 195 features covering a large range of grammatical topics. The features of Grambank are to an extent adapted from previous surveys, which are treated in some more detail below.
@@ -56,9 +41,7 @@ The Grambank questionnaire consists of a set of 195 features covering a large ra
 * The Nijmegen Typological Survey (cf. Skirgård et al. 2014), which in turn was based on 
 * the Sahul questionnaire (Reesink et al. 2009) and
 * the Pioneers questionnaires (Dunn et al. 2005, 2008).
-* The World Atlas of Language structures (Dryer & Haspelmath 2013).
-
-
+* The World Atlas of Language Structures (Dryer & Haspelmath 2013).
 
 **Sources: Pioneers, Sahul and NTS**
 
@@ -114,7 +97,7 @@ Grambank consists of
 * 118 features from the Sahul questionnaire 
 * 42 features from the Nijmegen Typological Survey that are not in the Sahul questionnaire
 * 4 features from the Pioneers questionnaire that do not occur in the Sahul questionnaire, viz. the numeral system questions
-* 34 new features that do not occur in any of the source questionnaires. These features include questions on interrogative pronouns and on evidentiality as well as elaboration on the negation and verbal derivation questions
+* 34 new features that do not occur in any of the source questionnaires - some of which are modelled on WALS-parameters. These features include questions on interrogative pronouns and on evidentiality as well as elaboration on the negation and verbal derivation questions
 
 We have strived to keep the meaning of the legacy features unchanged in Grambank. Some features have seen a change in interpretation to facilitate coding of phenomena that were not relevant in the languages of the Sahul and Pioneers questionnaires.
 
