@@ -1,6 +1,6 @@
 # What is Grambank?
 
-Grambank is a global database of structural features of languages. Currently it contains over 2,000 languages and 201 features (195 features if multi-state features are not [binarised](https://github.com/grambank/grambank/wiki/Binarised-features)). 
+Grambank is a global database of structural features of languages. Currently it contains over 2,000 languages and 201 features (195 features if multi-state features are not [binarised](https://github.com/grambank/grambank/wiki/Binarised-features)). It is led by Russell Gray and is a part of the Glottobank-consortium.
 
 # What is the aim of Grambank?
 
