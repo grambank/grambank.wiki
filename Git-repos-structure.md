@@ -9,13 +9,13 @@ All repositories on GitHub are associated with organisations. The name of a repo
 
 ### Code associated with specific published papers
 * [OlenaShcherbakova/Sociodemographic_factors_complexity](https://github.com/OlenaShcherbakova/Sociodemographic_factors_complexity) - Shcherbakova et al (2023). Societies of strangers do not speak less complex languages. Science Advances, 9(33), eadf7704.
-* [grambank/grambank-analysed](https://github.com/grambank/grambank-analysed) - Skirgård et al (2023). Grambank reveals the importance of genealogical constraints on linguistic diversity and highlights the impact of language loss. Science Advances, 9(16), eadg6175.
+* [grambank/grambank-analysed](https://github.com/grambank/grambank-analysed) - Skirgård et al (2023). Grambank reveals the importance of genealogical constraints on linguistic diversity and highlights the impact of language loss. Science Advances, 9(16), eadg6175. [Zenodo record of code](https://zenodo.org/records/7740822)
 * [HedvigS/Oceanic_computational_ASR](https://github.com/HedvigS/Oceanic_computational_ASR) - Skirgård (in press) Disentangling Ancestral State Reconstruction in historical linguistics: Comparing classic approaches and new methods using Oceanic grammar. Diachronica.
 * [NataliiaHue/stability](https://github.com/NataliiaHue/stability) - Hübler, N. (2022). Phylogenetic signal and rate of evolutionary change in language structures. Royal Society Open Science, 9(3), 211252.
 * [grambank/gramgaps](https://github.com/grambank/gramgaps) - Lesage et al (2022). Overlooked data in typological databases: What grambank teaches us about gaps in grammars. In 13th Conference on Language Resources and Evaluation (LREC 2022) (pp. 2884-2890). European Language Resources Association (ELRA). (NOT PUBLIC)
 
 ### R and python software development
-* [HedvigS/R_grambank_cookbook](https://github.com/HedvigS/R_grambank_cookbook) - R functions for common Grambank analysis actions
+* [HedvigS/rgrambank](https://github.com/HedvigS/rgrambank) - R functions for common Grambank analysis actions
 * [grambank/pygrambank](https://github.com/grambank/pygrambank) - python module for grambank quality sanity checks of submitted coding sheets and other tasks
 * [SimonGreenhill/rcldf](https://github.com/SimonGreenhill/rcldf) - R package for cldf-dataset handling
 * [cldf/cldfbench](https://github.com/cldf/cldfbench) - python module for creating cldf-dataets
