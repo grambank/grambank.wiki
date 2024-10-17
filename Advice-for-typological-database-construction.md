@@ -26,10 +26,10 @@ Graphic by Michell O'Reilly to illustrate Grambank data collection workflow.
 * For each datapoint, specify the source used (including page). 
 * Keep track of who did what by assigning everyone a unique abbreviation and use this in the data dabble in a separate column to indicate who did what. For example:
 
-Feature_ID|	Value|	Source|	Comment	|Contributed_Datapoints|
---|--|--|--|--|
-GB025	|3	|McElvenny (2006: 10-12)|		|AR
-GB027	|1|	McElvenny (2006: 34)|	There is no evidence for a conjunction construction, the comitative is used to express the co-ordination of two noun phrases.	|AR
+Feature_ID|Glottocode	|Value|	Source|	Comment	|Contributed_Datapoints|
+--|--|--|--|--|--|
+GB025	|biwa1243|3	|McElvenny (2006: 10-12)|		|AR
+GB027	|biwa1243|1|	McElvenny (2006: 34)|	There is no evidence for a conjunction construction, the comitative is used to express the co-ordination of two noun phrases.	|AR
 
 * Have a bibTeX-file with all references cited. You can use [hh.bib](https://github.com/glottolog/glottolog/blob/master/references/bibtex/hh.bib) (a part of Glottolog) as a base and then add an bibTeX-file for sources not found in hh.bib.
 * Match sources in the coding sheet to references in the bibliography via culture/language identifiers, author name and year. This can help avoiding unfortunate mishaps such as someone assigning a file the wrong glottocode because then the linking to references will break. For more info on how this is done in Grambank, go [here](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank).
