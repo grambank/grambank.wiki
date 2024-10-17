@@ -38,7 +38,7 @@ For example:
 Jeremy Collins (p.c. 2017)
 ```
 ## Fieldwork notes (own or others)
-If the only source for something is your own or someone else's unpublished fieldwork notes/corpora, write `NAME unpublished field notes (YEAR)´, e.g. `Eri Kashima unpublished field notes (2019)`.
+If the only source for something is your own or someone else's unpublished fieldwork notes/corpora, write `NAME unpublished field notes (YEAR)`, e.g. `Eri Kashima unpublished field notes (2019)`.
 
 
 ## More than one author
@@ -64,24 +64,23 @@ Lichtenberk 1979:in passim
 ```
 
 ## More than one document by the same author(s) from the same year?
-Sometimes an author or a set of authors publish on the same language more than once in the same year. In that case, add an underscore after the author name(s) and enter one word from the title of the specific resource you are referencing. For example, Shaver published two papers in 1982 on the same language.
+Sometimes an author or a set of authors publish on the same language more than once in the same year. In that case, add an underscore after the author name(s) and enter one unique word from the title of the specific resource you are referencing. For example, Shaver published two papers in 1982 on the same language.
 
 * Shaver Swanson, Harold. 1982. Relaciones entre proposiciones en nomatsiguenga. Mary Ruth Wise (ed.), *Conjunciones y otros nexos en tres idiomas amazónicos*: 129-182. Yarinacocha: ILV-SLP-19.
 * Shaver Swanson, Harold. 1982. Funciones de la partícula cara en nomatsiguenga. *Serie Lingüística Peruana* 19. 183-197.
 
-In order to separate these when referencing, use "Shaver_relaciones 1982" and "Shaver_funciones 1982".
+In order to separate these two when referencing, we use `Shaver_relaciones 1982` and `Shaver_funciones 1982`
 
 ## More than one reference per datapoint
-If you use multiple sources for one datapoint, separate them with a semicolon *;*. For example:
+If you use multiple sources for one datapoint, separate them with a semicolon `;`. For example:
 
 ```
 Lichtenberk 1979:in passim; Shaver_relaciones 1982:25; Hovdhaugen and Mosel 1992:34; Jeremy Collins (p.c. 2017)
 ```
 
 ## Citing someone who is citing someone
-If you are citing someone who is in their turn getting the information from somewhere else, please cite the source you are reading and put the other information in the comment. For example, if Chan (202023) has information on the numeral system of a certain language and this comes from Mead (2020) you are to put `"Chan 2023"` as the source and `"Mead 2020 via Chan 2023"` in the comment field.
+If you are citing someone who is in their turn getting the information from somewhere else, please cite the source you are reading and put the other information in the comment. For example, if Chan (202023) has information on the numeral system of a certain language and this comes from Mead (2020) you are to put `Chan 2023` as the source and `Mead 2020 via Chan 2023` in the comment field.
 
-If you can locate the secondary source and cite that instead, that is preferable. I.e. in the example above it would be good to locate Mead (2020).
+If you can locate the secondary source and cite that instead, that is highly preferable. I.e. in the example above it would be good to locate Mead (2020).
 
-The way we deal with sources cannot deal with "via", i.e. `"Mead 2020 via Chan 2023"` in the source field.
-
+The way we deal with sources cannot deal with using the word "via", i.e. `"Mead 2020 via Chan 2023"` in the source field.
