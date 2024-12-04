@@ -1,6 +1,6 @@
 This is the Grambank wiki. It is used to store documentation of features, coding methodology, terminology and other information for coders and users.  
 
-<img align="right" src="https://github.com/user-attachments/assets/f7419f6c-1aaa-4d30-9ecb-237e0fa6dc3f" data-canonical-src="https://github.com/user-attachments/assets/f7419f6c-1aaa-4d30-9ecb-237e0fa6dc3f" width="700" height="400" />
+<img align="right" src="https://github.com/user-attachments/assets/17d8b789-58c5-4135-aec3-ecb7ec74cdc7" data-canonical-src="https://github.com/user-attachments/assets/17d8b789-58c5-4135-aec3-ecb7ec74cdc7" width="350" height="400" />
 
 The wiki contains the following types of documentation of the project:
 
