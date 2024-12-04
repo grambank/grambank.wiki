@@ -1,4 +1,6 @@
-This is the Grambank wiki. It is used to store documentation of features, coding methodology, terminology and other information for coders and users. 
+This is the Grambank wiki. It is used to store documentation of features, coding methodology, terminology and other information for coders and users.  
+
+<img align="right" src="https://github.com/user-attachments/assets/f7419f6c-1aaa-4d30-9ecb-237e0fa6dc3f" data-canonical-src="https://github.com/user-attachments/assets/f7419f6c-1aaa-4d30-9ecb-237e0fa6dc3f" width="700" height="400" />
 
 The wiki contains the following types of documentation of the project:
 
@@ -18,6 +20,7 @@ You can find the latest version of Grambank
 * [as a web application here](https://grambank.clld.org)
 * [in CLDF-format as a Zenodo-dataset here](https://zenodo.org/records/7844558)
 * [in CLDF-format on GitHub here](https://github.com/grambank/grambank)
+   * new to CLDF? See guide [here](https://github.com/dlce-eva/dlce-eva/blob/main/doc/cldf_for_dummies.md)
 
 # Grambank  wiki contents by theme
 
