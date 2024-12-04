@@ -13,7 +13,13 @@ You can find [a list of all articles for each feature here](https://github.com/g
 
 If you are not a project member but want to contribute, [please see this page](https://github.com/grambank/grambank/wiki/Contribute) and the [FAQ](https://github.com/grambank/grambank/wiki/FAQ-(general)).
 
-# Contents by theme
+## Looking for Grambank itself?
+You can find the latest version of Grambank
+* [as a web application here](https://grambank.clld.org)
+* [in CLDF-format as a Zenodo-dataset here](https://zenodo.org/records/7844558)
+* [in CLDF-format on GitHub here](https://github.com/grambank/grambank)
+
+# Grambank  wiki contents by theme
 
 You can search the individual articles alphabetically using the sidebar and by using the search bar on the right side of this page. Alternatively, the following list presents each article by theme. This list is preliminary. More articles will be added and some will be removed by the time the wiki is finished.
 
@@ -35,7 +41,7 @@ You can search the individual articles alphabetically using the sidebar and by u
 
 2.4 [Fetching data and analysing with R](https://github.com/grambank/grambank/wiki/Fetching-and-analysing-Grambank-data-with-R)
 
-2.5 [Git repos structure](https://github.com/grambank/grambank/wiki/Git-repos-structure)
+2.5 [Structure of all related Git reposes](https://github.com/grambank/grambank/wiki/Git-repos-structure)
 
 2.6 [Contributing: suggesting changes or additional data](https://github.com/grambank/grambank/wiki/Contribute)
 
