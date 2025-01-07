@@ -11,7 +11,7 @@ If you cannot decide how to code a data-point after 20 minutes of solitary think
 1. Read the [feature description](https://github.com/grambank/Grambank/wiki/List-of-all-features) thoroughly.
 2. Look through old meeting notes (see shared Google Drive folder) and [GitHub-issue threads](https://github.com/glottobank/Grambank/issues/). 
 3. If possible, do a quick search on the internet and of your university library for existing literature on the subject.
-4. Talk to your node leader and fellow coders at the scheduled node meetings. Submit a description of your problem in advance in the meeting agenda.
+4. Talk to your node leader and fellow coders at the scheduled node meetings. Submit a description of your problem in advance in the meeting agenda. All internal coders have access to the meeting calendar and agenda documents.
 5. [Bring up the issue as a GitHub-issue](https://github.com/grambank/Grambank/issues/new), tagging the relevant patron and clearly stating which feature(s) you have trouble with. Give some context, mentioning the language, the source you are using and quotes or examples from the source. Use the tag 'coding problem'. Please limit each thread to _one_ problem at a time. Do not mix different separate topics in one thread.
 6. The patron will respond and discuss the issue with you. Other coders and associated people are also welcome to partake in the discussion, but are not required to follow all twists and turns. The patron is responsible for leading the discussion, keeping it from derailing and for closing the issue and making a clear statement about what has been decided. 
 7. If the patron does not respond in reasonable time, give them a poke or send an e-mail to gbc_support@eva.mpg.de.
