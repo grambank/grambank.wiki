@@ -1,6 +1,6 @@
 ## Introduction
 
-This is a document outlining the basic workflow for data sheet submission in the Grambank project.
+This is a document outlining the basic workflow for data sheet submission in the Grambank project. These instructions are for internal coders, for external collaborators who want to contribute please see this [article](https://github.com/grambank/grambank/wiki/Contribute).
 
 Coders and node leaders submit coding sheets to Grambank via Git Pull Requests (PR). The coding sheet is then automatically checked to make sure it does not contain any formatting or referencing errors. If there are any errors, the coder receives a message in the PR thread and is asked to make the appropriate changes or supply additional information. Once these changes are made in the PR, they are approved and the sheet is incorporated into the dataset.
 
