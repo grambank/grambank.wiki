@@ -32,7 +32,7 @@ If you have any further problems, please consult [this procedure](https://github
 
 # General workflow
 
-The following is our procedure for coding new languages. Please see [this page](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for our workflow for revising existing data.
+The following is our procedure for coding new languages. Please see [this page](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for our workflow for revising existing data. These instructions are for internal coders, for external collaborators who want to contribute please see this [article](https://github.com/grambank/grambank/wiki/Contribute).
 
 1. Pick/get assigned a language in the designated to do-lists.
 2. [Download a blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv)(press the button with an arrow pointing down to a flat line in the top right quadrant of the web-page).
