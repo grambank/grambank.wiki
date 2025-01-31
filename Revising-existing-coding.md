@@ -1,3 +1,5 @@
+These instructions are for internal coders, for external collaborators who want to contribute please see this [article](https://github.com/grambank/grambank/wiki/Contribute).
+
 Sometimes, we need to revise existing data. Revisions come in two forms. Some revisions correct errors detected by coders, patrons, experts or automatic checks. Other revisions involve what we call 'up-coding', that is, adding data to incomplete sheets. These incomplete sheets could contain data that is imported from other datasets which do not cover every domain of grammar that Grambank covers, or they could be based on a previous version of the questionnaire. In this article, we explain how to correct errors and how to add coding to incomplete sheets.
 
 These two things are very important:
