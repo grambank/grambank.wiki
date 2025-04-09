@@ -13,6 +13,8 @@ To get in touch with us concerning contributing, please do one of the following:
 
 Please note that we want to refer to specific sources for our coding, so make explicit what references you are using. We prefer the issue-workflow, so please if you can use that - it is more likely to be resolved soon. The issue-workflow has a template that we advice you follow and will appear when you start a new issue.
 
+For substantial contributions, we would love to give proper credit by assigning contributors a unique coder ID and display your name on the website and archived version of the database.
+
 **If you want to file or discuss more than 10 data-points,** we strongly encourage you to first fill out your suggestions in a spreadsheet form. We have [a blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv) that you can use. Use the columns Value (for the new proposed value), Source (for the source you used) and Comment (for any comments you want to give to the datapoint). You can get at it either though the regular git workflow (clone/fork repos etc) or by following these steps in your web-browser
 
 1) **download the file** by pressing "Raw" and then, in your web browser, navigating to "File > Save as..". 
