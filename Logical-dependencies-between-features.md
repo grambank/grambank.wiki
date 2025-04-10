@@ -64,3 +64,11 @@ When writing down dependencies, it is important:
 * to specify all values of a feature that are dependent, i.e. both  XX001:1 ->XX002:1 and  XX001:0 ->XX002:0
 * to remember that 'or' is inclusive or ('and/or')
 * to remember that 'and' means that all conditions within the scope need to be met
+
+
+# Other dependencies in Grambank
+Besides strict local dependencies between existing features in Grambank, it can be necessary to consider relationships between features as mediated by a currently non-existing feature. For example, Grambank contains several features which concern gender/noun classification. They do not logically depend on each other, but if one were to consider a new feature such as "Is there gender/noun class at all?" they would all be strictly depended on this. There are also non-logical dependencies that can be relevant for some research. For more on this, please read:
+
+```
+Graff, A., Chousou-Polydouri, N., Inman, D., Skirgård, H., Lischka, M., Zakharko, T., ... & Bickel, B. (2025). Curating global datasets of structural linguistic features for independence. Scientific data, 12(1), 106. [PDF](https://www.nature.com/articles/s41597-024-04319-4.pdf)
+```
