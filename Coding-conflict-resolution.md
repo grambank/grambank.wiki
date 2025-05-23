@@ -7,7 +7,7 @@ All rows with conflicts are marked by True in the Conflict column. Please disreg
 Don't do resolution of conflicts for a language you coded, the person resolving should always be distinct from the persons coding originally.
 
 ### Columns
-This sheet has some new columns which are relevant for the workflow. Below is a list of all columns in these merged sheets and a description.
+This conflict sheet has some new columns compared to regular Grambank language coding sheets which are relevant for the workflow. Below is a list of all columns in these merged sheets and a description.
 
 * `Feature_ID`	- Feature ID as usual
 * `Value`		- Value as usual
@@ -21,7 +21,7 @@ This sheet has some new columns which are relevant for the workflow. Below is a 
 * `Warnings` - If this datapoint triggered any of our automatic quality checks, it would be indicated here. If so, take that into account when reviewing
 
 ### Example
-For fiji1243 we have coding both inherited from the old Sahul-survey (as incited by the coders being MD, GR and RSI) and more recent coding by our grambank coder RSC. For feature GB020, they disagree on the value. This is why the column `Conflict` is set to `True`. However, for GB021 they agree, which is why `Conflict` is `False`. Neither coding sheet for neither of the features have any comment, and the source happens to be the same, but the page numbers differ.
+For fiji1243 we have coding both inherited from the old Sahul-survey (as indicated by the coders being MD, GR and RSI) and more recent coding by our grambank coder RSC. For feature GB020, they disagree on the value. This is why the column `Conflict` is set to `True`. However, for GB021 they agree, which is why `Conflict` is `False`. Neither coding sheet for neither of the features have any comment, and the source happens to be the same, but the page numbers differ.
 
 Feature_ID	|Value|	Conflict|	Classification of conflict	|Select|	Sheet	|Source	|Contributed_Datapoint	|Comment|	Warnings|
 | ---- |  ---- |----------- |  ----------- |  ----------- |  ------ |  ------ |  ------ |  ------ |  ------ |  
@@ -30,13 +30,13 @@ GB020	|1|	True	|	|	|RSC_fiji1243	|Dixon 1988:32, 35-36, 114-115	|
 GB021	|0|	False	|	|	|MD-GR-RSI_fiji1243|	Dixon 1988:114	|		
 GB021	|0|	False	|	|	|RSC_fiji1243|	Dixon 1988:36	|
 
-### Steps
-1. Assign yourself to a languoid to review (see sheet "Revision (conflicts)" in the general GB to do workbook)
+### Conflict resolution steps
+1. Assign yourself to a languoid to review in to do-list
 2. Find the relevant sources listed in the merged sheet
 3. Evaluate if the sources are indeed describing the same variety, or if this is an instance where the coding sheets should be assigned to different dialect glottocodes
 4. Review the coding conflict and determine what is the best coding. Follow the same principles as [revisions](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for Git workflow, i.e.: don't move the file, don't reorder the file, make PR and tag reviewers.
 5a. If the best coding is one that exists in the sheet, mark that as "True" in the select column, mark your initials in "Contributed_Datapoint"
-5b. If the best coding is not one that is already in the sheet, make a new row, leave Sheet empty and mark that row as "True" in the select column, mark your initials in `Contributed_Datapoint`
+5b. If the best coding is not one that is already in the sheet, make a new row, leave the column Sheet empty and mark that row as "True" in the column called select and finally mark your coder initials in `Contributed_Datapoint`. This could for example be the case where the conflicting values are `0` and `1`, but the situation is so unclear that a `?` value is warranted.
 6. Determine the reason for the conflict. See list of pre-determined reasons below.
 7. Make a PR. Do not move the sheet from `conflicts` to `conflicts_resolved`, keep it where it is.
 
