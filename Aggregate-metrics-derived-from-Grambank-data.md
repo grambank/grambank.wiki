@@ -28,26 +28,31 @@ The metric expresses the degree to which a language uses structures hypothesised
 |--	|--	|	--	|
 |GB022	|	Are there prenominal articles?	|	0	|
 |GB023	|	Are there postnominal articles?	|	1	|
-|GB024a	|	Is the order of the numeral and noun Num-N?	|	0	|
-|GB024b	|	Is the order of the numeral and noun N-Num?	|	1	|
-|GB025a	|	Is the order of the adnominal demonstrative and noun Dem-N?	|	0	|
-|GB025b	|	Is the order of the adnominal demonstrative and noun N-Dem?	|	1	|
-|GB065a	|	Is the pragmatically unmarked order of adnominal possessor noun and possessed noun PSR-PSD?	|	0	|
-|GB065b	|	Is the pragmatically unmarked order of adnominal possessor noun and possessed noun PSD-PSR?	|	1	|
+|GB024a*	|	Is the order of the numeral and noun Num-N?	|	0	|
+|GB024b*	|	Is the order of the numeral and noun N-Num?	|	1	|
+|GB025a*	|	Is the order of the adnominal demonstrative and noun Dem-N?	|	0	|
+|GB025b*	|	Is the order of the adnominal demonstrative and noun N-Dem?	|	1	|
+|GB065a*	|	Is the pragmatically unmarked order of adnominal possessor noun and possessed noun PSR-PSD?	|	0	|
+|GB065b*	|	Is the pragmatically unmarked order of adnominal possessor noun and possessed noun PSD-PSR?	|	1	|
 |GB074	|	Are there prepositions?	|	1	|
 |GB075	|	Are there postpositions?	|	0	|
 |GB131	|	Is a pragmatically unmarked constituent order verb-initial for transitive clauses?	|	1	|
 |GB133	|	Is a pragmatically unmarked constituent order verb-final for transitive clauses?	|	0	|
-|GB193a	|	Is the order of the adnominal property word (ANM) and noun ANM-N?	|	0	|
-|GB193b	|	Is the order of the adnominal property word (ANM) and noun N-ANM?	|	1	|
-|GB203a	|	Is the order of the adnominal collective universal quantifier (UQ) and noun UQ-N?	|	0	|
-|GB203b	|	Is the order of the adnominal collective universal quantifier (UQ) and noun N-UQ?	|	1	|
+|GB193a*	|	Is the order of the adnominal property word (ANM) and noun ANM-N?	|	0	|
+|GB193b*	|	Is the order of the adnominal property word (ANM) and noun N-ANM?	|	1	|
+|GB203a*	|	Is the order of the adnominal collective universal quantifier (UQ) and noun UQ-N?	|	0	|
+|GB203b*	|	Is the order of the adnominal collective universal quantifier (UQ) and noun N-UQ?	|	1	|
 |GB262	|	Is there a clause-initial polar interrogative particle?	|	1	|
 |GB327	|	Can the relative clause follow the noun?	|	1	|
 |GB328	|	Can the relative clause precede the noun?	|	0	|
 |GB421	|	Is there a preposed complementizer in complements of verbs of thinking and/or knowing?	|	1	|
 |GB422	|	Is there a postposed complementizer in complements of verbs of thinking and/or knowing?	|	0	|
 Table 1: Grambank features making up the word order metric.
+* See section "Multistate and binarised features".
+
+
+## Multistate and binarised features
+Grambank version 1 contains a set of multistate features (e.g. [GB024 What is the order of numeral and noun in the NP?](https://github.com/grambank/grambank/wiki/GB024)). These are all related to word order and for the computation of the word order metric based on Grambank version 1, we binarised these out such that a value of 1 gives a word order score of 0 and 2 gives 1. A value of 3 for the multistate gives a 1. In Grambank version 2 and further releases, we include coding of languages where the coders coded the binarised version of the feature directly. Therefore, Grambank version 2+ contain both the multistate and binarised version of these features. You can read more about [binarising of multistate features in Grambank here](https://github.com/grambank/grambank/wiki/Binarised-features) and you can use [the R-package rgrambank](https://github.com/HedvigS/rgrambank/blob/main/README.md#functions) to compute this all for you correctly and speedily for both version 1 and further versions.
 
 # Locus of marking
 The degree to which a language mainly features head or dependent marking, as described by Nichols (1986). Specifically, the feature-wise metric values reflect consistency with proposed head marking patterns.
@@ -89,8 +94,6 @@ The degree to which a language mainly features head or dependent marking, as des
 |	GB432	|	Can adnominal possession be marked by a suffix on the possessor?	|	0	|
 |	GB433	|	Can adnominal possession be marked by a suffix on the possessed noun?	|	1	|
 Table 1: Grambank features making up the locus of marking metric.
-
-
 
 # Fusion
 The degree to which a language encodes meanings and functions with bound morphology as opposed to phonologically free-standing markers ([41](https://www.science.org/doi/10.1126/sciadv.adg6175#core-collateral-R41))].
