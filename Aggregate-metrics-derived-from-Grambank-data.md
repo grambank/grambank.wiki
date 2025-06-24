@@ -15,14 +15,17 @@ Each of the above metrics (save informativity) was calculated by assigning value
 These metrics have later been used in other publications and have been of interest to other researchers. In order to facilitate the understanding of these and their usage, this wiki article outlines more details.
 
 ## Origins
-These metrics were originally conceived of in order to interpret the Principal Components of the overall Grambank dataset. We noticed that the first three principal components showed some patterns with regards to what features were loading onto which dimension. In order to evaluate this statistically, as opposed to only relying on interpretation of loadings, we constructed a set of metrics that commonly occur in theoretical linguistics. We then compared these metrics to the Principal Components and were able to show that PC1 correlates highly with Fusion and PC2 with Noun class/gender. PC3 did not show a strong significant correlation with any of the metrics. This work was primarily done by Hannah Haynie and Hedvig Skirgård, based on literature from grammatical typology and theoretical linguistics. All metrics save Noun class/gender and Informativity were directly inspired by existing linguistics literature.
+These metrics were originally conceived of in order to interpret the Principal Components of the overall Grambank dataset. We noticed that the first three principal components showed some patterns with regards to what features were loading onto which dimension. In order to evaluate this statistically, as opposed to only relying on interpretation of loadings, we constructed a set of metrics that commonly occur in theoretical linguistics. We then compared these metrics to the Principal Components and were able to show that PC1 correlates highly with Fusion and PC2 with Noun class/gender. PC3 did not show a strong significant correlation with any of the metrics. This work was primarily done by Hannah Haynie and Hedvig Skirgård, based on literature from grammatical typology and theoretical linguistics, with significant contributions also by Olena Shcherbakova. All metrics save Noun class/gender and Informativity were directly inspired by existing linguistics literature.
 
 <img width="769" alt="Screenshot 2025-06-24 at 13 47 29" src="https://github.com/user-attachments/assets/ec771665-22b3-4a32-8d05-a0bdb5543f94" />
 
 Figure S16 from Skirgård et al (2023).
 
 ## Practical notes
-Information about the relationship between Grambank features and these metrics are found in the ParameterTable in the CLDF-version of the dataset (for more on CLDF, please see [this document](https://github.com/dlce-eva/dlce-eva/blob/main/doc/cldf_for_dummies.md#tables-in-most-cldf-modules). [The R-package rgrambank](https://github.com/HedvigS/rgrambank/blob/main/README.md#functions) can compute these metrics for you given a CLDF Grambank ValueTable and ParameterTable.
+Information about the relationship between Grambank features and these metrics are found in the [ParameterTable in the CLDF-version of the dataset](https://zenodo.org/records/7844558) (for more on CLDF, please see [this document](https://github.com/dlce-eva/dlce-eva/blob/main/doc/cldf_for_dummies.md#tables-in-most-cldf-modules). [The R-package rgrambank](https://github.com/HedvigS/rgrambank/blob/main/README.md#functions) can compute these metrics for you given a CLDF Grambank ValueTable and ParameterTable.
+
+### Treatment of missing data
+
 
 # Word order
 The metric expresses the degree to which a language uses structures hypothesised to correlate with proposed verb-initial word order patterns (Greenberg 1963; Dryer 1992), given their grambank coding. Each Grambank feature receives a value of 0 or 1, see table below, which is then used to calculate the score for each language.
@@ -184,6 +187,16 @@ The degree to which a language encodes meanings and functions with bound morphol
 
 
 ## Variation in calculation of Fusion score
+For the Fusion metric, Grambank features are classified into 0, 1 and 0.5 depending on wether they pertain to free-marking (0), bound marking (1) or a feature that maps onto bound marking - but also potentially other morphological patterns (clitic, tone, suppletion etc) - 0.5. When this metric was originally conceived we debated wether we should only count features that directly pertain to bound marking, or if we should also give "minus" values to languages that explicitly have free-standing marking. For the release paper (Skirgår et al 2023), we ended up using a version of the Fusion metric that only considers the 0.5 and 1 features. For a later paper, Shcherbakova et al (2023) we used a version of the score that only considers features with a Fusion value of 1. 
+
+When writing [the R-package rgrambank](https://github.com/HedvigS/rgrambank/blob/main/README.md#functions), Skirgård decided to make three versions of this score available to users:
+
+* `count_zero_half_and_one` - features assigned as 0 will mean that the values for languages are reversed, i.e. free-marking with contribute negatively to the fusion-score
+* `count_one_only` - only consider features with a Fusion value of 1 (comparable to Shcherbakova et al 2023)
+* `count_one_and_half` - consider only features with Fusion scores of 0.5 and 1 (comparable to Skirgår et al 2023)
+
+The difference between `count_one_only` and `count_one_and_half` is minuscule [(the Pearson correlation between the two is 1)](https://github.com/HedvigS/rgrambank/blob/main/README.md#differences-in-calculation-of-fusion-score
+). `count_one_and_half` is the default option for the function `rgrambank::make_theo_scores()`.
 
 # Flexivity
 Degree of allomorphic variation (Bickel & Nichols 2007). A high score for the flexivity metric indicates that a language has lexically conditioned allomorphy in multiple grammatical or lexical categories (e.g., noun classes and suppletion in lexical forms).
@@ -347,3 +360,5 @@ Skirgård, Hedvig, Hannah J. Haynie, Damián E. Blasi, Harald Hammarström, Jere
 * Nichols, J. (1986). Head-marking and dependent-marking grammar. Language, 62(1), 56-119.
 
 * Bickel, B., & Nichols, J. (2007). Inflectional morphology. In T. Shopen (Ed.), Language typology and syntactic description: Volume 3: Grammatical categories and the lexicon (pp. 169-240). Cambridge University Press.
+
+* Shcherbakova, O., Michaelis, S. M., Haynie, H. J., Passmore, S., Gast, V., Gray, R. D.,Greenhill, S.J., Blasi, D.E, & Skirgård, H. (2023). Societies of strangers do not speak less complex languages. Science advances, 9(33), eadf7704.
