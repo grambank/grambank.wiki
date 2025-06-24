@@ -25,7 +25,7 @@ Figure S16 from Skirgård et al (2023).
 Information about the relationship between Grambank features and these metrics are found in the [ParameterTable in the CLDF-version of the dataset](https://zenodo.org/records/7844558) (for more on CLDF, please see [this document](https://github.com/dlce-eva/dlce-eva/blob/main/doc/cldf_for_dummies.md#tables-in-most-cldf-modules). [The R-package rgrambank](https://github.com/HedvigS/rgrambank/blob/main/README.md#functions) can compute these metrics for you given a CLDF Grambank ValueTable and ParameterTable.
 
 ### Treatment of missing data
-
+In the Grambank release paper (Skirgård et al 2023), we reduced the entire Grambank data to one subset of languages and features with little missing data and then computed the aggregated metrics, PCA etc. However, a more precise approach is to tailor the pruning of missing data to the features involved for each metric. The function `rgrambank::make_theo_scores` instead prunes for missing data with respect to the specific features involved in each of the metrics. Furthermore, the function allows the users to set a different cut-off (default = 0.75). The difference between the approach in the release paper and the new approach in `rgrambank::make_theo_scores` (0.75 cut-off) is very small in practice, [as you can see here](https://github.com/HedvigS/rgrambank/blob/main/README.md#differences-in-treatment-of-missing-data). 
 
 # Word order
 The metric expresses the degree to which a language uses structures hypothesised to correlate with proposed verb-initial word order patterns (Greenberg 1963; Dryer 1992), given their grambank coding. Each Grambank feature receives a value of 0 or 1, see table below, which is then used to calculate the score for each language.
