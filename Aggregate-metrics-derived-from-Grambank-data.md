@@ -15,7 +15,7 @@ Each of the above metrics (save informativity) was calculated by assigning value
 These metrics have later been used in other publications and have been of interest to other researchers. In order to facilitate the understanding of these and their usage, this wiki article outlines more details.
 
 ## Origins
-These metrics were originally conceived of in order to interpret the Principal Components of the overall Grambank dataset. We noticed that the first three principal components showed some patterns with regards to what features were loading onto which dimension. In order to evaluate this statistically, as opposed to only relying on interpretation of loadings, we constructed a set of metrics that commonly occur in theoretical linguistics. We then compared these metrics to the Principal Components and were able to show that PC1 correlates highly with Fusion and PC2 with Noun class/gender. PC3 did not show a strong significant correlation with any of the metrics. This work was primarily done by Hannah Haynie and Hedvig Skirgård, based on literature from grammatical typology and theoretical linguistics.
+These metrics were originally conceived of in order to interpret the Principal Components of the overall Grambank dataset. We noticed that the first three principal components showed some patterns with regards to what features were loading onto which dimension. In order to evaluate this statistically, as opposed to only relying on interpretation of loadings, we constructed a set of metrics that commonly occur in theoretical linguistics. We then compared these metrics to the Principal Components and were able to show that PC1 correlates highly with Fusion and PC2 with Noun class/gender. PC3 did not show a strong significant correlation with any of the metrics. This work was primarily done by Hannah Haynie and Hedvig Skirgård, based on literature from grammatical typology and theoretical linguistics. All metrics save Noun class/gender and Informativity were directly inspired by existing linguistics literature.
 
 <img width="769" alt="Screenshot 2025-06-24 at 13 47 29" src="https://github.com/user-attachments/assets/ec771665-22b3-4a32-8d05-a0bdb5543f94" />
 
@@ -246,6 +246,83 @@ Degree of allomorphic variation (Bickel & Nichols 2007). A high score for the fl
 
 
 # Informativity
+
+
+|	ID	|	Name	|	Informativity	|
+|--	|--	|	--	|
+|	GB059	|	Is the adnominal possessive construction different for alienable and inalienable nouns?	|	alienability	|
+|	GB148	|	Is there a morphological antipassive marked on the lexical verb?	|	antipassive	|
+|	GB303	|	Is there a phonologically free antipassive marker ("particle" or "auxiliary")?	|	antipassive	|
+|	GB086	|	Is a morphological distinction between perfective and imperfective aspect available on verbs?	|	aspect	|
+|	GB120	|	Can aspect be marked by an inflecting word ("auxiliary verb")?	|	aspect	|
+|	GB520	|	Can aspect be marked by a non-inflecting word ("auxiliary particle")?	|	aspect	|
+|	GB046	|	Is there an associative plural marker for nouns?	|	assocplural	|
+|	GB188	|	Is there any productive augmentative marking on the noun (exclude marking by system of nominal classification only)?	|	augmentative	|
+|	GB314	|	Can augmentative meaning be expressed productively by a shift of gender/noun class?	|	augmentative	|
+|	GB103	|	Is there a benefactive applicative marker on the verb (including indexing)?	|	benefactive	|
+|	GB028	|	Is there a distinction between inclusive and exclusive?	|	clusivity	|
+|	GB027	|	Are nominal conjunction and comitative expressed by different elements?	|	comitative	|
+|	GB146	|	Is there a morpho-syntactic distinction between predicates expressing controlled versus uncontrolled events or states?	|	control	|
+|	GB117	|	Is there a copula for predicate nominals?	|	copulaprednom	|
+|	GB325	|	Is there a count/mass distinction in interrogative quantifiers?	|	count_mass	|
+|	GB020	|	Are there definite or specific articles?	|	definitearticles	|
+|	GB035	|	Are there three or more distance contrasts in demonstratives?	|	demonstartivedistance	|
+|	GB038	|	Are there demonstrative classifiers?	|	demonstrative classifiers	|
+|	GB036	|	Do demonstratives show an elevation distinction?	|	demonstrativeelevation	|
+|	GB037	|	Do demonstratives show a visible-nonvisible distinction?	|	demonstrativevisibility	|
+|	GB140	|	Is verbal predication marked by the same negator as all of the following types of predication: locational, existential and nominal?	|	differentneg	|
+|	GB187	|	Is there any productive diminutive marking on the noun (exclude marking by system of nominal classification only)?	|	diminutive	|
+|	GB315	|	Can diminutive meaning be expressed productively by a shift of gender/noun class?	|	diminutive	|
+|	GB108	|	Is there directional or locative morphological marking on verbs?	|	directional	|
+|	GB043	|	Is there productive morphological dual marking on nouns?	|	dual	|
+|	GB317	|	Is dual number regularly marked in the noun phrase by a dedicated phonologically free element?	|	dual	|
+|	GB322	|	Is there grammatical marking of direct evidence (perceived with the senses)?	|	evidentiality_direct	|
+|	GB323	|	Is there grammatical marking of indirect evidence (hearsay, inference, etc.)?	|	evidentiality_indirect	|
+|	GB126	|	Is there an existential verb?	|	existentialverb	|
+|	GB053	|	Is there a gender/noun class system where animacy is a factor in class assignment?	|	genderanimacy	|
+|	GB054	|	Is there a gender/noun class system where plant status is a factor in class assignment?	|	genderplant	|
+|	GB051	|	Is there a gender/noun class system where sex is a factor in class assignment?	|	gendersex	|
+|	GB052	|	Is there a gender/noun class system where shape is a factor in class assignment?	|	gendershape	|
+|	GB021	|	Do indefinite nominals commonly have indefinite articles?	|	indef	|
+|	GB104	|	Is there an instrumental applicative marker on the verb (including indexing)?	|	instrumental	|
+|	GB149	|	Is there a morphologically marked inverse on verbs?	|	inverse	|
+|	GB119	|	Can mood be marked by an inflecting word ("auxiliary verb")?	|	mood	|
+|	GB312	|	Is there overt morphological marking on the verb dedicated to mood?	|	mood	|
+|	GB519	|	Can mood be marked by a non-inflecting word ("auxiliary particle")?	|	mood	|
+|	GB309	|	Are there multiple past or multiple future tenses, distinguishing distance from Time of Reference?	|	multipletense	|
+|	GB057	|	Are there numeral classifiers?	|	numera classifers	|
+|	GB147	|	Is there a morphological passive marked on the lexical verb?	|	passive	|
+|	GB302	|	Is there a phonologically free passive marker ("particle" or "auxiliary")?	|	passive	|
+|	GB166	|	Is there productive morphological paucal marking on nouns?	|	paucal	|
+|	GB320	|	Is paucal number regularly marked in the noun phrase by a dedicated phonologically free element?	|	paucal	|
+|	GB044	|	Is there productive morphological plural marking on nouns?	|	plural	|
+|	GB318	|	Is plural number regularly marked in the noun phrase by a dedicated phonologically free element?	|	plural	|
+|	GB415	|	Is there a politeness distinction in 2nd person forms?	|	politeness	|
+|	GB058	|	Are there possessive classifiers?	|	possessive classifiers	|
+|	GB127	|	Are different posture verbs used obligatorily depending on an inanimate locatum's shape or position (e.g. 'to lie' vs. 'to stand')?	|	postureverbs	|
+|	GB139	|	Is there a difference between imperative (prohibitive) and declarative negation constructions?	|	prohibitive	|
+|	GB031	|	Is there a dual or unit augmented form (in addition to plural or augmented) for all person categories in the pronoun system?	|	pronoundualaug	|
+|	GB197	|	Is there a male/female distinction in 1st person independent pronouns?	|	pronoungender1	|
+|	GB196	|	Is there a male/female distinction in 2nd person independent pronouns?	|	pronoungender2	|
+|	GB030	|	Is there a gender distinction in independent 3rd person pronouns?	|	pronoungender3	|
+|	GB167	|	Is there a logophoric pronoun?	|	pronounlog	|
+|	GB115	|	Is there a phonologically bound reciprocal marker on the verb?	|	reciprocity	|
+|	GB306	|	Is there a phonologically independent non-bipartite reciprocal pronoun?	|	reciprocity	|
+|	GB114	|	Is there a phonologically bound reflexive marker on the verb?	|	reflexivity	|
+|	GB305	|	Is there a phonologically independent reflexive pronoun?	|	reflexivity	|
+|	GB152	|	Is there a morphologically marked distinction between simultaneous and sequential clauses?	|	simultanseq	|
+|	GB042	|	Is there productive overt morphological singular marking on nouns?	|	singular	|
+|	GB316	|	Is singular number regularly marked in the noun phrase by a dedicated phonologically free element?	|	singular	|
+|	GB151	|	Is there an overt verb marker dedicated to signalling coreference or noncoreference between the subject of one clause and an argument of an adjacent clause ("switch reference")?	|	switch reference	|
+|	GB082	|	Is there overt morphological marking of present tense on verbs?	|	tense	|
+|	GB083	|	Is there overt morphological marking on the verb dedicated to past tense?	|	tense	|
+|	GB084	|	Is there overt morphological marking on the verb dedicated to future tense?	|	tense	|
+|	GB121	|	Can tense be marked by an inflecting word ("auxiliary verb")?	|	tense	|
+|	GB521	|	Can tense be marked by a non-inflecting word ("auxiliary particle")?	|	tense	|
+|	GB165	|	Is there productive morphological trial marking on nouns?	|	trial	|
+|	GB319	|	Is trial number regularly marked in the noun phrase by a dedicated phonologically free element?	|	trial	|
+|	GB177	|	Can the verb carry a marker of animacy of argument, unrelated to any gender/noun class of the argument visible in the NP domain?	|	verb_animacy	|
+|	GB116	|	Do verbs classify the shape, size or consistency of absolutive arguments by means of incorporated nouns, verbal affixes or suppletive verb stems?	|	verbclassify	|
 
 
 
