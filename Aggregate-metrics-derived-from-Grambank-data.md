@@ -21,6 +21,9 @@ These metrics were originally conceived of in order to interpret the Principal C
 
 Figure S16 from Skirgård et al (2023).
 
+## Practical notes
+Information about the relationship between Grambank features and these metrics are found in the ParameterTable in the CLDF-version of the dataset (for more on CLDF, please see [this document](https://github.com/dlce-eva/dlce-eva/blob/main/doc/cldf_for_dummies.md#tables-in-most-cldf-modules). [The R-package rgrambank](https://github.com/HedvigS/rgrambank/blob/main/README.md#functions) can compute these metrics for you given a CLDF Grambank ValueTable and ParameterTable.
+
 # Word order
 The metric expresses the degree to which a language uses structures hypothesised to correlate with proposed verb-initial word order patterns (Greenberg 1963; Dryer 1992), given their grambank coding. Each Grambank feature receives a value of 0 or 1, see table below, which is then used to calculate the score for each language.
 
@@ -96,15 +99,151 @@ The degree to which a language mainly features head or dependent marking, as des
 Table 1: Grambank features making up the locus of marking metric.
 
 # Fusion
-The degree to which a language encodes meanings and functions with bound morphology as opposed to phonologically free-standing markers ([41](https://www.science.org/doi/10.1126/sciadv.adg6175#core-collateral-R41))].
+The degree to which a language encodes meanings and functions with bound morphology as opposed to phonologically free-standing markers (Bickel & Nichols 2007). At earlier stages of our project, this metric was known as "Boundness" or "Boundedness", which is why those terms sometimes also occur (the ParameterTable column name is "Boundness").
 
-## Variation in calculation
+|	ID	|	Name	|	Fusion	|
+|--	|--	|	--	|
+|	GB042	|	Is there productive overt morphological singular marking on nouns?	|	1	|
+|	GB043	|	Is there productive morphological dual marking on nouns?	|	1	|
+|	GB044	|	Is there productive morphological plural marking on nouns?	|	1	|
+|	GB047	|	Is there a productive morphological pattern for deriving an action/state noun from a verb?	|	0.5	|
+|	GB048	|	Is there a productive morphological pattern for deriving an agent noun from a verb?	|	0.5	|
+|	GB049	|	Is there a productive morphological pattern for deriving an object noun from a verb?	|	0.5	|
+|	GB070	|	Are there morphological cases for non-pronominal core arguments (i.e. S/A/P)?	|	1	|
+|	GB071	|	Are there morphological cases for pronominal core arguments (i.e. S/A/P)?	|	0.5	|
+|	GB072	|	Are there morphological cases for oblique non-pronominal NPs (i.e. not S/A/P)?	|	1	|
+|	GB073	|	Are there morphological cases for independent oblique personal pronominal arguments (i.e. not S/A/P)?	|	0.5	|
+|	GB074	|	Are there prepositions?	|	0	|
+|	GB075	|	Are there postpositions?	|	0	|
+|	GB079	|	Do verbs have prefixes/proclitics, other than those that only mark A, S or P (do include portmanteau: A & S + TAM)?	|	1	|
+|	GB080	|	Do verbs have suffixes/enclitics, other than those that only mark A, S or P (do include portmanteau: A & S + TAM)?	|	1	|
+|	GB081	|	Is there productive infixation in verbs?	|	1	|
+|	GB082	|	Is there overt morphological marking of present tense on verbs?	|	1	|
+|	GB083	|	Is there overt morphological marking on the verb dedicated to past tense?	|	1	|
+|	GB084	|	Is there overt morphological marking on the verb dedicated to future tense?	|	1	|
+|	GB086	|	Is a morphological distinction between perfective and imperfective aspect available on verbs?	|	1	|
+|	GB089	|	Can the S argument be indexed by a suffix/enclitic on the verb in the simple main clause?	|	1	|
+|	GB090	|	Can the S argument be indexed by a prefix/proclitic on the verb in the simple main clause?	|	1	|
+|	GB091	|	Can the A argument be indexed by a suffix/enclitic on the verb in the simple main clause?	|	1	|
+|	GB092	|	Can the A argument be indexed by a prefix/proclitic on the verb in the simple main clause?	|	1	|
+|	GB093	|	Can the P argument be indexed by a suffix/enclitic on the verb in the simple main clause?	|	1	|
+|	GB094	|	Can the P argument be indexed by a prefix/proclitic on the verb in the simple main clause?	|	1	|
+|	GB103	|	Is there a benefactive applicative marker on the verb (including indexing)?	|	1	|
+|	GB104	|	Is there an instrumental applicative marker on the verb (including indexing)?	|	1	|
+|	GB107	|	Can standard negation be marked by an affix, clitic or modification of the verb?	|	1	|
+|	GB108	|	Is there directional or locative morphological marking on verbs?	|	1	|
+|	GB113	|	Are there verbal affixes or clitics that turn intransitive verbs into transitive ones?	|	1	|
+|	GB114	|	Is there a phonologically bound reflexive marker on the verb?	|	1	|
+|	GB115	|	Is there a phonologically bound reciprocal marker on the verb?	|	1	|
+|	GB119	|	Can mood be marked by an inflecting word ("auxiliary verb")?	|	1	|
+|	GB120	|	Can aspect be marked by an inflecting word ("auxiliary verb")?	|	1	|
+|	GB121	|	Can tense be marked by an inflecting word ("auxiliary verb")?	|	1	|
+|	GB146	|	Is there a morpho-syntactic distinction between predicates expressing controlled versus uncontrolled events or states?	|	0.5	|
+|	GB147	|	Is there a morphological passive marked on the lexical verb?	|	1	|
+|	GB148	|	Is there a morphological antipassive marked on the lexical verb?	|	1	|
+|	GB149	|	Is there a morphologically marked inverse on verbs?	|	1	|
+|	GB151	|	Is there an overt verb marker dedicated to signalling coreference or noncoreference between the subject of one clause and an argument of an adjacent clause ("switch reference")?	|	1	|
+|	GB152	|	Is there a morphologically marked distinction between simultaneous and sequential clauses?	|	1	|
+|	GB155	|	Are causatives formed by affixes or clitics on verbs?	|	1	|
+|	GB165	|	Is there productive morphological trial marking on nouns?	|	1	|
+|	GB166	|	Is there productive morphological paucal marking on nouns?	|	1	|
+|	GB170	|	Can an adnominal property word agree with the noun in gender/noun class?	|	1	|
+|	GB171	|	Can an adnominal demonstrative agree with the noun in gender/noun class?	|	1	|
+|	GB172	|	Can an article agree with the noun in gender/noun class?	|	1	|
+|	GB177	|	Can the verb carry a marker of animacy of argument, unrelated to any gender/noun class of the argument visible in the NP domain?	|	1	|
+|	GB184	|	Can an adnominal property word agree with the noun in number?	|	1	|
+|	GB185	|	Can an adnominal demonstrative agree with the noun in number?	|	1	|
+|	GB186	|	Can an article agree with the noun in number?	|	1	|
+|	GB187	|	Is there any productive diminutive marking on the noun (exclude marking by system of nominal classification only)?	|	1	|
+|	GB188	|	Is there any productive augmentative marking on the noun (exclude marking by system of nominal classification only)?	|	1	|
+|	GB198	|	Can an adnominal numeral agree with the noun in gender/noun class?	|	1	|
+|	GB262	|	Is there a clause-initial polar interrogative particle?	|	0	|
+|	GB263	|	Is there a clause-final polar interrogative particle?	|	0	|
+|	GB264	|	Is there a polar interrogative particle that most commonly occurs neither clause-initially nor clause-finally?	|	0	|
+|	GB275	|	Is there a bound comparative degree marker on the property word in a comparative construction?	|	1	|
+|	GB285	|	Can polar interrogation be marked by a question particle and verbal morphology?	|	1	|
+|	GB286	|	Can polar interrogation be indicated by overt verbal morphology only?	|	1	|
+|	GB298	|	Can standard negation be marked by an inflecting word ("auxiliary verb")?	|	1	|
+|	GB299	|	Can standard negation be marked by a non-inflecting word ("auxiliary particle")?	|	0	|
+|	GB302	|	Is there a phonologically free passive marker ("particle" or "auxiliary")?	|	0	|
+|	GB303	|	Is there a phonologically free antipassive marker ("particle" or "auxiliary")?	|	0	|
+|	GB312	|	Is there overt morphological marking on the verb dedicated to mood?	|	1	|
+|	GB316	|	Is singular number regularly marked in the noun phrase by a dedicated phonologically free element?	|	0	|
+|	GB317	|	Is dual number regularly marked in the noun phrase by a dedicated phonologically free element?	|	0	|
+|	GB318	|	Is plural number regularly marked in the noun phrase by a dedicated phonologically free element?	|	0	|
+|	GB319	|	Is trial number regularly marked in the noun phrase by a dedicated phonologically free element?	|	0	|
+|	GB320	|	Is paucal number regularly marked in the noun phrase by a dedicated phonologically free element?	|	0	|
+|	GB430	|	Can adnominal possession be marked by a prefix on the possessor?	|	1	|
+|	GB431	|	Can adnominal possession be marked by a prefix on the possessed noun?	|	1	|
+|	GB432	|	Can adnominal possession be marked by a suffix on the possessor?	|	1	|
+|	GB433	|	Can adnominal possession be marked by a suffix on the possessed noun?	|	1	|
+|	GB519	|	Can mood be marked by a non-inflecting word ("auxiliary particle")?	|	0	|
+|	GB520	|	Can aspect be marked by a non-inflecting word ("auxiliary particle")?	|	0	|
+|	GB521	|	Can tense be marked by a non-inflecting word ("auxiliary particle")?	|	0	|
+
+
+
+## Variation in calculation of Fusion score
 
 # Flexivity
+Degree of allomorphic variation (Bickel & Nichols 2007). A high score for the flexivity metric indicates that a language has lexically conditioned allomorphy in multiple grammatical or lexical categories (e.g., noun classes and suppletion in lexical forms).
 
-degree of allomorphic variation ([41](https://www.science.org/doi/10.1126/sciadv.adg6175#core-collateral-R41))].
+|	ID	|	Name	|	Flexivity	|
+|--	|--	|	--	|
+|	GB030	|	Is there a gender distinction in independent 3rd person pronouns?	|	1	|
+|	GB038	|	Are there demonstrative classifiers?	|	1	|
+|	GB039	|	Is there nonphonological allomorphy of noun number markers?	|	1	|
+|	GB041	|	Are there several nouns (more than three) which are suppletive for number?	|	1	|
+|	GB051	|	Is there a gender/noun class system where sex is a factor in class assignment?	|	1	|
+|	GB052	|	Is there a gender/noun class system where shape is a factor in class assignment?	|	1	|
+|	GB053	|	Is there a gender/noun class system where animacy is a factor in class assignment?	|	1	|
+|	GB054	|	Is there a gender/noun class system where plant status is a factor in class assignment?	|	1	|
+|	GB057	|	Are there numeral classifiers?	|	1	|
+|	GB058	|	Are there possessive classifiers?	|	1	|
+|	GB095	|	Are variations in marking strategies of core participants based on TAM distinctions?	|	1	|
+|	GB096	|	Are variations in marking strategies of core participants based on verb classes?	|	1	|
+|	GB098	|	Are variations in marking strategies of core participants based on person distinctions?	|	1	|
+|	GB099	|	Can verb stems alter according to the person of a core participant?	|	1	|
+|	GB109	|	Is there verb suppletion for participant number?	|	1	|
+|	GB110	|	Is there verb suppletion for tense or aspect?	|	1	|
+|	GB111	|	Are there conjugation classes?	|	1	|
+|	GB116	|	Do verbs classify the shape, size or consistency of absolutive arguments by means of incorporated nouns, verbal affixes or suppletive verb stems?	|	1	|
+|	GB170	|	Can an adnominal property word agree with the noun in gender/noun class?	|	1	|
+|	GB171	|	Can an adnominal demonstrative agree with the noun in gender/noun class?	|	1	|
+|	GB172	|	Can an article agree with the noun in gender/noun class?	|	1	|
+|	GB177	|	Can the verb carry a marker of animacy of argument, unrelated to any gender/noun class of the argument visible in the NP domain?	|	1	|
+|	GB187	|	Is there any productive diminutive marking on the noun (exclude marking by system of nominal classification only)?	|	1	|
+|	GB188	|	Is there any productive augmentative marking on the noun (exclude marking by system of nominal classification only)?	|	1	|
+|	GB192	|	Is there a gender system where a noun's phonological properties are a factor in class assignment?	|	1	|
+|	GB198	|	Can an adnominal numeral agree with the noun in gender/noun class?	|	1	|
+|	GB300	|	Does the verb for 'give' have suppletive verb forms?	|	1	|
+|	GB321	|	Is there a large class of nouns whose gender/noun class is not phonologically or semantically predictable?	|	1	|
+|	GB402	|	Does the verb for 'see' have suppletive verb forms?	|	1	|
+|	GB403	|	Does the verb for 'come' have suppletive verb forms?	|	1	|
+
+
 
 # Noun class/gender 
+|	ID	|	Name	|	Gender_or_Noun_Class	|
+|--	|--	|	--	|
+|	GB038	|	Are there demonstrative classifiers?	|	0	|
+|	GB057	|	Are there numeral classifiers?	|	0	|
+|	GB058	|	Are there possessive classifiers?	|	0	|
+|	GB030	|	Is there a gender distinction in independent 3rd person pronouns?	|	1	|
+|	GB051	|	Is there a gender/noun class system where sex is a factor in class assignment?	|	1	|
+|	GB052	|	Is there a gender/noun class system where shape is a factor in class assignment?	|	1	|
+|	GB053	|	Is there a gender/noun class system where animacy is a factor in class assignment?	|	1	|
+|	GB054	|	Is there a gender/noun class system where plant status is a factor in class assignment?	|	1	|
+|	GB170	|	Can an adnominal property word agree with the noun in gender/noun class?	|	1	|
+|	GB171	|	Can an adnominal demonstrative agree with the noun in gender/noun class?	|	1	|
+|	GB172	|	Can an article agree with the noun in gender/noun class?	|	1	|
+|	GB177	|	Can the verb carry a marker of animacy of argument, unrelated to any gender/noun class of the argument visible in the NP domain?	|	1	|
+|	GB192	|	Is there a gender system where a noun's phonological properties are a factor in class assignment?	|	1	|
+|	GB196	|	Is there a male/female distinction in 2nd person independent pronouns?	|	1	|
+|	GB197	|	Is there a male/female distinction in 1st person independent pronouns?	|	1	|
+|	GB198	|	Can an adnominal numeral agree with the noun in gender/noun class?	|	1	|
+|	GB321	|	Is there a large class of nouns whose gender/noun class is not phonologically or semantically predictable?	|	1	|
+
 
 # Informativity
 
@@ -124,3 +263,5 @@ Skirgård, Hedvig, Hannah J. Haynie, Damián E. Blasi, Harald Hammarström, Jere
 * Dryer, M. S. (1992). The Greenbergian word order correlations. Language, 68(1), 81-138.
 
 * Nichols, J. (1986). Head-marking and dependent-marking grammar. Language, 62(1), 56-119.
+
+* Bickel, B., & Nichols, J. (2007). Inflectional morphology. In T. Shopen (Ed.), Language typology and syntactic description: Volume 3: Grammatical categories and the lexicon (pp. 169-240). Cambridge University Press.
