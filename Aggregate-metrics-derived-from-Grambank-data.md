@@ -22,6 +22,8 @@ These metrics were originally conceived of in order to interpret the Principal C
 Figure S16 from Skirgård et al (2023).
 
 ## Practical notes
+The basic process is as follows: Grambank ParameterTable with information of metric values per feature + Grambank ValueTable with information on data for each language and feature = metric scores per language. 
+
 Information about the relationship between Grambank features and these metrics are found in the [ParameterTable in the CLDF-version of the dataset](https://zenodo.org/records/7844558) (for more on CLDF, please see [this document](https://github.com/dlce-eva/dlce-eva/blob/main/doc/cldf_for_dummies.md#tables-in-most-cldf-modules). [The R-package rgrambank](https://github.com/HedvigS/rgrambank/blob/main/README.md#functions) can compute these metrics for you given a CLDF Grambank ValueTable and ParameterTable.
 
 ### Treatment of missing data
