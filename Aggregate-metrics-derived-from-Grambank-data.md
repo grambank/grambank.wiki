@@ -224,6 +224,8 @@ Degree of allomorphic variation (Bickel & Nichols 2007). A high score for the fl
 
 
 # Noun class/gender 
+The noun class/gender metric allows us to assess the degree to which any latent pattern we observe is driven by flexivity in general versus the more specific phenomenon of noun class/gender, which makes up a large proportion of the features that contribute to the flexivity score.
+
 |	ID	|	Name	|	Gender_or_Noun_Class	|
 |--	|--	|	--	|
 |	GB038	|	Are there demonstrative classifiers?	|	0	|
@@ -246,6 +248,9 @@ Degree of allomorphic variation (Bickel & Nichols 2007). A high score for the fl
 
 
 # Informativity
+The Informativity metric is the degree to which basic grammatical meanings/functions are obligatorily encoded in the grammar (regardless of how, exactly, these meanings are encoded). This captures how much information needs to be specified when making an utterance in a language. For example, does the language have a rule that tense needs to be marked (regardless of how it is marked)? The informativity score allows us to ascertain whether our fusion metric is actually capturing a more general tendency for languages to require more types of information to be obligatorily encoded in grammar. The informativity score was computed in a different way compared to the other metrics. It was calculated by grouping features that pertain to the same grammatical function (reflexive, passive voice, singular number, etc.) and counting that function as present if a language has a positive value for any member of that set. An average was then taken across all available sets for a language, indicating how many of these functions are expressed, by either bound marking or free marking. A language with a low score for this index encodes fewer types of information obligatorily in grammar and may express these meanings optionally or lexically. A language with a high informativity score requires nonoptional expression of many different grammatical functions.
+
+Noteworthy for this metric is that it is necessary to flip the values of GB140 to compute correctly.
 
 
 |	ID	|	Name	|	Informativity	|
