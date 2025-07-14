@@ -72,3 +72,5 @@ Besides strict local dependencies between existing features in Grambank, it can 
 ```
 Graff, A., Chousou-Polydouri, N., Inman, D., Skirgård, H., Lischka, M., Zakharko, T., ... & Bickel, B. (2025). Curating global datasets of structural linguistic features for independence. Scientific data, 12(1), 106. [PDF](https://www.nature.com/articles/s41597-024-04319-4.pdf)
 ```
+
+Some users may also want to consider other dependencies in the dataset such as functional ones. Please consider carefully how to treat the data for your individual research question. It may be that you want to use distances from dimension-reduction techniques (e.g. PCA, MDS), Grambank as pruned for dependencies according to Graff et al 2025) or other alternatives.
