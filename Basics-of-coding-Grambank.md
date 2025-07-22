@@ -46,7 +46,7 @@ The following is our procedure for coding new languages. Please see [this page](
 10. When encountering problems, contact node leaders and feature patrons, or post an issue in the GitHub repository. You can find more information about how to do this [here](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them).
 11. [Submit finished coding](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
 
-* If you are submitting coding in relation to applying for a Grambank coder position or as an external, you are welcome to also use other formats besides tsv such as xls, xlsx, csv etc. Internal coders however should only use tsv.
+\* If you are submitting coding in relation to applying for a Grambank coder position or as [an external person submitting change requests](https://github.com/grambank/grambank/wiki/Contribute), you are welcome to also use other formats besides tsv such as xls, xlsx, csv etc. Internal coders however should only use tsv.
 
 The source you are using should describe the language you are coding. You should not use inference from statements about the language family or about related languages. If we use inference in this manner we distort the data by introducing similarity where it may not be warranted.
 
