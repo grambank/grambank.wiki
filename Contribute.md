@@ -20,9 +20,11 @@ For substantial contributions, we would love to give proper credit by assigning 
 **If you want to file or discuss more than 10 data-points,** we strongly encourage you to first fill out your suggestions in a spreadsheet form. We have [a blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv) that you can use. Use the columns Value (for the new proposed value), Source (for the source you used) and Comment (for any comments you want to give to the datapoint). You can get at it either though the regular git workflow (clone/fork repos etc) or by following these steps in your web-browser
 
 1) **download the file** by pressing "Raw" and then, in your web browser, navigating to "File > Save as..". 
-2) **Save the file** as a tsv file. Make sure you are saving "Page source" and remove ".txt" if it has been appended to the file name.
+2) **Save the file** as a tsv file*. Make sure you are saving "Page source" and remove ".txt" if it has been appended to the file name.
 3) **Make changes** to the file in a spreadsheet program, preferably LibreOffice (we strongly encourage LibreOffice over Microsoft Excel)
 4) **Upload** the file to your email or GitHub issue
+
+\* You are welcome to also use other formats besides tsv such as xls, xlsx, csv etc, if you need to. We will in that case convert it to tsv for you after submission. Using tsv is however preferred, as it results in fewer issues with character encoding, line breaks etc and will therefore make comparison to previous coding much easier.
 
 Thank you for your interest in our database and the generosity you show us by contributing!
 
