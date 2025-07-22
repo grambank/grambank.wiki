@@ -35,7 +35,7 @@ If you have any further problems, please consult [this procedure](https://github
 The following is our procedure for coding new languages. Please see [this page](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for our workflow for revising existing data. These instructions are for internal coders, for external collaborators who want to contribute please see this [article](https://github.com/grambank/grambank/wiki/Contribute).
 
 1. Pick/get assigned a language in the designated to do-lists.
-2. [Download a blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv)(press the button with an arrow pointing down to a flat line in the top right quadrant of the web-page).
+2. [Download a blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv)(press the button with an arrow pointing down to a flat line in the top right quadrant of the web-page)*.
 3. Name the file '[your acronym](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) + underscore + glottocode + .tsv'. 
 4. Find references to consult. Search the glottocode on Glottolog.org and track down the most suitable sources. You are free to explore other resources outside of Glottolog, for example in your university library or in other repositories online. Use the most extensive and most recent descriptions available. Note that they **must** describe the precise languoid you are coding.
 5. Getting access to references. You can use online catalogues, interlibrary loans, etc. to find resources. The node leaders and patrons can also help track down resources which you cannot access on your own, for example by emailing authors or requesting interlibrary loans on your behalf.
@@ -45,6 +45,8 @@ The following is our procedure for coding new languages. Please see [this page](
 9. Only fill in one value per row, always fill in the source (Author year:pages, [guidelines here](https://github.com/grambank/grambank/wiki/Referencing-sources-in-Grambank)). Remember that everyone can read your comments. The features will sometimes be reordered in the database. This means that you should not refer to other features in the comments, for example, by commenting "see above". For full comment guidelines, go [here](https://github.com/grambank/grambank/wiki/Comments). Make sure that the sheet is saved with tab as field delimiter and " as text delimiter.
 10. When encountering problems, contact node leaders and feature patrons, or post an issue in the GitHub repository. You can find more information about how to do this [here](https://github.com/grambank/Grambank/wiki/Encountering-coding-problems-and-solving-them).
 11. [Submit finished coding](https://github.com/grambank/Grambank/wiki/Submitting-coding-sheets-via-Pull-Requests-(PR))
+
+* If you are submitting coding in relation to applying for a Grambank coder position or as an external, you are welcome to also use other formats besides tsv such as xls, xlsx, csv etc. Internal coders however should only use tsv.
 
 The source you are using should describe the language you are coding. You should not use inference from statements about the language family or about related languages. If we use inference in this manner we distort the data by introducing similarity where it may not be warranted.
 
