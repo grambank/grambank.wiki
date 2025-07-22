@@ -35,8 +35,8 @@ If you have any further problems, please consult [this procedure](https://github
 The following is our procedure for coding new languages. Please see [this page](https://github.com/grambank/grambank/wiki/Revising-existing-coding) for our workflow for revising existing data. These instructions are for internal coders, for external collaborators who want to contribute please see this [article](https://github.com/grambank/grambank/wiki/Contribute).
 
 1. Pick/get assigned a language in the designated to do-lists.
-2. [Download a blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv)(press the button with an arrow pointing down to a flat line in the top right quadrant of the web-page)*.
-3. Name the file '[your acronym](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) + underscore + glottocode + .tsv'. 
+2. [Download a blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv)(press the button with an arrow pointing down to a flat line in the top right quadrant of the web-page).
+3. Name the file '[your acronym](https://github.com/glottobank/Grambank/blob/master/CONTRIBUTORS.md) + underscore + glottocode + .tsv'.* 
 4. Find references to consult. Search the glottocode on Glottolog.org and track down the most suitable sources. You are free to explore other resources outside of Glottolog, for example in your university library or in other repositories online. Use the most extensive and most recent descriptions available. Note that they **must** describe the precise languoid you are coding.
 5. Getting access to references. You can use online catalogues, interlibrary loans, etc. to find resources. The node leaders and patrons can also help track down resources which you cannot access on your own, for example by emailing authors or requesting interlibrary loans on your behalf.
 6. Code the language. We **strongly** recommend using [LibreOffice Calc](https://www.libreoffice.org/download/download/) to edit spreadsheets. Excel sometimes unpredictably changes the encoding of files, which causes problems when processing the data.
