@@ -31,4 +31,4 @@ GB193b | Is the order of the adnominal property word (ANM) and noun N-ANM?
 GB203a | Is the order of the adnominal collective universal quantifier (UQ) and noun UQ-N?
 GB203b | Is the order of the adnominal collective universal quantifier (UQ) and noun N-QU?
 
-You can use [the R-package rgrambank](https://github.com/HedvigS/rgrambank/blob/main/README.md#functions) to compute binarised versions of the multistage features.
+You can use [the R-package rgrambank](https://github.com/HedvigS/rgrambank/blob/main/README.md#functions) to compute binarised versions of the multistage features. Here is [an example script](https://github.com/HedvigS/rgrambank/blob/5e43183bb4fb62d9912b79f583e00b817b9e98c0/example_scripts/example_make_theo_scores.R#L19) showcasing the relevant functions.
