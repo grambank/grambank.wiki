@@ -61,6 +61,8 @@ BOOK OF ABSTRACTS (p. 133). [slides](https://www.researchgate.net/profile/Natali
 
 ### Ancestral State Reconstruction of Oceanic grammar
 
+* Skirgård, H., Dinnage, R., Chen, V, and Walworth, M. (2025) Estimating Proto-Polynesian case system alignment using spatiophylogenetic ancestral state reconstruction. At conference: 13th Conference on Oceanic Linguistics. ANU, Canberra.
+
 * Skirgård, H. (2024) Ancestral State Reconstruction of grammatical traits - how can it be done? Case study from Oceania and new approaches. Presentation at the workshop "Understanding grammar change: Digital resources and evolutionary modelling". University of Edinburgh, Edinburgh.
 
 * Skirgård, H.(2023) Disentangling Ancestral State Reconstruction in Historical Linguistics --- comparing classic approaches and new methods with Oceanic grammar and introducing Grambank, a new database for typological research. Department of Linguistics' Colloquium Series. University of Arizona, online. [Link to video of presentation](https://arizona.zoom.us/rec/play/PvLVOtVqtP1BJLYy8Umub_y6jJx8jflnlLuSSCNTnQMR3-dORO9pwoIJONlY3kLxYV4NWLPUTPL6JvCy.iURHsp49moy0OGlt?canPlayFromShare=true&from=share_recording_detail&continueMode=true&componentName=rec-play&originRequestUrl=https\%3A\%2F\%2Farizona.zoom.us\%2Frec\%2Fshare\%2FXKRYM4pRz6QdRSiDdIu_ExQEf9QmdznECo29VWl6iqvoqFCHhKwdUjqz3YbWaRF8.oF9qpT7fvcpKeie0)
@@ -72,6 +74,7 @@ BOOK OF ABSTRACTS (p. 133). [slides](https://www.researchgate.net/profile/Natali
 * Skirgård, H. (2022) Reconstruire la grammaire des langues océaniennes en utilisant les outils informatiques et la base de données Grambank.  12ra'a o te Ta'irurura'a nō te 'Ihireo Oteania/12e Colloque de Linguistique Océanienne (COOL), Puna'auia.
 
 * Skirgård, H. (2021) Reconstructing Oceanic grammar/Rekonstruktion av Oceanisk grammatik. Talk at weekly seminar of the Centre for Languages and Literature at Lund University, online.
+
 
 
 # Publications by others (selected)
