@@ -12,9 +12,9 @@ GB203 | What is the order of the adnominal collective universal quantifier ('all
 They can be binarised by turning each into two features, "Is the order XY?" and "Is the order YX?". In instances where the multi-state feature had been answered "both", this would trigger "yes" for both binarised features. There is [a R-script in the github repos grambank-analysed that performs this action appropriately](https://github.com/grambank/grambank-analysed/blob/main/R_grambank/make_wide_binarized.R).
 
 Since 2023-08 we have also updated [the underlying blank starter sheet ("Grambank_most_updated_sheet.tsv")](https://github.com/grambank/grambank/pull/46) - [new sheet here](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv) - and [all existing coding sheets to also include explicitly](https://github.com/glottobank/Grambank/pull/2606
-) separate lines for the binarised version of the multi-state features. This allows coding of "?" for one of the features, but not both. For example, if there is clear evidence for the order of numerals and nouns being Num-N but the situation is more unclear with N-Num it is possible to code the first one as "yes" and the second one as "?".
+) separate lines for the binarised version of the multi-state features. This allows coding of "?" for one of the features, but not both. For example, if there is clear evidence for the order of numerals and nouns being Num-N but the situation is more unclear with N-Num it is possible to code the first one as "yes" and the second one as "?". Grambank version >2 have the binarised features, and also the multistate legacy coding (which can be binarised).
 
-The binarised features that have been added follow the same principle as the above-mentioned R-approach, with "a" and "b" being added onto the original multi-state feature parameter ID.
+The binarised features that have been added to the coding questionnaire follow the same principle as the above-mentioned R-approach, with "a" and "b" being added onto the original multi-state feature parameter ID.
 
 ID | Name
 -- | --
@@ -31,4 +31,4 @@ GB193b | Is the order of the adnominal property word (ANM) and noun N-ANM?
 GB203a | Is the order of the adnominal collective universal quantifier (UQ) and noun UQ-N?
 GB203b | Is the order of the adnominal collective universal quantifier (UQ) and noun N-QU?
 
-You can use [the R-package rgrambank](https://github.com/HedvigS/rgrambank/blob/main/README.md#functions) to compute binarised versions of the multistage features. Here is [an example script](https://github.com/HedvigS/rgrambank/blob/5e43183bb4fb62d9912b79f583e00b817b9e98c0/example_scripts/example_make_theo_scores.R#L19) showcasing the relevant functions.
+You can use function `make_binary_ValueTable` from [the R-package rgrambank](https://github.com/HedvigS/rgrambank/blob/main/README.md#functions) to compute binarised versions of the multistate features. Here is [an example script](https://github.com/HedvigS/rgrambank/blob/5e43183bb4fb62d9912b79f583e00b817b9e98c0/example_scripts/example_make_theo_scores.R#L19) showcasing the relevant functions.
