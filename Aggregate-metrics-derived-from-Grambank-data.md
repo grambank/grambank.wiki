@@ -14,6 +14,10 @@ Each of the above metrics (save informativity) was calculated by assigning value
 
 These metrics have later been used in other publications and have been of interest to other researchers. In order to facilitate the understanding of these and their usage, this wiki article outlines more details.
 
+All metrics (save the word-order metric) consist of partially overlapping features. For example, [GB042 Is there a productive overt morphological singular marker on nouns?](https://github.com/grambank/grambank/wiki/GB042) counts for 1 for Fusion, 1 for Locus of marking and `singular` for Informativity. Below is a plot illustrating the overlap, x-axis is metrics, y-axis Grambank features (v1) and light blue represent that that feature participates in that metric. Features contributing 0 to Fusion have been excluded as they have not been use in analysis yet (for details see [this section](https://github.com/grambank/grambank/wiki/Aggregate-metrics-derived-from-Grambank-data#variation-in-calculation-of-fusion-score)).
+
+<img width="610" height="740" alt="GB_parameters_indices" src="https://github.com/user-attachments/assets/23b5a895-ed89-4937-9de9-6ce25fb5ec2d" />
+
 ## Origins
 These metrics were originally conceived of in order to interpret the Principal Components of the overall Grambank dataset. We noticed that the first three principal components showed some patterns with regards to what features were loading onto which dimension. In order to evaluate this statistically, as opposed to only relying on interpretation of loadings, we constructed a set of metrics that commonly occur in theoretical linguistics. We then compared these metrics to the Principal Components and were able to show that PC1 correlates highly with Fusion and PC2 with Noun class/gender. PC3 did not show a strong significant correlation with any of the metrics. This work was primarily done by Hannah Haynie and Hedvig Skirgård, based on literature from grammatical typology and theoretical linguistics, with significant contributions also by Olena Shcherbakova. All metrics save Noun class/gender and Informativity were directly inspired by existing linguistics literature.
 
