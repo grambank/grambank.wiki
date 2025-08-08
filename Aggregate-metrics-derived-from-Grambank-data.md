@@ -195,7 +195,7 @@ The degree to which a language encodes meanings and functions with bound morphol
 ## Variation in calculation of Fusion score
 For the Fusion metric, Grambank features are classified into 0, 1 and 0.5 depending on wether they pertain to free-marking (0), bound marking (1) or a feature that maps onto bound marking - but also potentially other morphological patterns (clitic, tone, suppletion etc) - 0.5. When this metric was originally conceived we debated wether we should only count features that directly pertain to bound marking, or if we should also give "minus" values to languages that explicitly have free-standing marking. For the release paper (Skirgår et al 2023), we ended up using a version of the Fusion metric that only considers the 0.5 and 1 features. For a later paper, Shcherbakova et al (2023) we used a version of the score that only considers features with a Fusion value of 1. 
 
-When writing [the R-package rgrambank](https://github.com/HedvigS/rgrambank/blob/main/README.md#functions), Skirgård decided to make three versions of this score available to users:
+When writing [the R-package rgrambank](https://github.com/HedvigS/rgrambank/blob/main/README.md#functions), we decided to make three versions of this score available to users:
 
 * `count_zero_half_and_one` - features assigned as 0 will mean that the values for languages are reversed, i.e. free-marking with contribute negatively to the fusion-score
 * `count_one_only` - only consider features with a Fusion value of 1 (comparable to Shcherbakova et al 2023)
