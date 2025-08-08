@@ -1,4 +1,4 @@
-_**This article is currently under construction.**_
+_**This article is currently under construction [2025-08-04]. Estimated to be finalised within 3 months.**_
 
 # Introduction
 In our paper "Grambank reveals the importance of genealogical constraints on linguistic diversity and highlights the impact of language loss" from 2023, we analysed features of Grambank and also constructed and then analysed a set of metrics derived from Grambank features. These metrics are:
