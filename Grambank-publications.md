@@ -81,6 +81,8 @@ BOOK OF ABSTRACTS (p. 133). [slides](https://www.researchgate.net/profile/Natali
 
 For more publications from scholars outside of the Grambank consortium and/or DLCE, please see [Google Scholar for publications that cite the Grambank release paper](https://scholar.google.com/scholar?cites=7964520685987526205&as_sdt=2005&sciodt=0,5&hl=sv). Here are a few selected publications which involve Grambank data.
 
+* Frederic Blum, Steffen Herbold, and Johann-Mattis List. (2025) [From Isolates to Families: Using Neural Networks for Automated Language Affiliation](https://aclanthology.org/2025.acl-long.876/). In Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 17915–17927, Vienna, Austria. Association for Computational Linguistics.
+
 *  Levshina, N. (2024, May). Using Universal Dependencies for testing hypotheses about communicative efficiency. In Proceedings of the Joint Workshop on Multiword Expressions and Universal Dependencies (MWE-UD)@ LREC-COLING 2024 (pp. 2-3). [slides](https://multiword.org/mweud2024/slides/levshina-2024-using-slides.pdf)
 
 * Baylor, E. (2024). A new type of typology: improving the utility of linguistic typology in natural language processing via continuous data representations. Master Thesis at McGill University
