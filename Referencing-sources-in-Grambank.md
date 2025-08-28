@@ -64,12 +64,12 @@ Lichtenberk 1979:in passim
 ```
 
 ## More than one document by the same author(s) from the same year?
-Sometimes an author or a set of authors publish on the same language more than once in the same year. In that case, add an underscore after the author name(s) and enter one unique word from the title of the specific resource you are referencing. For example, Shaver published two papers in 1982 on the same language.
+Sometimes an author or a set of authors publish on the same language more than once in the same year. In that case, add an underscore after the author name(s) and enter one or more unique word from the title of the specific resource you are referencing. For example, Shaver published two papers in 1982 on the same language.
 
 * Shaver Swanson, Harold. 1982. Relaciones entre proposiciones en nomatsiguenga. Mary Ruth Wise (ed.), *Conjunciones y otros nexos en tres idiomas amazónicos*: 129-182. Yarinacocha: ILV-SLP-19.
 * Shaver Swanson, Harold. 1982. Funciones de la partícula cara en nomatsiguenga. *Serie Lingüística Peruana* 19. 183-197.
 
-In order to separate these two when referencing, we use `Shaver_relaciones 1982` and `Shaver_funciones 1982`
+In order to separate these two when referencing, use `Shaver_relaciones 1982` and `Shaver_funciones 1982`. That way, our scripts in the back-end can match to the correct bibliographical entries.
 
 ## More than one reference per datapoint
 If you use multiple sources for one datapoint, separate them with a semicolon `;`. For example:
