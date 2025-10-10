@@ -3,8 +3,9 @@ Grambank is a database that is available in a web browser interface (grambank.cl
 <h2> Functionalities of the web browser-interface </h2>The web browser interface is built on the CLLD framework.  </h2>
 
 <h2> Menus </h2>
+<img width="940" height="75" alt="Screenshot 2025-10-10 at 13 03 28" src="https://github.com/user-attachments/assets/320c088f-897b-4826-836c-be08f0e215d9" />
 
-There are two horizontal menu bars. The top one contains tabs for information about the dataset. The bottom one is a sub-menu to the tab "home" on the first menu.
+There are two horizontal menu bars at the home page. The top one (main menu) contains tabs for information about the dataset. The bottom one is a context menu to the tab "home", it does not appear for other tabs.
 
 <h2>  Visualizing feature values on a map </h2>
 Click the tab "Features" in the top menu. Select a feature. Scroll down to the heading "map".
