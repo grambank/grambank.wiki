@@ -24,7 +24,12 @@ It is especially relevant to comment:
 When writing comments, be as clear and specific as possible. It is encouraged to specify the specific morpheme in question and detail both the author's terminology and how it relates to ours. Avoid first person personal pronouns, the data point may be re-evaluated by other coders along the way anyway. Don't be unprofessional, be neutral and clear in regards to the information you have found and what you ended up coding based on it. Run a spell-checking program on the column "Comment" before submitting to catch any typos. 
 
 **Awaiting feedback from patron/node/expert***
-Avoid comments like "will check with patron", "will check with author". If you are waiting for feedback from a patron, node meeting or expert either: a) wait with submitting the sheet until the information arrives or b) submit the sheet with ?-value and explain what the confusion concerns. If you feel the need to keep track of which features you are currently waiting for feedback on, add that information in a new column. Do not use the comment column for this. This rule exist because sometimes the data-point decision is resolved but the comment "will check" remains, and that makes it difficult for future users and coders.
+Avoid comments like "will check with patron", "will check with author". If you are waiting for feedback from a patron, node meeting or expert then do one of these two things:
+
+a) wait with submitting the sheet until the information arrives 
+b) submit the sheet with ?-value and explain what the confusion concerns. Once feedback arrives, update.
+
+If you feel the need to keep track of which features you are currently waiting for feedback on, add that information in a new column. Do not use the comment column for this. This rule exist because sometimes the data-point decision is resolved but the comment "will check" remains, and that makes it difficult for future users and coders.
 
 
 For comment guidelines when revising existing coding, go [here](https://github.com/grambank/grambank/wiki/Revising-existing-coding#basics).
