@@ -1,5 +1,3 @@
-_**This article is currently under construction [2025-08-04]. Estimated to be finalised within 3 months.**_
-
 # Introduction
 In our paper "Grambank reveals the importance of genealogical constraints on linguistic diversity and highlights the impact of language loss" from 2023, we analysed features of Grambank and also constructed and then analysed a set of metrics derived from Grambank features. These metrics are:
 
@@ -365,3 +363,6 @@ Noteworthy for this metric is that it is necessary to flip the values of GB140 t
 * Bickel, B., & Nichols, J. (2007). Inflectional morphology. In T. Shopen (Ed.), Language typology and syntactic description: Volume 3: Grammatical categories and the lexicon (pp. 169-240). Cambridge University Press.
 
 * Shcherbakova, O., Michaelis, S. M., Haynie, H. J., Passmore, S., Gast, V., Gray, R. D.,Greenhill, S.J., Blasi, D.E, & Skirgård, H. (2023). Societies of strangers do not speak less complex languages. Science advances, 9(33), eadf7704.
+
+
+Author: Hedvig Skirgård
