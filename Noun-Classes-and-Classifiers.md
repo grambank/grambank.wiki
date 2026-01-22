@@ -82,3 +82,5 @@ Aikhenvald, Alexandra Y. 2006. Classifiers and noun classes: semantics. In Keith
 
 Haspelmath, Martin. 2018. Toward a new conceptual framework for comparing gender systems and some so-called classifier systems. Talk presented at Stockholm University, Department of Linguistics on April 13, 2018.
 
+Seifart, Frank, and Doris L. Payne. "Nominal classification in the North West Amazon: Issues in areal diffusion and typological characterization." International Journal of American Linguistics 73.4 (2007): 381-387.
+
