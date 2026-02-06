@@ -20,7 +20,9 @@ Similarly, some word order features are multi-valued and give the option to code
 | GB056 | What is the pragmatically unmarked order of adnominal possessor noun and possessed noun? | (1 = possessor-possessed, 2 = possessed-possessee, 3 = both)
 
 ### Dialectal variation
-If there is variation between dialects that result in different coding for a given feature, you should split that coding up into two separate sheets each assigned to a dialect-level glottocode. If you are unsure of what glottocodes to assign, raise an issue and we'll help you. We want to avoid coding a language and also a dialect of that language, we would rather want two dialect coding sheets of the same language.
+If there is variation between dialects that result in different coding for a given feature, you should split that coding up into two separate sheets each assigned to a dialect-level glottocode. If you are unsure of what glottocodes to assign, raise an issue and we'll help you. In some cases, we make a request to Glottolog for revisions or additions of new dialect glottocodes if the current state is not satisfactory. 
+
+We want to avoid coding a language and also a dialect of that language, we would rather want two dialect coding sheets of the same language.
 
 Keep in mind that we want evidence for each data point as it relates to each languoid, i.e. there may be a lot of missing data for each dialect if the descriptions are spotty. That is okay.
 
