@@ -8,4 +8,4 @@ Many features in Grambank concern both affixes and clitics. The features on prep
 
 Grambank counts the separate elements of circumfixes as affixes. If one of the elements of a circumfix precedes the host it attaches to, we treat it as a prefix. If one of the elements of a circumfix follows the host it attaches to, we treat it as a suffix.
 
-Grambank does not count nonconcatenative morphology (e.g., ablaut) as affixation.
+Grambank does not count nonconcatenative morphology such as ablaut and vocalic melodies or root-and-pattern morphology as affixation.
