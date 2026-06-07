@@ -176,4 +176,4 @@ Guide for non-ASCII characters in TeX notation:
 {\ss} = ß
 $\breve{g}$ = ğ
 ```
-If you write in TeX, we recommend that you use XeLaTeX for compilation to ensure the representation of Chinese characters. 
+If you write in TeX, we recommend that you use XeLaTeX for compilation to ensure the representation of Chinese characters. Collaborators also recommend LuaLaTex + \usepackage{luatexja}LuaLaTex + \usepackage{luatexja}.
