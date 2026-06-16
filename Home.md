@@ -16,7 +16,7 @@ You can find [a list of all articles for each feature here](https://github.com/g
 If you are not a project member but want to contribute, [please see this page](https://github.com/grambank/grambank/wiki/Contribute) and the [FAQ](https://github.com/grambank/grambank/wiki/FAQ-(general)).
 
 ## Looking for Grambank itself?
-You can find the latest version of Grambank
+You can find the latest public version of Grambank
 * [as a web application here](https://grambank.clld.org)
 * [in CLDF-format as a Zenodo-dataset here](https://zenodo.org/records/7844558)
 * [in CLDF-format on GitHub here](https://github.com/grambank/grambank)
