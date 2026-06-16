@@ -36,12 +36,12 @@ Before submitting a sheet, coders should make sure that
 
 1. The **file is correctly named**. It should be named as follows: '**CODERACRONYM_glottocode**'. For example, if Alena Witzlack-Makarevich has coded the language Amkoe for the Grambank questionnaire, her coder acronym is AWM, and the glottocode for Amkoe is hoaa1235, the file should be called "AWM_hoaa1235.tsv". 
 2. Just like [the blank coding sheet](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv), the file should be in a plain text format (UTF8) with tabs separating the columns. If you have opened the file in Excel, make sure it is saved as it was opened and not as `xlsx`.
-3. The end of the filename, the file extension should be `.tsv` or `.csv`, not `.xlsx`, `.odt` etc. 
+3. File type, the file should be `.tsv` or `.csv`. We do not accept other file types such as `.xlsx`, `.odt` etc. 
 4. In **every row where there is something in the "Value" column, there should be something in the "Source" column** and vice versa.
 5. In **every row where there is something in the "Comment" column, there should be something in the "Value" column**.
 6. There are **no columns that have missing headers**.
 7. The **allowable characters** in the Value column are either **0, 1, ?, 2, 3 and 4**. '1?' and other combinations are _not_ allowed.
-8. Citations are in line with [this format](https://github.com/grambank/Grambank/wiki/Referencing-sources-in-Grambank).
+8. Citations are in line with [our formatting](https://github.com/grambank/Grambank/wiki/Referencing-sources-in-Grambank).
 
 All submitted coding sheets are evaluated by pygrambank commands, [see more here](https://github.com/grambank/grambank/wiki/Automatic-quality-checks).
 
