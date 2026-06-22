@@ -13,6 +13,8 @@ To get in touch with us concerning contributing, please do one of the following:
 * file a [GitHub issue here](https://github.com/grambank/grambank/issues/new/choose) 
 * contact us at [grambank_admin@eva.mpg.de](mailto:grambank_admin@eva.mpg.de) 
 
+Do not start a Pull Request for this repos (grambank/grambank). This repos only contains the rendered CLDF-version of the dataset. Changes are made in the underlying work-in-progress version which is not public. Please start an issue or email us and we'll see to it.
+
 Please note that we want to refer to specific sources for our coding, so make explicit what references you are using. We prefer the issue-workflow, so please if you can use that - it is more likely to be resolved soon. The issue-workflow has a template that we advice you follow and will appear when you start a new issue.
 
 For substantial contributions, we would love to give proper credit by assigning contributors a unique coder ID and display your name on the website and archived version of the database.
