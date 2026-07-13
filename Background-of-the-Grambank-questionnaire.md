@@ -94,12 +94,14 @@ The following summaries give an overview of the different questionnaires, their 
 
 Grambank consists of
 
-* 118 features from the Sahul questionnaire 
+* 118 features from the Sahul questionnaire
 * 42 features from the Nijmegen Typological Survey that are not in the Sahul questionnaire
 * 4 features from the Pioneers questionnaire that do not occur in the Sahul questionnaire, viz. the numeral system questions
 * 34 new features that do not occur in any of the source questionnaires - some of which are modelled on WALS-parameters. These features include questions on interrogative pronouns and on evidentiality as well as elaboration on the negation and verbal derivation questions
 
 We have strived to keep the meaning of the legacy features unchanged in Grambank. Some features have seen a change in interpretation to facilitate coding of phenomena that were not relevant in the languages of the Sahul and Pioneers questionnaires.
+
+All features with a number between GB020 and GB160 come from the Sahul and Pioneer's projects.
 
 ## References
 
