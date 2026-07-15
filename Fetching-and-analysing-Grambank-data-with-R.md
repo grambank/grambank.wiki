@@ -120,7 +120,9 @@ For the release paper (Skirgård et al 2023), we used a series of R-scripts:
 
 NB: some scripts require other scripts to be run beforehand. For example, make_wide_binarized.R requires make_glottolog-cldf_table.R and make_wide.R to be run first. You can see run order in the [makefile rules](https://github.com/grambank/grambank-analysed/blob/v1.0/R_grambank/Makefile). If you have questions about grambank-analysed scripts, contact Hedvig Skirgård.
 
-Later, we took these scripts and code from other projects and distilled them into more general functions. These can be found in a work-in-progress package on GitHub: [HedvigS/rgrambank](https://github.com/HedvigS/rgrambank). For data wrangling in R, we recommend using the functions from this repository. For reproducibility, please copy the scripts with each function into your project (and note time of copy).
+We also link to code of other projects that use Grambank data [here](https://github.com/grambank/grambank/wiki/Git-repos-structure#code-associated-with-specific-published-papers).
+
+Later, we took these scripts and code from other projects and distilled them into more general functions (e.g. make_binary_ValueTable, reduce_ValueTable_to_unique_glottocodes). These can be found in a work-in-progress package on GitHub: [HedvigS/rgrambank](https://github.com/HedvigS/rgrambank). For data wrangling in R, we recommend using the functions from this repository. For reproducibility, please copy the scripts with each function into your project (and note time of copy).
 
 If you are working with specifically [the Gray et al-tree of Austronesian from 2009](https://github.com/D-PLACE/dplace-data/tree/v2.2.1/phylogenies/gray_et_al2009), [here is a script for matching it to the Grambank v1.0 dataset](https://github.com/HedvigS/Oceanic_computational_ASR/blob/v0.1/code/analysis_scripts_gray_mcct/03_get_gray_tree_mcct.R
 ) ([list of Oceanic duplicates to drop here](https://github.com/HedvigS/Oceanic_computational_ASR/blob/2b898e248dd5c823abfb572b8a117a9b2715794c/code/01_requirements.R#L227
