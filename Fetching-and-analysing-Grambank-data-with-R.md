@@ -66,13 +66,9 @@ The [R-package rcldf](https://github.com/SimonGreenhill/rcldf) is being develope
 ```
 GB <- rcldf::cldf(mdpath = "https://zenodo.org/records/7740140/files/grambank/grambank-v1.0.zip")
 ```
-
-###  Fetching data: R (other)
-
-You can also read in Zenodo data without rcldf, [example here](https://github.com/HedvigS/personal-cookbook/blob/main/R/download_from_zenodo.R)). Beta-version of function `SH.misc::get_zenodo_dir()` [here](https://github.com/HedvigS/SH.misc/blob/main/R/get_zenodo_dir.R).
-
+ 
 ### Fetching data: Zenodo Graphical User Interface
-You can also click the button "download" on the relevant Zenodo dataset web page.
+You can also click the button "download" on the relevant Zenodo dataset web page. This will fetch all the CLDF files, which are comma-separated values, jsons and bibTeX which can be easily read into R, python or other programs with common packages.
 
 ![Screenshot 2023-11-13 at 14 17 55](https://github.com/grambank/grambank/assets/5327845/5abc8360-8e41-464d-bf0b-1c0f94df29de)
 
@@ -80,7 +76,7 @@ You can also click the button "download" on the relevant Zenodo dataset web page
 ## Next steps
 
 
-* Document clearly what version you are using - for example in a Makefile, README or other document easily available to a reader/user
+* Document clearly what version of Grambank you are using - for example in a Makefile, README or other document easily available to a reader/user
 
 * Read the CLDF data from the CSV tables in `grambank-grambank-7ae000c/cldf` or load the data into a SQLite database and access it from there (see below).  `7ae000c` refers to the most recent commit of the relevant version, this will change with each release.
 
@@ -99,23 +95,21 @@ You can also click the button "download" on the relevant Zenodo dataset web page
 
 There are several reasons for using an SQL interface to the data, one of them is the relationship between the files in a CLDF-dataset and the CLDF-ontology, i.e. is the "LanguageTable" found in the file called "languages.csv"? By making a SQLite file, you can point to files reliably using the ontology-terms and not rely on stable file names. Accessing the data via SQLite will also help unifying the interface for functions in a Grambank R package - see below. Since manipulating (e.g. joining or filtering) data using SQL is very efficient, this will also make it possible to run analyses without the need write/read intermediate data representations to/from files.
 
-## Common Grambank analysis actions
+**[Basic scripting access](https://github.com/grambank/grambank/blob/master/recipes/README.md)**
+
+## Common Grambank analysis tasks
 
 In different projects, we often have to do the same tasks. For example:
 
-* reducing dialects to one/combine dialects
-* binarise mutlistate features correctly
+* reducing dialects of the same language to one entry
+* [binarise mutlistate features correctly](https://github.com/grambank/grambank/wiki/Binarised-features)
 * prune EDGE-tree or other phylogenies appropriately
-* render theoretical metrics (fusion, informativity etc)
+* [render theoretical metrics (fusion, informativity etc)](https://github.com/grambank/grambank/wiki/Aggregate-metrics-derived-from-Grambank-data)
+   * [Table with meta-data on features for analysis (fusion score, informativity etc)](https://github.com/grambank/grambank-analysed/blob/main/R_grambank/feature_grouping_for_analysis.csv)
 
-So far we have used ad-hoc solutions, mainly by either copy-pasting scripts from [grambank-analysed](https://github.com/grambank/grambank-analysed) or using grambank-analysed as [a git submodule inside other projects](https://github.blog/2016-02-01-working-with-submodules/). Hedvig Skirgård has developed more generalised R-functions [here](https://github.com/HedvigS/R_grambank_cookbook?tab=readme-ov-file#functions).
+For the release paper (Skirgård et al 2023), we used a series of R-scripts:
 
-**[Basic scripting access](https://github.com/grambank/grambank/blob/master/recipes/README.md)**
-
-**[Table with meta-data on features for analysis (fusion score, informativity etc)](https://github.com/grambank/grambank-analysed/blob/main/R_grambank/feature_grouping_for_analysis.csv)**
-
-**Specific R scripts associated with the release paper (including binarisation and dialect-merging)**
-*  [README](https://github.com/grambank/grambank-analysed/blob/main/R_grambank/README.md)
+* [README](https://github.com/grambank/grambank-analysed/blob/main/R_grambank/README.md)
 * [make wide and dialect merge](https://github.com/grambank/grambank-analysed/blob/main/R_grambank/make_wide.R)
 * [binarise multistate features](https://github.com/grambank/grambank-analysed/blob/main/R_grambank/make_wide_binarized.R)
 * [impute missing data in pruned dataset](https://github.com/grambank/grambank-analysed/blob/v1.0/R_grambank/impute_missing_values.R)
@@ -125,6 +119,8 @@ So far we have used ad-hoc solutions, mainly by either copy-pasting scripts from
 * [make PCA RGD color worldmap](https://github.com/grambank/grambank-analysed/blob/v1.0/R_grambank/PCA/PCA_plot_worldmaps.R)
 
 NB: some scripts require other scripts to be run beforehand. For example, make_wide_binarized.R requires make_glottolog-cldf_table.R and make_wide.R to be run first. You can see run order in the [makefile rules](https://github.com/grambank/grambank-analysed/blob/v1.0/R_grambank/Makefile). If you have questions about grambank-analysed scripts, contact Hedvig Skirgård.
+
+Later, we took these scripts and code from other projects and distilled them into more general functions. These can be found in a work-in-progress package on GitHub: [HedvigS/rgrambank](https://github.com/HedvigS/rgrambank). For data wrangling in R, we recommend using the functions from this repository. For reproducibility, please copy the scripts with each function into your project (and note time of copy).
 
 If you are working with specifically [the Gray et al-tree of Austronesian from 2009](https://github.com/D-PLACE/dplace-data/tree/v2.2.1/phylogenies/gray_et_al2009), [here is a script for matching it to the Grambank v1.0 dataset](https://github.com/HedvigS/Oceanic_computational_ASR/blob/v0.1/code/analysis_scripts_gray_mcct/03_get_gray_tree_mcct.R
 ) ([list of Oceanic duplicates to drop here](https://github.com/HedvigS/Oceanic_computational_ASR/blob/2b898e248dd5c823abfb572b8a117a9b2715794c/code/01_requirements.R#L227
