@@ -61,7 +61,9 @@ The metric expresses the degree to which a language uses structures hypothesised
 |GB328	|	Can the relative clause precede the noun?	|	0	|
 |GB421	|	Is there a preposed complementizer in complements of verbs of thinking and/or knowing?	|	1	|
 |GB422	|	Is there a postposed complementizer in complements of verbs of thinking and/or knowing?	|	0	|
-Table 1: Grambank features making up the word order metric.
+
+**Table 1: Grambank features making up the word order metric.**
+
 * See section [Multistate and binarised features](https://github.com/grambank/grambank/wiki/Aggregate-metrics-derived-from-Grambank-data#multistate-and-binarised-features).
 
 ## Multistate and binarised features
@@ -106,7 +108,8 @@ The degree to which a language mainly features head or dependent marking, as des
 |	GB431	|	Can adnominal possession be marked by a prefix on the possessed noun?	|	1	|
 |	GB432	|	Can adnominal possession be marked by a suffix on the possessor?	|	0	|
 |	GB433	|	Can adnominal possession be marked by a suffix on the possessed noun?	|	1	|
-Table 1: Grambank features making up the locus of marking metric.
+
+**Table 2: Grambank features making up the locus of marking metric.**
 
 # Fusion
 The degree to which a language encodes meanings and functions with bound morphology as opposed to phonologically free-standing markers (Bickel & Nichols 2007). At earlier stages of our project, this metric was known as "Boundness" or "Boundedness", which is why those terms sometimes also occur (the ParameterTable column name is "Boundness").
@@ -191,6 +194,7 @@ The degree to which a language encodes meanings and functions with bound morphol
 |	GB520	|	Can aspect be marked by a non-inflecting word ("auxiliary particle")?	|	0	|
 |	GB521	|	Can tense be marked by a non-inflecting word ("auxiliary particle")?	|	0	|
 
+**Table 3: Grambank features making up the Fusion metric.**
 
 
 ## Variation in calculation of Fusion score
@@ -242,6 +246,7 @@ Degree of allomorphic variation (Bickel & Nichols 2007). A high score for the fl
 |	GB403	|	Does the verb for 'come' have suppletive verb forms?	|	1	|
 
 
+**Table 4: Grambank features making up the flexivity metric.**
 
 # Noun class/gender 
 The noun class/gender metric allows us to assess the degree to which any latent pattern we observe is driven by flexivity in general versus the more specific phenomenon of noun class/gender, which makes up a large proportion of the features that contribute to the flexivity score.
@@ -266,6 +271,8 @@ The noun class/gender metric allows us to assess the degree to which any latent 
 |	GB198	|	Can an adnominal numeral agree with the noun in gender/noun class?	|	1	|
 |	GB321	|	Is there a large class of nouns whose gender/noun class is not phonologically or semantically predictable?	|	1	|
 
+
+**Table 5: Grambank features making up the noun class/gender metric.**
 
 # Informativity
 The Informativity metric is the degree to which basic grammatical meanings/functions are obligatorily encoded in the grammar (regardless of how, exactly, these meanings are encoded). This captures how much information needs to be specified when making an utterance in a language. For example, does the language have a rule that tense needs to be marked (regardless of how it is marked)? The informativity score allows us to ascertain whether our fusion metric is actually capturing a more general tendency for languages to require more types of information to be obligatorily encoded in grammar. The informativity score was computed in a different way compared to the other metrics. It was calculated by grouping features that pertain to the same grammatical function (reflexive, passive voice, singular number, etc.) and counting that function as present if a language has a positive value for any member of that set. An average was then taken across all available sets for a language, indicating how many of these functions are expressed, by either bound marking or free marking. A language with a low score for this index encodes fewer types of information obligatorily in grammar and may express these meanings optionally or lexically. A language with a high informativity score requires nonoptional expression of many different grammatical functions.
@@ -348,6 +355,8 @@ Noteworthy for this metric is that it is necessary to flip the values of GB140 t
 |	GB319	|	Is trial number regularly marked in the noun phrase by a dedicated phonologically free element?	|	trial	|
 |	GB177	|	Can the verb carry a marker of animacy of argument, unrelated to any gender/noun class of the argument visible in the NP domain?	|	verb_animacy	|
 |	GB116	|	Do verbs classify the shape, size or consistency of absolutive arguments by means of incorporated nouns, verbal affixes or suppletive verb stems?	|	verbclassify	|
+
+**Table 6: Grambank features making up the informativity metric.**
 
 
 # References
