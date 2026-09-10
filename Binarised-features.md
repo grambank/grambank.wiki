@@ -1,17 +1,15 @@
-The Grambank questionnaire contains six features that are not binary but multistate. They are as follows:
+The original Grambank questionnaire contains six features that are not binary, but multistate. They are as follows:
 
-ID | Name
--- | --
-GB024 | What is the order of numeral and noun in the NP?
-GB025 | What is the order of adnominal demonstrative and noun?
-GB065 | What is the pragmatically unmarked order of adnominal possessor noun and possessed noun?
-GB130 | What is the pragmatically unmarked order of S and V in intransitive clauses?
-GB193 | What is the order of adnominal property word and noun?
-GB203 | What is the order of the adnominal collective universal quantifier ('all') and the noun?
+ID | Name | Value set| 
+-- | -- |-- |
+GB024 | What is the order of numeral and noun in the NP?| 1=Num-N, 2=N-Num, 3=both|
+GB025 | What is the order of adnominal demonstrative and noun?| 1=Dem-N, 2=N-Dem, 3=both|
+GB065 | What is the pragmatically unmarked order of adnominal possessor noun and possessed noun?| 1=Possessor-Possessed, 2=Possessed-Possessor, 3=both|
+GB130 | What is the pragmatically unmarked order of S and V in intransitive clauses?| 1=SV, 2=VS, 3=both |
+GB193 | What is the order of adnominal property word and noun?|  1=ANM-N, 2=N-ANM, 3=both, 0=they cannot be used attributively|
+GB203 | What is the order of the adnominal collective universal quantifier ('all') and the noun?| 1=UQ-N, 2=N-UQ, 3=both, 0=no UQ, |
 
-This can be undesirable for certain kinds of analysis, for example Gower-distances or dimensionality reduction techniques like PCA or MCA.
-
-These multistate can be binarised by turning each into two features, "Is the order XY?" and "Is the order YX?". Importantly, in instances where the multi-state feature had been answered "both", this would trigger "1 (yes)" for _both_ binarised features. 
+However, we found that multistate features can be undesirable for certain kinds of analysis, for example Gower-distances or dimensionality reduction techniques like PCA or MCA. These multistate can be binarised by turning each into two features, "Is the order XY?" and "Is the order YX?". Importantly, in instances where the multi-state feature had been answered "both", this would trigger "1 (yes)" for _both_ binarised features. For GB193 and GB203 a 0 would also trigger 0 for both binarised features.
 
 ## The binarised versions of the multistate features
 ID | Name
@@ -36,17 +34,22 @@ Since the release paper, we have constructed an R package for common actions suc
 
 ## Changing how input coding is done
 Since 2023-08 we have also updated [the underlying blank starter sheet ("Grambank_most_updated_sheet.tsv")](https://github.com/grambank/grambank/pull/46) - [new sheet here](https://github.com/grambank/grambank/blob/master/docs/Grambank_most_updated_sheet.tsv) - and [all existing coding sheets to also include explicitly](https://github.com/glottobank/Grambank/pull/2606
-) separate lines for the binarised version of the multi-state features. We decided to give coders the binarised version of these features because this allows coding of "?" for one of the features, but not both. For example, if there is clear evidence for the order of numerals and nouns being Num-N but the situation is more unclear with N-Num it is possible to code the first one as "1 (yes)" and the second one as "?". When coders just had the multistate version before, this was less clear. Grambank version >2 have the binarised features, and also the multistate legacy coding (which can be binarised).
+) separate lines for the binarised version of the multi-state features. We decided to give coders the binarised version of these features because this allows coding of "?" for one of the features. For example, if there is clear evidence for the order of numerals and nouns being Num-N but the situation is more unclear with N-Num it is possible to code GB024a as `1` and GB024b as `?`. Previously, when the coding sheet had the multistate features only, it was less clear if a situation like this should be coded as `1` or `?`. Grambank version >2 have the binarised features, and also the multistate legacy coding (which can be binarised).
 
-The binarised features that have been added to the coding questionnaire follow the same principle as the above-mentioned R-approach, with "a" and "b" being added onto the original multi-state feature parameter ID as shown below.
+The binarised features that have been added to the coding questionnaire follow the same principle as the above-mentioned R-approach, with "a" and "b" being added onto the original multi-state feature parameter ID as shown below. ww
 
-For the R-package [rgrambank](https://github.com/HedvigS/rgrambank/blob/main/README.md), we refer to Grambank coding that is binary already at the level of coder input as `native binary` to tell those data-points apart from coding that was multistate at input but which were then binarised when analysing. The function `rgrambank::make_binary_ValueTable` has the following related arguments to allow users full control of their analytical decisions. It is possible for example that a user does not want to mix `native binary` and binarised features but just wants one or the other.
+For the R-package [rgrambank](https://github.com/HedvigS/rgrambank/blob/main/README.md), we refer to Grambank coding that is binary already at the level of coder input as `native binary` to tell those data-points apart from coding that was multistate at input but which were then binarised. The function `rgrambank::make_binary_ValueTable` has the following related arguments to allow users full control of their analytical decisions. It is possible for example that a user does not want to mix `native binary` and binarised features but just wants one or the other.
 
 * `keep_multistate` if `TRUE` keep datapoints of the multistate features alongside the native binary and/or binarised datapoints of the same multistate features (defaults to `FALSE`)
 * `keep_native_binary` if there are native binary datapoints, keep those alongside the binarised datapoints (defaults to `TRUE`)
 * `trim_to_only_native_binary` if `TRUE`, then multistate datapoints are dropped and they are also not binarised, only native binary datapoints are kept (defaults to `FALSE`)
 
-## Why do this?
+
+## Clashes in Grambank v2 and v3 between multistate and binarised features
+After 2023-08 we added binarised versions of the features to the input coding sheets. For historical reasons, for existing coding we also kept the old row with the multistate. These need to align, so if GB025 is `3` then GB025a and GB025b both need to be `?` for the same coding sheet. In this example, if GB025b is `0` there is a clash between the multistate and binarised features - they are not logically compatible. After rendering Grambank v3, we noticed that the filter we applied to catch any clashes had failed and a few had survived into Grambank v2 and v3. This concerns a very small number of datapoints, less than 35 datapoints in the whole dataset (>590,000 datapoints). These errors are fixed for Grambank v4. If you use Grambank v2 and v3, we advise that you disregard the multistate features in cases where there are clashes. In the R-package rgrambank, [the function `make_binary_ValueTable`](https://github.com/HedvigS/rgrambank/blob/main/R/make_binary_ValueTable.R
+) checks for these errors and takes the binarised values where there are clashes. Conversely, [´make_multistate_ValueTable´](https://github.com/HedvigS/rgrambank/blob/main/R/make_multistate_ValueTable.R) renders a version with only multistate features and uses the binarised values when there are clashes to render multistate values.
+
+## Why binarise multistate features?
 If you are calculating distances between languages using Grambank data, you most likely want a language coded as 1 for GB065 to be closer to a language coded as 3 than it is to a language coded as 2. Having a PSR-PSD (1) is closer to having both orders (3, PSR-PSD and PSD-PSR) than it is to "just" having PSD-PSR (2). This is an analytical decision that you need to make, but we just want to alert you to this situation in case it is relevant for you.
 
 Similarly, if you are doing dimensionality reduction like PCA/MCA, you also want the values (e.g. 1, 2, 3, 4) of your variables to have the same kind of relationship to each other. PCA will even assume that they are numbers in a sensible order (e.g. 1, 2, 3 are on a scale with the same distance between each other 1 and 3 are double the distance of 1 and 2).
