@@ -1,18 +1,18 @@
 ## Introduction 
-Grambank contains 195 features, phrased as questions about the grammatical structure of a language. 189 of these features are binary and have a 'yes' or a 'no' answer. 6 features are multi-valued. All questions can also be answered with 'unknown'. The following are some examples:
+Grambank contains 201 features, phrased as questions about the grammatical structure of a language. All questions are binary* (1 = yes, 0 = no) and can also be answered with `?`. Here is an example of what a coding sheets for a language/dialect looks like:
 
-| feature number | feature question | possible answers |
-| ------------- | ----- | --- | 
-| G0B74      | Are there prepositions? | (1) yes, (0) no, (?) unclear/unknown |
-| GB196      | Is there a masculine/feminine distinction in second person independent pronouns? | (1) yes, (0) no, (?) unclear/unknown  |
-| GB024      | What is the order of numeral and noun in the NP? | (1) numeral-noun, (2) noun-numeral, (3) both, (?) unclear/unknown |
-| GB203      | What is the order of the adnominal collective universal quantifier ('all') and the noun? | (1) quantifier-noun, (2) noun-quantifier, (3) both, (0) no universal quantifier, (?) unclear/unknown|
+| Feature_ID | Feature name| Value |Source |Comment |
+| ------------- | ----- | --- | --- | --- | 
+| G0B74      | Are there prepositions? | 1 |Ross 1978; Ross and Paol (1978: 38-39, 46-48) ||
+| GB196      | Is there a masculine/feminine distinction in second person independent pronouns? | 0|Ross and Paol (1978: 53)||
+| GB025a     |  Is the order of the adnominal demonstrative and noun Dem-N? |1  |Ross 1978; Ross and Paol (1978: 5, 10, 38-39)||
+| GB025b      |  Is the order of the adnominal demonstrative and noun N-Dem? |1|Ross 1978; Ross and Paol (1978: 5, 10, 38-39)|e.g., /kawam omu/ [house that], /naur pamu/ [coconut this], /maresang pamu/ [vegetable this]|
 
-For each language we fill in one value per feature. The possible values for each feature are referred to as the 'value set'. For binary questions the value **1** means 'yes' and the value **0** means 'no'. It is also possible to answer **?**, either (a) if there is information on the feature for a language, but it is unclear what the coding should be, or if (b) there is no information on the feature at all.
+For each language we fill in one value per feature. The possible values for each feature are referred to as the 'value set'. It is possible to answer `?` (a) if there is information on the feature for a language, but it is unclear what the coding should be, or if (b) there is no information on the feature at all.
 
 Many of the questions have to do with the existence of a marker or construction with a specific function. In these cases a 0 indicates an absence. It can be difficult to clearly confirm an absence when reading linguistic descriptions. That a construction is not mentioned does not always mean that it does not exist. In other words, absence of evidence is not the same as evidence of absence. It could be that an author did not investigate a certain topic because it was not their priority at the time. Or it could be that a feature is so rare in a language that it only comes up in a considerable corpus of natural language data, which we do not have for many languages. Negative responses and uncertainty are treated in further detail [here](https://github.com/grambank/Grambank/wiki/Absence-of-evidence).
 
-For each language, three columns can be filled out: Value, Source, and Comment. For example, Tsafiki (ISO 639-3: cof, Glottolog: colo1256) has morphological cases for pronouns, a feature that is captured with a 1 code for GB071. In the example below, the coder indicated the source they used, including the page numbers (Dickinson 2002: 227-228), and provided a helpful comment that in this language, case is marked by means of enclitics.
+For each language, three columns can be filled out**: Value, Source, and Comment. For example, Tsafiki (ISO 639-3: cof, Glottolog: colo1256) has morphological cases for pronouns, a feature that is captured with a 1 code for GB071. In the example below, the coder indicated the source they used, including the page numbers (Dickinson 2002: 227-228), and provided a helpful comment that in this language, case is marked by means of enclitics.
 
 | feature number| feature question  | Value  | Source | Comment|
 | -------------| -----|-----|-----|-----|
@@ -70,3 +70,11 @@ Once you have submitted the sheet, you can indicate this in the to do list in th
 * [Language internal variation](https://github.com/grambank/grambank/wiki/Language-internal-variation-and-different-strategies-for-one-function)
 * [How we learn about the languages' structure so that we might code](https://github.com/grambank/Grambank/wiki/How-we-learn-about-the-languages%E2%80%99-structure-so-that-we-might-code)
 * [Interacting with experts](https://github.com/grambank/Grambank/wiki/Interacting-with-experts)
+
+
+_Footnotes_
+
+`*` At an earlier stage of the project, we also included multistate features (GB024 What is the order of numeral and noun in the NP? 1=Num-N, 2=N-Num, 3=both). These have been superseded by binarised versions. You can read more [here](https://github.com/grambank/grambank/wiki/Binarised-features
+).
+
+`**` When revising existing coding, we also make use of the column `Contributed_Datapoint` to add information about coders involved in a data-point. You can read more [here](https://github.com/grambank/grambank/wiki/Revising-existing-coding).
