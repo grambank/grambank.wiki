@@ -81,6 +81,10 @@ BOOK OF ABSTRACTS (p. 133). [slides](https://www.researchgate.net/profile/Natali
 
 For more publications from scholars outside of the Grambank consortium and/or DLCE, please see [Google Scholar for publications that cite the Grambank release paper](https://scholar.google.com/scholar?cites=7964520685987526205&as_sdt=2005&sciodt=0,5&hl=sv). Here are a few selected publications which involve Grambank data.
 
+* Yang, C., Hammerly, C., Shi, F., & Zhu, J. (2026). LLM Agents as Computational Typologists. arXiv preprint arXiv:2609.07791. https://arxiv.org/pdf/2609.07791
+
+* Levshina, N., Centola, M., Gazzinelli, A., Katzir, N., Mello, L., Mohry, R., Narayanaswamy, N., & Ye, J. (2026). A Corpus-Based Typology of Implicitness: Agents and Time Reference. Proceedings of the 16th Biennial Meeting of the Association for Linguistic Typology. 
+
 * Aditya Khan, Mason Shipton, David Anugraha, Kaiyao Duan, Phuong H. Hoang, Eric Khiu, A. Seza Doğruöz, and En-Shiun Annie Lee. 2025. [URIEL+: Enhancing Linguistic Inclusion and Usability in a Typological and Multilingual Knowledge Base](https://aclanthology.org/2025.coling-main.463/). In Proceedings of the 31st International Conference on Computational Linguistics, pages 6937–6952, Abu Dhabi, UAE. Association for Computational Linguistics.
 
 * Pantelidou, N., Leivada, E., Montero, R., & Morosi, P. (2026). Community size rather than grammatical complexity better predicts Large Language Model accuracy in a novel Wug Test. PloS one, 21(3), e0343164.
