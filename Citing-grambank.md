@@ -101,7 +101,7 @@ Skirgård, Hedvig, Hannah J. Haynie, Harald Hammarström, Damián E. Blasi, Jere
                   `Suzanne van der Meer and`
                   `Jaime Montoya and`
                   `Michael Müller and`
-                  `Saliha Murado$\breve{g}$lu and`
+                  `Saliha Muradoğlu and`
                   `HunterGatherer and`
                   `David Nash and`
                   `Kelsey Neely and`
@@ -174,6 +174,6 @@ Guide for non-ASCII characters in TeX notation:
 {\"u} = ü
 {\^o} = ô
 {\ss} = ß
-$\breve{g}$ = ğ
+{\u{g}} = ğ
 ```
-If you write in TeX, we recommend that you use XeLaTeX for compilation to ensure the representation of Chinese characters. Collaborators also recommend LuaLaTex + \usepackage{luatexja}LuaLaTex + \usepackage{luatexja}.
+If you write in TeX, we recommend that you use XeLaTeX for compilation in comibnation with `fandol` to ensure the representation of Chinese characters. Collaborators also recommend LuaLaTex + \usepackage{luatexja}LuaLaTex + \usepackage{luatexja}.
