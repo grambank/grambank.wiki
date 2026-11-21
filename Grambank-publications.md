@@ -1,4 +1,4 @@
-For instructions on Citing Grambank, please see [this wiki-article](https://github.com/grambank/grambank/wiki/Citing-grambank). For an overview of GitHub reposes (including reposes tied to projects below, please go [here](https://github.com/grambank/grambank/wiki/Git-repos-structure).
+For instructions on citing Grambank, please see [this wiki-article](https://github.com/grambank/grambank/wiki/Citing-grambank). For an overview of GitHub reposes (including reposes tied to projects below, please go [here](https://github.com/grambank/grambank/wiki/Git-repos-structure).
 
 # Publications by members of the Grambank consortium and/or Department of Linguistic and Cultural Evolution (DLCE) at the Max Planck Institute of Evolutionary Anthropology
 
