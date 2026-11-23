@@ -3,6 +3,7 @@ For instructions on citing Grambank, please see [this wiki-article](https://gith
 # Publications by members of the Grambank consortium and/or Department of Linguistic and Cultural Evolution (DLCE) at the Max Planck Institute of Evolutionary Anthropology
 
 ## Articles
+* Shcherbakova, O., Allassonnière-Tang, M., & Di Garbo, F. (2026). The evolution of gender and number agreement in the noun phrase. Linguistic Typology, 30(1), 33-52.
 
 *  Shcherbakova, O., and Allassonnière-Tang, M. (2024) Evolutionary pathways of complexity in gender systems. Journal of Language Evolution: lzae001.
 
