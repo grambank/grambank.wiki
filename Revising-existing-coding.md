@@ -54,11 +54,13 @@ Do **NOT** create new columns for Value,  Comment and Source for your new revisi
 
 Older sheets will often contain miscellaneous columns that are not of interest to you as Grambank coder anymore, such as `fromfile`, `inspired by wals`, `nts drs number` etc. These remain in our raw sheets for historical reasons, they are there due to imports from [Pioneers, Sahul, NTS etc](https://github.com/grambank/grambank/wiki/Background-of-the-Grambank-questionnaire#questionnaire-history). **Do not remove them, do not reorder them**. Keep them where they are. If they are annoying as you are going through the document, feel free to use the "hide" functionality in your spreadsheet program as this only operates on what you see and does not actually edit the underlying content of the file.
 
+Coding sheets may contain multiple rows for features related to word order phenomena for the multistate version and binarised version (GB024, GB024a, GB024b, GB025,GB025a, GB025b, GB065, GB065a, GB065b, GB130, GB130a, GB130b, GB193, GB193a, GB193b, GB203, GB203a, GB203b). This is because we started out with multistate versions only, and later added binarised version. Please focus on the binarised versions for revision (e.g. GB024a, GB024b) and make sure they align. [You can read more here](https://github.com/grambank/grambank/wiki/Binarised-features#clashes-in-grambank-v2-and-v3-between-multistate-and-binarised-features).
+
 Do **NOT** edit the filename. Do not add your coder initials to the filename. Your coder initials will be marked in the column ´Contributed_Datapoint´.
 
 Do **NOT** reorder the rows or columns of the spreadsheet. If you re-order, that is interpreted by the Git version history as a series of deletions and a series of insertions. This is very difficult to untangle later. 
 
-If you re-evaluate existing coding, **indicate this in the comment section** by typing a comment relating to the specific situation (for example, "no mention of gender" or "pronouns do not mark masc/fem"). If there is an "autotranslated" comment and you have investigated the issue on your own, **remove the "autotranslated" part** and replace it with a new comment reflecting your coding decision. 
+If you re-evaluate existing coding, **indicate this in the comment section** by typing a comment relating to the specific situation (for example, "no mention of gender" or "pronouns do not mark masc/fem"). If there is an "autotranslated" comment and you have investigated the issue on your own, **remove the "autotranslated" part** and replace it with a new comment reflecting your coding decision. The comment should reflect the value, if you change the value please look over the comment to make sure it now aligns with the value.
 
 You can **use the web browser interface to revise coding, the desktop client or the command line to update existing sheets**. In the remainder of this article, we go through the necessary steps for the web browser and desktop client.
 
