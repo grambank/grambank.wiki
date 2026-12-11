@@ -44,10 +44,21 @@ For the R-package [rgrambank](https://github.com/HedvigS/rgrambank/blob/main/REA
 * `keep_native_binary` if there are native binary datapoints, keep those alongside the binarised datapoints (defaults to `TRUE`)
 * `trim_to_only_native_binary` if `TRUE`, then multistate datapoints are dropped and they are also not binarised, only native binary datapoints are kept (defaults to `FALSE`)
 
-
 ## Clashes in Grambank v2 and v3 between multistate and binarised features
 After 2023-08 we added binarised versions of the features to the input coding sheets. For historical contingency, for older coding we also kept the old row with the multistate in the coding sheets in our background database. These need to align, for example if GB025 is `3` then GB025a and GB025b both need to be `1` for the same coding sheet. In this example, if GB025b is `0` there is a clash between the multistate and binarised features - they are not logically compatible. After rendering Grambank v3, we noticed that the filter we applied to catch any clashes for rendering the CLDF-dataset from the background dataset had failed and a few had survived into Grambank CLDF v2 and v3. This concerns a very small number of datapoints, less than 35 datapoints in the whole dataset (>590,000 datapoints). These errors are being fixed for Grambank v4. If you use Grambank v2 and v3, we advise that you disregard the multistate features in cases where there are clashes. In the R-package rgrambank, [the function `make_binary_ValueTable`](https://github.com/HedvigS/rgrambank/blob/main/R/make_binary_ValueTable.R
 ) checks for these errors and takes the binarised values where there are clashes as these are more recently revised. Conversely, [´make_multistate_ValueTable´](https://github.com/HedvigS/rgrambank/blob/main/R/make_multistate_ValueTable.R) renders a version with only multistate features and uses the binarised values when there are clashes to render multistate values.
+
+The correspondences between the multistate and binarised versions of the feature values are:
+
+| GBxxx (multistate) | GBxxxa (binary A) | GBxxxb (binary B) |
+| -- | -- | -- |
+| `?` | `?` | `?` |
+| `0` | `0` | `0` |
+| `1` | `1` | `0` or `?` |
+| `2` | `0` or `?` | `1` |
+| `3` | `1` | `1` |
+
+Note: the `0` value in multistate feature values only applies to GB193 and GB203, which have values for feature absence ("they cannot be used attributively" and "no UQ" respectively). For the other four multistate features (GB024, GB025, GB065, GB130), `0` is not a valid value.
 
 ## Why binarise multistate features?
 If you are calculating distances between languages using Grambank data, you most likely want a language coded as 1 for GB065 to be closer to a language coded as 3 than it is to a language coded as 2. Having a PSR-PSD (1) is closer to having both orders (3, PSR-PSD and PSD-PSR) than it is to "just" having PSD-PSR (2). This is an analytical decision that you need to make, but we just want to alert you to this situation in case it is relevant for you.
